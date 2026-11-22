@@ -39,6 +39,40 @@ describe("fichas de pilotos", () => {
         expect(werner.temporadas.length).toBeGreaterThan(5);
         expect(werner.temporadas.map((temporada) => temporada.anio)).toEqual([...werner.temporadas.map((t) => t.anio)].sort((a, b) => a - b));
     });
+
+    it("la marca de cada año es la de su última final y el número, el que más usó", () => {
+        const piloto = pilotos[0];
+        const final = (fecha: string, marca: string, numero: number) =>
+            ({
+                id: fecha,
+                anio: 2026,
+                fechaNro: 1,
+                nombre: fecha,
+                circuito: "X",
+                fecha,
+                resultados: [{ posicion: 5, numero, piloto: piloto.nombre, apellido: "", marca, vueltas: 25, diferencia: null }],
+            }) as unknown as (typeof carreras)[number];
+        const [ficha] = construirFichas(
+            [piloto],
+            [final("2026-02-01", "Toyota", 231), final("2026-03-01", "Toyota", 231), final("2026-08-01", "Mercedes Benz", 231), final("2026-09-01", "Mercedes Benz", 231), final("2026-10-01", "Mercedes Benz", 7)]
+        );
+
+        expect(ficha.temporadas).toEqual([{ anio: 2026, marca: "Mercedes Benz", numero: 231, victorias: 0, podios: 0 }]);
+
+        // Aunque haya corrido más finales con otra marca, cuenta la última.
+        const [otra] = construirFichas([piloto], [final("2026-02-01", "Toyota", 231), final("2026-03-01", "Toyota", 231), final("2026-04-01", "Toyota", 231), final("2026-10-01", "Mercedes Benz", 231)]);
+        expect(otra.temporadas[0].marca).toBe("Mercedes Benz");
+    });
+
+    it("cada temporada suma sus victorias y podios, y entre todas dan los de la ficha", () => {
+        for (const ficha of fichas.filter((f) => f.temporadas.length > 0)) {
+            expect(ficha.temporadas.reduce((suma, t) => suma + t.victorias, 0)).toBe(ficha.victorias);
+            expect(ficha.temporadas.reduce((suma, t) => suma + t.podios, 0)).toBe(ficha.podios);
+            for (const temporada of ficha.temporadas) {
+                expect(temporada.podios).toBeGreaterThanOrEqual(temporada.victorias);
+            }
+        }
+    });
 });
 
 describe("trayectoria", () => {

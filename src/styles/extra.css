@@ -50,25 +50,6 @@
         outline: 0.125rem solid var(--blanco);
     }
 
-    .extra-fallados {
-        display: flex;
-        width: min(47.5rem, 100%);
-        margin: var(--espacio-12) auto 0;
-        padding: 0;
-        gap: var(--espacio-6);
-        flex-wrap: wrap;
-        justify-content: center;
-        list-style: none;
-    }
-
-    .extra-fallados li {
-        padding: var(--espacio-4) calc(var(--sesgo) + 0.5rem);
-        border-left: 0.1875rem solid var(--color-incorrecto);
-        color: var(--color-texto-suave);
-        background: var(--color-superficie);
-        font-size: var(--texto-s);
-    }
-
     /* ---------- Resultado (dentro del panel compartido) ---------- */
 
     /* Bloque propio: dentro del resultado (display: contents) quedaba en línea con el nombre. */
@@ -249,113 +230,647 @@
         object-position: top;
     }
 
-    /* ---------- Campaña: tira compacta de años ---------- */
-
-    .trayectoria {
-        width: min(47.5rem, 100%);
-        margin: 0 auto;
+    /*
+     * ---------- Campaña: puertas ----------
+     * Cada temporada es la puerta del auto: color de la marca, logo en blanco (en negro
+     * sobre los colores claros), el número en el círculo blanco y victorias y podios del año.
+     * Celular: una fila que se desliza. PC: toda la campaña en una grilla de siete que entra
+     * en la pantalla (el alto de las puertas sale de lo que deja libre el resto).
+     */
+    .juego--trayectoria {
+        width: min(64rem, calc(100% - 2rem));
     }
 
-    .trayectoria:focus {
-        outline: none;
-    }
-
-    .trayectoria__anios {
+    .campana {
         display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--espacio-14);
+    }
+
+    .puerta--ford { --puerta: #2a62c9; --puerta-texto: #fff; }
+    .puerta--chevrolet { --puerta: #e3a826; --puerta-texto: #111216; --puerta-logo: brightness(0); }
+    .puerta--torino { --puerta: #12a37f; --puerta-texto: #fff; }
+    .puerta--dodge { --puerta: #d92b2b; --puerta-texto: #fff; }
+    .puerta--toyota { --puerta: #b9bec6; --puerta-texto: #111216; --puerta-logo: brightness(0); }
+    .puerta--mercedes-benz { --puerta: #0f6b66; --puerta-texto: #fff; }
+    .puerta--b-m-w { --puerta: #1c69d4; --puerta-texto: #fff; }
+
+    .campana__puertas {
+        display: flex;
         margin: 0;
-        padding: 0;
-        gap: var(--espacio-6);
-        grid-template-columns: repeat(auto-fill, minmax(5.25rem, 1fr));
+        padding: 0 0 var(--espacio-8);
+        gap: var(--espacio-10);
         list-style: none;
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: thin;
     }
 
-    .trayectoria__anio {
+    .puerta {
+        position: relative;
         display: grid;
-        padding: var(--espacio-8) var(--espacio-4);
-        border-top: 0.1875rem solid var(--rojo);
-        background: var(--color-superficie);
-        justify-items: center;
+        flex: 0 0 8.6rem;
+        height: 12rem;
+        padding: var(--espacio-8) var(--espacio-10) var(--espacio-10);
+        overflow: hidden;
+        color: var(--puerta-texto, #fff);
+        background: var(--puerta, var(--gris-3));
+        border-radius: 0.375rem 1.5rem 0.375rem 0.375rem;
+        grid-template-rows: auto 1fr auto;
+        scroll-snap-align: start;
+    }
+
+    /* La línea de la puerta, a media altura. */
+    .puerta::before {
+        position: absolute;
+        top: 47%;
+        right: 0;
+        left: 0;
+        height: 0.125rem;
+        background: rgb(0 0 0 / 16%);
+        content: "";
+    }
+
+    .puerta__cabeza {
+        position: relative;
+        display: flex;
+        min-height: 1.6rem;
         gap: var(--espacio-6);
+        align-items: center;
+        justify-content: space-between;
     }
 
-    .trayectoria__anio--oculto {
-        border-top-color: var(--gris-2);
-    }
-
-    .trayectoria__numero-anio,
-    .trayectoria__anio b {
+    .puerta__anio,
+    .puerta__numero,
+    .puerta__datos b,
+    .puerta__marca,
+    .puerta__cinta {
         font-family: var(--fuente-titulos);
-        font-size: var(--texto-l);
         font-stretch: var(--ancho-zocalo);
         font-style: italic;
         font-weight: 900;
         line-height: 1;
     }
 
-    .trayectoria__anio--oculto b,
-    .trayectoria__anio--oculto .trayectoria__numero-anio {
-        color: var(--gris-4);
+    .puerta__anio {
+        font-size: var(--texto-xl);
     }
 
-    .trayectoria__logo {
-        display: grid;
-        width: 2.75rem;
-        height: 2.75rem;
-        padding: var(--espacio-6);
-        border-radius: 50%;
-        background: var(--gris-1);
+    /*
+     * El logo arriba a la derecha, contra la esquina. Los que son más altos que anchos
+     * (Dodge, Torino) van más grandes para que pesen lo mismo que los anchos (Ford, Chevrolet);
+     * el margen negativo evita que agranden la fila del año.
+     */
+    .puerta__logo {
+        width: min(3.4rem, 50%);
+        height: 1.5rem;
+        margin-right: 0.125rem;
         object-fit: contain;
+        object-position: right center;
+        filter: var(--puerta-logo, none);
+    }
+
+    :is(.puerta--dodge, .puerta--torino) .puerta__logo:not(.puerta__logo--nueva) {
+        height: 1.9rem;
+        margin-block: -0.2rem;
+    }
+
+    /* Nueva Generación: el logo del modelo que usa el sitio, tal cual (con sus colores, sin pasarlo a negro). */
+    .puerta__logo--nueva {
+        filter: none;
+    }
+
+    .puerta__marca {
+        font-size: var(--texto-s);
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+    }
+
+    .puerta__numero {
+        position: relative;
+        display: grid;
+        width: 5.3rem;
+        height: 5.3rem;
+        color: #111216;
+        background: #fff;
+        border-radius: 50%;
+        box-shadow: 0 0 0 0.1875rem rgb(0 0 0 / 85%);
+        font-size: 2.7rem;
+        font-variant-numeric: tabular-nums;
+        place-items: center;
+        place-self: center;
+    }
+
+    .puerta__numero--largo {
+        font-size: 2.1rem;
+    }
+
+    /* Victorias contra el borde izquierdo y podios contra el derecho, cada número centrado sobre su palabra. */
+    .puerta__datos {
+        position: relative;
+        display: flex;
+        gap: var(--espacio-12);
+        font-size: var(--texto-xs);
+        font-weight: 500;
+        justify-content: space-between;
+    }
+
+    /* El número arriba, centrado sobre su palabra. */
+    .puerta__datos span {
+        display: grid;
+        line-height: 1.1;
+        justify-items: center;
+        text-align: center;
+    }
+
+    .puerta__datos b {
+        font-size: var(--texto-l);
+    }
+
+    .puerta__datos i {
+        font-style: normal;
+    }
+
+    /* En las puertas angostas (campañas largas en pantallas chicas) las palabras se abrevian. */
+    .puerta {
+        container-type: inline-size;
+    }
+
+    .puerta__corto {
+        display: none;
+    }
+
+    @container (max-width: 7.25rem) {
+        .puerta__largo {
+            position: absolute;
+            width: 0.0625rem;
+            height: 0.0625rem;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+        }
+
+        .puerta__corto {
+            display: inline;
+        }
+
+        .puerta__datos {
+            gap: var(--espacio-8);
+        }
+    }
+
+    .puerta--tapada {
+        color: var(--color-texto-suave);
+        background: var(--gris-1);
+    }
+
+    .puerta--tapada::before {
+        display: none;
+    }
+
+    /* Cinta de papel sobre la puerta tapada; al destaparse se despega hacia arriba. */
+    .puerta__cinta,
+    .puerta--nueva::after {
+        position: absolute;
+        top: 43%;
+        right: -14%;
+        left: -14%;
+        display: grid;
+        height: 2.6rem;
+        color: #6b5d33;
+        background: #e9dcb4;
+        box-shadow: 0 0.125rem 0.375rem rgb(0 0 0 / 25%);
+        font-size: var(--texto-2xl);
+        place-items: center;
+        transform: rotate(-14deg);
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+        .puerta--nueva::after {
+            animation: puerta-despega 560ms cubic-bezier(0.23, 1, 0.32, 1) calc(var(--i) * 90ms) both;
+            content: "?";
+        }
+    }
+
+    @keyframes puerta-despega {
+        to {
+            opacity: 0;
+            transform: translate(40%, -170%) rotate(18deg);
+        }
+    }
+
+    /* La campaña entera en una barra: un tramo por temporada, con el color de la marca. */
+    .campana__barra {
+        display: grid;
+        gap: var(--espacio-4);
+    }
+
+    .campana__colores {
+        display: flex;
+        height: 0.5rem;
+        gap: 0.125rem;
+    }
+
+    .campana__colores span {
+        background: var(--puerta, var(--gris-2));
+        flex: 1;
+    }
+
+    .campana__colores .campana__hueco {
+        background: none;
+        flex: 0.35;
+    }
+
+    .campana__extremos {
+        display: flex;
+        color: var(--color-texto-suave);
+        font-size: var(--texto-xs);
+        font-variant-numeric: tabular-nums;
+        justify-content: space-between;
+    }
+
+    .juego--trayectoria .panel-intento {
+        width: min(36rem, 100%);
+    }
+
+    .juego--trayectoria .mensaje-juego:empty {
+        display: none;
+    }
+
+    /* Rayitas de los intentos, centradas abajo del buscador. */
+    .campana__intentos {
+        display: flex;
+        gap: var(--espacio-6);
+        justify-content: center;
+        align-items: center;
+    }
+
+    .campana__intentos i {
+        width: 1.4rem;
+        height: 0.5rem;
+        background: var(--gris-2);
+        clip-path: polygon(0.2rem 0, 100% 0, calc(100% - 0.2rem) 100%, 0 100%);
+    }
+
+    .campana__intentos .campana__intento--mal {
+        background: var(--rojo);
+    }
+
+    .campana__intentos .campana__intento--bien {
+        background: var(--color-correcto);
+    }
+
+    /* La cara de cada piloto que no era, con el apellido abajo. */
+    .campana__fallados {
+        --tam: min(3.7rem, calc((100vw - 3rem - 2.75rem) / 6));
+
+        display: flex;
+        margin: 0;
+        padding: 0;
+        gap: var(--espacio-8);
+        flex-wrap: wrap;
+        justify-content: center;
+        list-style: none;
+    }
+
+    .campana--terminada .campana__fallados {
+        display: none;
+    }
+
+    .campana__fallado {
+        display: grid;
+        width: var(--tam);
+        gap: var(--espacio-4);
+        justify-items: center;
+    }
+
+    .campana__cara {
+        position: relative;
+        width: var(--tam);
+        height: var(--tam);
+        overflow: hidden;
+        background: #fff;
+        clip-path: polygon(0 0, 100% 0, 100% calc(100% - 0.55rem), calc(100% - 0.55rem) 100%, 0 100%);
+    }
+
+    .campana__cara img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 50% 15%;
+    }
+
+    .campana__cara::after {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        height: 0.25rem;
+        background: var(--rojo);
+        content: "";
+    }
+
+    .campana__cara i {
+        position: absolute;
+        top: 0.1875rem;
+        right: 0.1875rem;
+        display: grid;
+        width: 1.1rem;
+        height: 1.1rem;
+        color: #fff;
+        background: var(--rojo);
+        border-radius: 50%;
+        font-size: 0.65rem;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 1;
         place-items: center;
     }
 
-    .trayectoria__logo--texto {
-        font-size: var(--texto-xs);
-        font-weight: 800;
-        text-align: center;
-    }
-
-    .trayectoria__logo--oculto {
-        border: 0.125rem dashed var(--gris-3);
-        color: var(--gris-4);
-        background: transparent;
+    .campana__apellido {
+        max-width: 100%;
         font-family: var(--fuente-titulos);
-        font-size: var(--texto-l);
+        font-size: var(--texto-s);
+        font-stretch: var(--ancho-zocalo);
         font-style: italic;
         font-weight: 900;
-    }
-
-    /* Años sin finales entre dos temporadas: ocupa toda la fila para cortar la secuencia. */
-    .trayectoria__salto {
-        padding: var(--espacio-4) var(--espacio-8);
-        color: var(--color-texto-suave);
-        font-size: var(--texto-xs);
+        line-height: 1;
+        overflow-wrap: anywhere;
         text-align: center;
-        grid-column: 1 / -1;
+        text-transform: uppercase;
     }
 
-    .juego--trayectoria .trayectoria + .panel-intento {
-        margin-top: var(--espacio-16);
-    }
-
-    /* Al terminar, la tira de años pierde las marcas de intentos: el resultado necesita su propio aire. */
-    .juego--trayectoria .resultado-linea {
-        margin-top: var(--espacio-28);
-    }
-
-    /* Al terminar, las temporadas que seguían tapadas se dan vuelta en fila. */
+    /* Al errar, la cara sube desde abajo de su marco; después aparecen la cruz y el apellido. */
     @media (prefers-reduced-motion: no-preference) {
-        .trayectoria__anio--revela {
-            animation: trayectoria-revela 340ms cubic-bezier(0.77, 0, 0.175, 1) calc(var(--i) * 60ms) both;
+        .campana__fallado--nuevo .campana__cara img {
+            animation: campana-sube 480ms cubic-bezier(0.23, 1, 0.32, 1) 60ms both;
+        }
+
+        .campana__fallado--nuevo .campana__cara i {
+            animation: campana-aparece 160ms ease-out 420ms both;
+        }
+
+        .campana__fallado--nuevo .campana__apellido {
+            animation: campana-texto 320ms cubic-bezier(0.23, 1, 0.32, 1) 260ms both;
         }
     }
 
-    @keyframes trayectoria-revela {
-        0% {
-            transform: rotateY(90deg);
+    @keyframes campana-sube {
+        from {
+            transform: translateY(100%);
+        }
+    }
+
+    @keyframes campana-aparece {
+        from {
+            opacity: 0;
+        }
+    }
+
+    @keyframes campana-texto {
+        from {
+            opacity: 0;
+            transform: translateY(0.5rem);
+        }
+    }
+
+    /*
+     * Cierre (ResultadoEnLinea con cara). Celular: ficha angosta, la cara arriba sobre el
+     * fondo de los retratos. PC: una franja del ancho del buscador, la cara a la izquierda.
+     */
+    .juego--trayectoria .resultado-linea--cara {
+        width: min(17rem, 100%);
+        margin: 0 auto;
+        padding-bottom: var(--espacio-14);
+        overflow: hidden;
+        background: var(--color-superficie);
+        clip-path: var(--corte-caja);
+        gap: var(--espacio-8);
+    }
+
+    .resultado-linea__cabecera {
+        display: grid;
+        width: 100%;
+        gap: var(--espacio-8);
+        justify-items: center;
+    }
+
+    .resultado-linea__cara {
+        position: relative;
+        width: 100%;
+        height: 5.5rem;
+        overflow: hidden;
+        background: var(--fondo-retrato);
+    }
+
+    .resultado-linea__cara img {
+        position: absolute;
+        top: 6%;
+        left: 18%;
+        width: 64%;
+        height: auto;
+    }
+
+    .resultado-linea__cara::after {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        height: 0.25rem;
+        background: var(--rojo);
+        content: "";
+    }
+
+    .resultado-linea--correcto .resultado-linea__cara::after {
+        background: var(--color-correcto);
+    }
+
+    .resultado-linea__textos {
+        display: grid;
+        padding-inline: var(--espacio-12);
+        gap: var(--espacio-4);
+        justify-items: center;
+    }
+
+    .resultado-linea__etiqueta {
+        color: var(--color-texto-suave);
+        font-family: var(--fuente-titulos);
+        font-size: var(--texto-s);
+        font-stretch: var(--ancho-zocalo);
+        font-style: italic;
+        font-weight: 800;
+    }
+
+    .resultado-linea--correcto .resultado-linea__etiqueta {
+        color: var(--color-texto-exito);
+    }
+
+    .resultado-linea--cara .resultado-linea__nombre {
+        color: var(--tinta);
+        background: var(--blanco);
+        font-size: var(--texto-xl);
+    }
+
+    .resultado-linea--cara .resultado-acciones {
+        display: grid;
+        width: 100%;
+        margin: 0;
+        padding-inline: var(--espacio-12);
+        gap: var(--espacio-6);
+        grid-template-columns: auto 1fr;
+    }
+
+    .resultado-linea--cara :is(.boton-compartir, .jugar-mas) {
+        min-height: 2.5rem;
+        padding-inline: var(--espacio-10);
+        font-size: var(--texto-s);
+    }
+
+    .resultado-linea__reloj {
+        display: flex;
+        margin: 0;
+        color: var(--color-texto-suave);
+        font-size: var(--texto-s);
+        gap: var(--espacio-6);
+    }
+
+    .resultado-linea__reloj strong {
+        color: var(--color-texto);
+        font-variant-numeric: tabular-nums;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+        .resultado-linea--cara .resultado-linea__cara img {
+            animation: campana-sube 520ms cubic-bezier(0.23, 1, 0.32, 1) calc(var(--espera, 0ms) + 60ms) both;
+        }
+    }
+
+    @media (min-width: 760px) {
+        /*
+         * El alto de las puertas sale de lo que deja libre el resto de la página, repartido
+         * entre las filas (--filas: una hasta siete temporadas, dos desde ocho). Con una
+         * sola fila pueden ser más grandes. Las filas van parejas (diez temporadas: cinco y
+         * cinco). El ancho sigue al alto (proporción de puerta), sin pasar del ancho de la
+         * página, y la grilla queda centrada.
+         */
+        .campana {
+            --ph: clamp(5.5rem, calc((100vh - var(--campana-resto, 30rem)) / var(--filas, 2)), calc(17rem - var(--filas, 2) * 2.5rem));
+            --ph: clamp(5.5rem, calc((100svh - var(--campana-resto, 30rem)) / var(--filas, 2)), calc(17rem - var(--filas, 2) * 2.5rem));
+            --ancho-puerta: min(calc(var(--ph) * 0.72), calc((100% - (var(--columnas, 7) - 1) * var(--espacio-10)) / var(--columnas, 7)));
         }
 
-        100% {
-            transform: none;
+        .campana--terminada {
+            --campana-resto: 31rem;
+        }
+
+        .campana__puertas {
+            display: grid;
+            padding: 0;
+            overflow: visible;
+            grid-template-columns: repeat(var(--columnas, 7), var(--ancho-puerta));
+            justify-content: center;
+        }
+
+        /* La barra de colores, del mismo ancho que las puertas. */
+        .campana__barra {
+            width: calc(var(--columnas, 7) * var(--ancho-puerta) + (var(--columnas, 7) - 1) * var(--espacio-10));
+            justify-self: center;
+        }
+
+        .puerta {
+            height: var(--ph);
+            padding: var(--espacio-6) var(--espacio-8) var(--espacio-8);
+        }
+
+        .puerta__anio {
+            font-size: var(--texto-l);
+        }
+
+        .puerta__logo {
+            height: 1.25rem;
+        }
+
+        :is(.puerta--dodge, .puerta--torino) .puerta__logo:not(.puerta__logo--nueva) {
+            height: 1.6rem;
+            margin-block: -0.175rem;
+        }
+
+        .puerta__numero {
+            width: calc(var(--ph) * 0.42);
+            height: calc(var(--ph) * 0.42);
+            box-shadow: 0 0 0 0.125rem rgb(0 0 0 / 85%);
+            font-size: calc(var(--ph) * 0.21);
+        }
+
+        .puerta__numero--largo {
+            font-size: calc(var(--ph) * 0.165);
+        }
+
+        .puerta__datos b {
+            font-size: var(--texto-m);
+        }
+
+        .campana__fallados {
+            --tam: 4rem;
+        }
+
+        .puerta:not(.puerta--tapada) {
+            transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .puerta:not(.puerta--tapada):hover {
+                transform: translateY(-0.125rem);
+            }
+        }
+
+        .juego--trayectoria .resultado-linea--cara {
+            width: min(36rem, 100%);
+            padding: 0;
+            overflow: visible;
+            background: none;
+            clip-path: none;
+            gap: var(--espacio-10);
+        }
+
+        .resultado-linea--cara .resultado-linea__cabecera {
+            display: flex;
+            gap: var(--espacio-14);
+            align-items: center;
+        }
+
+        .resultado-linea--cara .resultado-linea__cara {
+            flex: none;
+            width: 4.75rem;
+            height: 4.75rem;
+            clip-path: polygon(0 0, 100% 0, 100% calc(100% - 0.7rem), calc(100% - 0.7rem) 100%, 0 100%);
+        }
+
+        .resultado-linea--cara .resultado-linea__cara img {
+            top: 4%;
+            left: -15%;
+            width: 130%;
+        }
+
+        .resultado-linea--cara .resultado-linea__textos {
+            padding: 0;
+            justify-items: start;
+        }
+
+        .resultado-linea--cara .resultado-linea__nombre {
+            font-size: var(--texto-2xl);
+        }
+
+        .resultado-linea--cara .resultado-acciones {
+            padding: 0;
+            gap: var(--espacio-8);
+        }
+
+        .resultado-linea--cara :is(.boton-compartir, .jugar-mas) {
+            min-height: 2.9rem;
+            font-size: var(--texto-m);
         }
     }
 

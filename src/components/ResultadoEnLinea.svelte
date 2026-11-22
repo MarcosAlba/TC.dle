@@ -9,6 +9,7 @@
     import type { MarcadorJuego } from "../lib/dia";
     import type { JuegoId } from "../lib/juegos";
     import AccionesResultado from "./AccionesResultado.svelte";
+    import CuentaRegresiva from "./CuentaRegresiva.svelte";
 
     interface Props {
         juego: JuegoId;
@@ -25,9 +26,32 @@
         /** Milisegundos que espera para entrar, mientras festeja el tablero. */
         espera?: number;
         clase?: string;
+        /**
+         * Cierre con cara (la Campaña): la foto del piloto sube desde abajo, la etiqueta va
+         * arriba del nombre ("Bandera a cuadros · 4 intentos") y abajo la cuenta regresiva.
+         * El detalle queda para los lectores de pantalla.
+         */
+        foto?: string;
+        etiqueta?: string;
+        /** "Nueva campaña en": si viene, muestra la cuenta regresiva hasta la medianoche. */
+        cuentaRegresiva?: string;
     }
 
-    let { juego, fecha, terminada, correcto, nombre, detalle, armarTexto, marcador, espera = 0, clase = "" }: Props = $props();
+    let {
+        juego,
+        fecha,
+        terminada,
+        correcto,
+        nombre,
+        detalle,
+        armarTexto,
+        marcador,
+        espera = 0,
+        clase = "",
+        foto,
+        etiqueta,
+        cuentaRegresiva,
+    }: Props = $props();
     const idBase = $props.id();
     let bloque: HTMLElement | undefined = $state();
     /** Solo la partida que se termina ahora entra animada; al recargar ya está quieta. */
@@ -67,13 +91,28 @@
         class={"resultado-linea " + clase}
         class:resultado-linea--correcto={correcto}
         class:resultado-linea--animar={animar}
+        class:resultado-linea--cara={Boolean(foto)}
         style:--espera={espera + "ms"}
         aria-labelledby={idBase + "-nombre"}
         tabindex="-1"
     >
         <p class="solo-lectores">{correcto ? "Bandera a cuadros." : "Abandono."}</p>
-        <strong id={idBase + "-nombre"} class="resultado-linea__nombre">{nombre}</strong>
-        <p class="resultado-linea__detalle">{detalle}</p>
+        {#if foto}
+            <div class="resultado-linea__cabecera">
+                <span class="resultado-linea__cara"><img src={foto} alt="" /></span>
+                <div class="resultado-linea__textos">
+                    {#if etiqueta}<span class="resultado-linea__etiqueta" aria-hidden="true">{etiqueta}</span>{/if}
+                    <strong id={idBase + "-nombre"} class="resultado-linea__nombre">{nombre}</strong>
+                </div>
+            </div>
+            <p class="solo-lectores">{detalle}</p>
+        {:else}
+            <strong id={idBase + "-nombre"} class="resultado-linea__nombre">{nombre}</strong>
+            <p class="resultado-linea__detalle">{detalle}</p>
+        {/if}
         <AccionesResultado {juego} {fecha} {terminada} {armarTexto} {marcador} />
+        {#if cuentaRegresiva}
+            <CuentaRegresiva clase="resultado-linea__reloj" etiqueta={cuentaRegresiva} activa={terminada} {fecha} />
+        {/if}
     </section>
 {/if}

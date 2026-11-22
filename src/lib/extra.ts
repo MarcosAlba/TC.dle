@@ -14,6 +14,10 @@ export interface Temporada {
     /** Marca como la escribe la ACTC ("Ford", "Ford (Mustang)"...): da el logo de la época. */
     marca: string;
     numero: number;
+    /** Finales que ganó ese año. */
+    victorias: number;
+    /** Podios de ese año en finales, contando las victorias. */
+    podios: number;
 }
 
 /** Lo que usan los tres juegos de cada piloto de pilotos.json. */
@@ -44,7 +48,7 @@ export interface FichaPiloto {
     primeraVictoria: number | null;
     /** Cada número que usó en una final desde 2010 y en cuántas temporadas distintas. */
     numeros: { numero: number; temporadas: number }[];
-    /** Primera final de cada año en la que corrió, en orden. */
+    /** Cada año en que corrió una final, en orden: la marca de su última final de ese año y el número que más usó. */
     temporadas: Temporada[];
     /** Todas las marcas con las que corrió: la de hoy más las de cada final desde 2010. */
     marcas: string[];
@@ -61,6 +65,19 @@ export interface FichaPiloto {
     exterior: boolean;
     formula1: boolean;
 }
+
+/**
+ * Logos de las puertas de la Campaña (en public/assets/images/marcas): grandes, en blanco y
+ * con fondo transparente, por marca sin el modelo. Sobre las puertas claras se pasan a negro
+ * con un filtro (extra.css). Una marca sin logo acá muestra su nombre escrito.
+ */
+export const LOGOS_PUERTA: Record<string, string> = {
+    Ford: "ford-clasico.png",
+    Chevrolet: "chevrolet-clasico.png",
+    Torino: "torino-clasico.png",
+    Dodge: "dodge-clasico.png",
+    Toyota: "toyota-blanco.png",
+};
 
 /** "Ford (Mustang)" → "Ford"; unifica cómo escriben la ACTC y pilotos.json algunas marcas. */
 export const limpiarMarca = (marca: string) => {
@@ -122,6 +139,8 @@ export function construirFichas(pilotos: readonly Piloto[], carreras: readonly C
         }
     >();
     const cache = new Map<string, Piloto | null>();
+    /** Cuántas finales de cada año corrió con cada número ("id:año"). */
+    const usosPorTemporada = new Map<string, { numeros: Map<number, number> }>();
     const ordenadas = [...carreras].sort((a, b) => a.fecha.localeCompare(b.fecha));
 
     for (const carrera of ordenadas) {
@@ -159,7 +178,26 @@ export function construirFichas(pilotos: readonly Piloto[], carreras: readonly C
                 datos.ganoEn.add(LUGAR_CIRCUITO[carrera.circuito] ?? carrera.circuito);
             }
             if (!datos.temporadas.has(carrera.anio)) {
-                datos.temporadas.set(carrera.anio, { anio: carrera.anio, marca: resultado.marca, numero: resultado.numero });
+                datos.temporadas.set(carrera.anio, { anio: carrera.anio, marca: resultado.marca, numero: resultado.numero, victorias: 0, podios: 0 });
+            }
+            const temporada = datos.temporadas.get(carrera.anio)!;
+            // Marca del año: la de su última final (las carreras van en orden), así quien cambió
+            // de marca a mitad de temporada muestra la nueva. Número: el que más usó (empate: el más reciente).
+            temporada.marca = resultado.marca;
+            const usos = usosPorTemporada.get(piloto.id + ":" + carrera.anio) ?? { numeros: new Map<number, number>() };
+            usosPorTemporada.set(piloto.id + ":" + carrera.anio, usos);
+            if (resultado.numero > 0) {
+                const vecesNumero = (usos.numeros.get(resultado.numero) ?? 0) + 1;
+                usos.numeros.set(resultado.numero, vecesNumero);
+                if (vecesNumero >= (usos.numeros.get(temporada.numero) ?? 0)) {
+                    temporada.numero = resultado.numero;
+                }
+            }
+            if (resultado.posicion === 1) {
+                temporada.victorias++;
+            }
+            if (resultado.posicion <= 3) {
+                temporada.podios++;
             }
             porId.set(piloto.id, datos);
         }

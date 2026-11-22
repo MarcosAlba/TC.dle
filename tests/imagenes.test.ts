@@ -6,6 +6,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import autos from "../src/data/autos.json";
 import pilotos from "../src/data/pilotos.json";
+import { LOGOS_PUERTA } from "../src/lib/extra";
 import { LOGOS_MARCAS, obtenerImagenMiniPiloto } from "../src/lib/pilotos";
 
 const raiz = path.resolve(import.meta.dirname, "..");
@@ -75,6 +76,15 @@ describe("fotos de pilotos", () => {
 
             expect(logo, `${piloto.nombre}: no hay logo para la marca ${piloto.marca}`).toBeTruthy();
             expect(existsSync(path.join(imagenes, "marcas", logo)), `marcas/${logo} no existe`).toBe(true);
+        }
+    });
+
+    it("los logos de las puertas de la Campaña existen y son PNG con fondo transparente", () => {
+        for (const [marca, logo] of Object.entries(LOGOS_PUERTA)) {
+            const archivo = path.join(imagenes, "marcas", logo);
+
+            expect(existsSync(archivo), `${marca}: marcas/${logo} no existe`).toBe(true);
+            expect(formatoReal(readFileSync(archivo)), `${marca}: marcas/${logo}`).toBe("png");
         }
     });
 });
