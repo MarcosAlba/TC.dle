@@ -15,7 +15,8 @@ export interface Juego {
     claveIntro: string;
 }
 
-export const JUEGOS: readonly Juego[] = [
+/** Todos, también los pausados: para leer lo guardado y para el panel. */
+export const TODOS_LOS_JUEGOS: readonly Juego[] = [
     {
         id: "piloto",
         nombre: "Adiviná el piloto",
@@ -82,8 +83,18 @@ export const JUEGOS: readonly Juego[] = [
     },
 ];
 
+/**
+ * Juegos fuera del sitio mientras se arreglan. No aparecen en la portada, el archivo, el
+ * "Seguí", el resumen del día, los atajos ni el sitemap; lo guardado en el navegador no se
+ * toca. Para que vuelvan: sacarlos de acá y borrar su redirección en vercel.json.
+ */
+export const JUEGOS_PAUSADOS: readonly JuegoId[] = ["grilla", "conexiones"];
+
+/** Los juegos que se pueden jugar hoy, en el orden en que se sugieren. */
+export const JUEGOS: readonly Juego[] = TODOS_LOS_JUEGOS.filter((juego) => !JUEGOS_PAUSADOS.includes(juego.id));
+
 export function obtenerJuego(id: JuegoId): Juego {
-    const juego = JUEGOS.find((item) => item.id === id);
+    const juego = TODOS_LOS_JUEGOS.find((item) => item.id === id);
 
     if (!juego) {
         throw new Error("Juego desconocido: " + id);

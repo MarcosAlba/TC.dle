@@ -2,7 +2,7 @@
 // en cuatro vistas: Resumen, Reportes, Sugerencias y Próximos días (#hash).
 // Todo lo que escribió la gente pasa por `esc` antes de entrar al HTML.
 import { JUEGOS_REPORTABLES, NOMBRES_ESTADO, textoMotivo } from "../lib/envios.js";
-import { JUEGOS, type JuegoId } from "../lib/juegos";
+import { JUEGOS, TODOS_LOS_JUEGOS, type JuegoId } from "../lib/juegos";
 import { ruta, urlJuego } from "../lib/rutas";
 import type { FichaPiloto } from "../lib/extra";
 
@@ -60,8 +60,8 @@ const filtros = {
 const esc = (texto: unknown) =>
     String(texto ?? "").replace(/[&<>"']/g, (letra) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[letra]!);
 
-const nombreJuego = (id: string) => JUEGOS.find((juego) => juego.id === id)?.nombre ?? id;
-const cortoJuego = (id: string) => JUEGOS.find((juego) => juego.id === id)?.corto ?? id;
+const nombreJuego = (id: string) => TODOS_LOS_JUEGOS.find((juego) => juego.id === id)?.nombre ?? id;
+const cortoJuego = (id: string) => TODOS_LOS_JUEGOS.find((juego) => juego.id === id)?.corto ?? id;
 const numero = (valor: number) => valor.toLocaleString("es-AR");
 
 function fechaCorta(fecha: string) {
@@ -360,7 +360,7 @@ function detalleReporte(d: DatosPanel, grupo: Grupo<Reporte>) {
     const pregunta = agenda && (agenda.JUEGOS_AGENDA as readonly string[]).includes(juego) ? agenda.preguntasDelDia(fecha, idsTop10, fichas)[juego as keyof ReturnType<typeof agenda.preguntasDelDia>] : null;
     const motivos = contar(grupo.items, (item) => item.motivo);
     const comentarios = [...grupo.items].sort((a, b) => b.hora - a.hora);
-    const archivo = JUEGOS.find((item) => item.id === juego)!.archivo;
+    const archivo = TODOS_LOS_JUEGOS.find((item) => item.id === juego)!.archivo;
     const enlace = fecha === d.hoy ? urlJuego(archivo) : urlJuego(archivo) + "?dia=" + fecha;
 
     return `<aside class="admin-caja admin-detalle">

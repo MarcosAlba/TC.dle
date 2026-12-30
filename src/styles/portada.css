@@ -88,7 +88,8 @@
         display: grid;
         width: 100%;
         gap: var(--espacio-16);
-        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        --filas: 2;
     }
 
     .tarjeta-juego {
@@ -472,6 +473,7 @@
         .grilla-juegos {
             width: min(37.5rem, 100%);
             grid-template-columns: repeat(2, minmax(0, 1fr));
+            --filas: 3;
         }
 
         .proxima-carrera {
@@ -538,7 +540,7 @@
         }
     }
 
-    /* PC: la página se abre a 75 rem y los ocho juegos quedan en dos filas de cuatro. */
+    /* PC: la página se abre a 75 rem y los seis juegos quedan en dos filas de tres. */
     @media (min-width: 77rem) {
         .inicio {
             width: min(75rem, calc(100% - 2rem));
@@ -574,7 +576,7 @@
         }
 
         /*
-         * Dos columnas: cuatro filas de dos juegos.
+         * Dos columnas: tres filas de dos juegos.
          */
         .grilla-juegos {
             gap: var(--espacio-10);
@@ -1357,5 +1359,136 @@
             gap: 0.125rem;
         }
 
+    }
+
+    /*
+     * Compu y tablet: la portada entera en una pantalla, pie incluido. Las tarjetas toman el
+     * alto que queda libre y sus dibujos se achican con él. Si la ventana es bajísima, las
+     * tarjetas llegan a su mínimo y ahí sí se puede bajar (nunca se corta nada).
+     */
+    @media (min-width: 701px) {
+        body.portada {
+            display: flex;
+            min-height: 100dvh;
+            flex-direction: column;
+        }
+
+        .inicio {
+            display: flex;
+            padding-block: var(--espacio-24) var(--espacio-16);
+            flex: 1 1 auto;
+            flex-direction: column;
+        }
+
+        .selector-juegos {
+            display: flex;
+            flex: 1 1 auto;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Tope: en ventanas muy altas las tarjetas no se estiran de más. */
+        .grilla-juegos {
+            max-height: calc(var(--filas) * 24rem);
+            flex: 1 1 auto;
+            grid-auto-rows: minmax(0, 1fr);
+        }
+
+        .tarjeta-juego__imagen {
+            height: auto;
+            min-height: 5rem;
+            flex: 1 1 0;
+            container: portada-imagen / size;
+        }
+
+        .tarjeta-juego__contenido {
+            flex: none;
+        }
+
+        .tarjeta-juego__podio,
+        .tarjeta-juego__letras,
+        .tarjeta-juego__tablero {
+            transform: scale(var(--escala, 1));
+        }
+
+        .tarjeta-juego--circuito .tarjeta-juego__distancias {
+            flex: none;
+        }
+
+        body.portada .pie-sitio {
+            margin-top: 0;
+            padding-bottom: calc(var(--espacio-16) + env(safe-area-inset-bottom, 0px));
+        }
+
+        @container portada-imagen (max-height: 13rem) {
+            .tarjeta-juego__imagen > * {
+                --escala: 0.92;
+                --lupa: 5.70rem;
+                --pregunta: 2.39rem;
+            }
+        }
+
+        @container portada-imagen (max-height: 11.5rem) {
+            .tarjeta-juego__imagen > * {
+                --escala: 0.8;
+                --lupa: 4.96rem;
+                --pregunta: 2.08rem;
+            }
+        }
+
+        @container portada-imagen (max-height: 10rem) {
+            .tarjeta-juego__imagen > * {
+                --escala: 0.7;
+                --lupa: 4.34rem;
+                --pregunta: 1.82rem;
+            }
+        }
+
+        @container portada-imagen (max-height: 8.5rem) {
+            .tarjeta-juego__imagen > * {
+                --escala: 0.6;
+                --lupa: 3.72rem;
+                --pregunta: 1.56rem;
+            }
+        }
+
+        @container portada-imagen (max-height: 7rem) {
+            .tarjeta-juego__imagen > * {
+                --escala: 0.5;
+                --lupa: 3.10rem;
+                --pregunta: 1.50rem;
+            }
+        }
+
+        @container portada-imagen (max-height: 6rem) {
+            .tarjeta-juego__imagen > * {
+                --escala: 0.42;
+                --lupa: 2.60rem;
+                --pregunta: 1.50rem;
+            }
+        }
+    }
+
+    /* Notebooks: se ajustan los espacios, y el botón de días anteriores queda solo en el pie. */
+    @media (min-width: 64rem) and (max-height: 43.75rem) and (orientation: landscape) {
+        .inicio {
+            padding-block: var(--espacio-14) var(--espacio-12);
+        }
+
+        .selector-juegos__cabecera {
+            margin-bottom: var(--espacio-14);
+        }
+
+        .proxima-carrera {
+            padding-block: var(--espacio-8);
+        }
+
+        .inicio .enlace-archivo {
+            display: none;
+        }
+
+        body.portada .pie-sitio {
+            padding-block: var(--espacio-10);
+        }
     }
 }

@@ -1,0 +1,283 @@
+@layer base, juego, desafio, pagina;
+
+/*
+ * Portada en PC: los juegos son paneles inclinados, uno al lado del otro, del ancho de la cabecera.
+ * Cada miniatura (portada/panel-*.webp) es una foto alta y angosta; en celular y tablet siguen las
+ * tarjetas de portada.css. La próxima carrera va chica, en la línea del título.
+ */
+@layer pagina {
+    .tarjeta-juego .tarjeta-juego__imagen > .tarjeta-juego__panel {
+        display: none;
+    }
+
+    @media (min-width: 77rem) and (orientation: landscape) {
+        body.portada {
+            --lado: max(2.5rem, calc((100% - 100rem) / 2));
+            --corte-panel: 4rem;
+            /* Alto que sobra en pantallas altas: 58.5rem es lo que ocupa todo con los paneles enteros. */
+            --sobra: max(0rem, calc(100dvh - 58.5rem));
+        }
+
+        .inicio {
+            display: grid;
+            width: 100%;
+            padding-block: calc(var(--espacio-20) + var(--sobra) * 0.1) 0;
+            grid-template: auto minmax(0, 1fr) / minmax(0, 1fr);
+        }
+
+        .selector-juegos {
+            display: contents;
+        }
+
+        .selector-juegos__cabecera {
+            width: auto;
+            margin: 0 var(--lado) calc(var(--espacio-20) + var(--sobra) * 0.1);
+            grid-area: 1 / 1;
+        }
+
+        .progreso-dia {
+            width: 18rem;
+        }
+
+        .inicio .enlace-archivo {
+            display: none;
+        }
+
+        body.portada .pie-sitio {
+            width: auto;
+            margin: 0 var(--lado);
+            padding-block: var(--espacio-12);
+            border-top: 0;
+        }
+
+        /* ---------- Próxima carrera, en la línea del título ---------- */
+
+        .proxima-carrera:not([hidden]) {
+            display: flex;
+            width: auto;
+            margin: 0 0 calc(var(--espacio-20) + var(--sobra) * 0.1);
+            padding: 0;
+            background: none;
+            clip-path: none;
+            grid-area: 1 / 1;
+            gap: var(--espacio-14);
+            align-items: center;
+            align-self: end;
+            justify-self: center;
+        }
+
+        .proxima-carrera::after {
+            display: none;
+        }
+
+        .proxima-carrera__trazado {
+            width: 3rem;
+            height: 2.75rem;
+            object-fit: contain;
+        }
+
+        .proxima-carrera__titulo {
+            gap: 0;
+        }
+
+        .proxima-carrera__fecha,
+        .proxima-carrera__lugar {
+            padding: 0;
+            color: var(--blanco);
+            background: none;
+            clip-path: none;
+        }
+
+        .proxima-carrera__fecha {
+            color: var(--color-texto-suave);
+            font-size: var(--texto-s);
+        }
+
+        .proxima-carrera__lugar {
+            font-size: var(--texto-xl);
+            line-height: 1;
+        }
+
+        .proxima-carrera .proxima-carrera__ganador {
+            display: none;
+        }
+
+        .proxima-carrera__reloj {
+            padding-left: var(--espacio-14);
+            border-left: 0.0625rem solid var(--linea);
+            gap: var(--espacio-12);
+        }
+
+        .proxima-carrera__tile,
+        .proxima-carrera__tile--segundos {
+            min-width: 1.75rem;
+            padding: 0;
+            color: var(--blanco);
+            background: none;
+            clip-path: none;
+        }
+
+        .proxima-carrera__tile b {
+            font-size: var(--texto-xl);
+        }
+
+        .proxima-carrera__tile small,
+        .proxima-carrera__tile--segundos small {
+            color: var(--color-texto-suave);
+        }
+
+        /* ---------- Paneles ---------- */
+
+        .grilla-juegos {
+            display: flex;
+            width: auto;
+            height: 100%;
+            max-height: 44rem;
+            margin: 0 var(--lado);
+            overflow: hidden;
+            align-self: start;
+            gap: 0;
+            grid-area: 2 / 1;
+        }
+
+        /* Los paneles son oscuros con cualquier tema: fijan sus colores en vez de heredarlos. */
+        .grilla-juegos .tarjeta-juego {
+            --blanco: #f5f5f5;
+            --tinta: #111216;
+            --gris-1: #16161b;
+            --gris-2: #2f3039;
+            --linea: #44454f;
+            --texto-claro: #cfd0d7;
+            --color-texto-suave: #b4b5be;
+            --asfalto-profundo: #090a0c;
+            --fondo-panel: #1a1b21;
+            position: relative;
+            margin-left: calc(-1 * var(--corte-panel) + 0.75rem);
+            color: #f5f5f5;
+            background: var(--fondo-panel);
+            clip-path: polygon(var(--corte-panel) 0, 100% 0, calc(100% - var(--corte-panel)) 100%, 0 100%);
+            flex: 1 1 0;
+            transition: flex-grow 320ms cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+
+        .grilla-juegos .tarjeta-juego:first-child {
+            margin-left: 0;
+        }
+
+        .grilla-juegos .tarjeta-juego:focus-visible {
+            flex-grow: 1.3;
+        }
+
+        @media (hover: hover) {
+            .grilla-juegos .tarjeta-juego:hover {
+                flex-grow: 1.3;
+            }
+        }
+
+        .grilla-juegos .tarjeta-juego__imagen {
+            position: absolute;
+            inset: 0;
+            display: block;
+            min-height: 0;
+        }
+
+        /* Oscurece abajo, para que el nombre se lea sobre cualquier foto. */
+        .grilla-juegos .tarjeta-juego::after {
+            display: block;
+            z-index: 1;
+            background: linear-gradient(transparent calc(100% - 15rem), rgb(6 6 8 / 82%) calc(100% - 8rem), rgb(6 6 8 / 92%));
+            box-shadow: none;
+        }
+
+        .grilla-juegos .tarjeta-juego .tarjeta-juego__contenido {
+            position: relative;
+            z-index: 2;
+            display: grid;
+            min-height: 0;
+            margin-top: auto;
+            padding: 0 calc(var(--corte-panel) + 0.5rem) var(--espacio-24) 2rem;
+            border: 0;
+            color: #f5f5f5;
+            background: none;
+            gap: var(--espacio-12);
+            justify-items: start;
+        }
+
+        .grilla-juegos .tarjeta-juego__nombre {
+            max-width: 6em;
+            font-size: 2.125rem;
+            line-height: 0.95;
+        }
+
+        /* El botón siempre está: cambia de texto y color cuando el juego ya se terminó. */
+        .grilla-juegos .tarjeta-juego .tarjeta-juego__jugar {
+            display: block;
+            background: var(--fondo-acento);
+        }
+
+        .grilla-juegos .tarjeta-juego:is([data-estado="acertado"], [data-estado="fallado"]) .tarjeta-juego__jugar {
+            font-size: 0;
+        }
+
+        .grilla-juegos .tarjeta-juego:is([data-estado="acertado"], [data-estado="fallado"]) .tarjeta-juego__jugar::after {
+            font-size: var(--texto-m);
+        }
+
+        .grilla-juegos .tarjeta-juego[data-estado="acertado"] .tarjeta-juego__jugar {
+            background: #14754a;
+        }
+
+        .grilla-juegos .tarjeta-juego[data-estado="acertado"] .tarjeta-juego__jugar::after {
+            content: "Resuelto";
+        }
+
+        .grilla-juegos .tarjeta-juego[data-estado="fallado"] .tarjeta-juego__jugar {
+            background: #50515b;
+        }
+
+        .grilla-juegos .tarjeta-juego[data-estado="fallado"] .tarjeta-juego__jugar::after {
+            content: "Terminado";
+        }
+
+        .grilla-juegos .tarjeta-juego:focus-visible .tarjeta-juego__jugar {
+            outline: 0.1875rem solid #f5f5f5;
+            outline-offset: -0.1875rem;
+        }
+
+        /* La racha, sobre negro para que se lea arriba de cualquier foto. */
+        .grilla-juegos .tarjeta-juego__racha {
+            background: #111216;
+        }
+
+        /* La miniatura del panel reemplaza al dibujo de la tarjeta, que queda para celular y tablet. */
+        .grilla-juegos .tarjeta-juego__imagen > * {
+            display: none;
+        }
+
+        .grilla-juegos .tarjeta-juego__imagen > .tarjeta-juego__panel {
+            position: absolute;
+            inset: 0;
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: 50% 0;
+            max-width: none;
+            padding: 0;
+            filter: none;
+            clip-path: none;
+            transform: none;
+        }
+
+        /* Los números 1, 2 y 3 van contra la diagonal: que no los corte. */
+        .grilla-juegos .tarjeta-juego--top10 .tarjeta-juego__imagen > .tarjeta-juego__panel {
+            object-position: 0 0;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .grilla-juegos .tarjeta-juego {
+            transition: none;
+        }
+    }
+}

@@ -1,10 +1,10 @@
 ---
 // Tarjeta de un juego en la portada. La imagen va en el slot; la insignia de
 // racha y el estado del día (en PC, el color de la franja del zócalo) los completa
-// src/scripts/portada.ts con lo guardado. Un juego que todavía no esté en JUEGOS
+// src/scripts/portada.ts con lo guardado. En PC se ve la miniatura portada/panel-<id>.webp. Un juego que todavía no esté en JUEGOS
 // puede pasar su id, nombre y dirección a mano.
 import { obtenerJuego, type JuegoId } from "../lib/juegos";
-import { urlJuego } from "../lib/rutas";
+import { urlImagen, urlJuego } from "../lib/rutas";
 
 type Props = { juego: JuegoId } | { id: string; nombre: string; href: string };
 
@@ -16,7 +16,10 @@ const { id, nombre, href } =
 ---
 
 <a class={`tarjeta-juego tarjeta-juego--${id} caja-chaflan`} href={href} data-juego={id}>
-    <span class="tarjeta-juego__imagen"><slot /></span>
+    <span class="tarjeta-juego__imagen"><slot />{
+            // Lazy: en celular está oculta y así no se descarga.
+            "juego" in props && <img class="tarjeta-juego__panel" src={urlImagen(`portada/panel-${id}.webp`)} alt="" width="800" height="1520" loading="lazy" />
+        }</span>
     <span class="tarjeta-juego__contenido">
         <strong class="tarjeta-juego__nombre">{nombre}</strong>
         <span class="tarjeta-juego__jugar" aria-hidden="true">Jugar</span>

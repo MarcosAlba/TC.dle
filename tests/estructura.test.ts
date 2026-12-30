@@ -4,7 +4,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { JUEGOS } from "../src/lib/juegos";
+import { JUEGOS, JUEGOS_PAUSADOS, TODOS_LOS_JUEGOS } from "../src/lib/juegos";
 
 const raiz = path.resolve(import.meta.dirname, "..");
 const leer = (relativa: string) => readFileSync(path.join(raiz, relativa), "utf8");
@@ -14,7 +14,7 @@ const clasesDe = (...fuentes: string[]) => fuentes.join("\n");
 
 describe("páginas de juego", () => {
     it("hay una por juego y mantienen el nombre de archivo de los links compartidos", () => {
-        expect(PAGINAS.map((archivo) => archivo.replace(".astro", ".html")).sort()).toEqual(JUEGOS.map((juego) => juego.archivo).sort());
+        expect(PAGINAS.map((archivo) => archivo.replace(".astro", ".html")).sort()).toEqual(TODOS_LOS_JUEGOS.map((juego) => juego.archivo).sort());
     });
 
     it.each(PAGINAS)("%s usa el layout de juego, la presentación y un único componente en el cliente", (pagina) => {
@@ -190,5 +190,23 @@ describe("encabezado de los juegos", () => {
         expect(lee("src/layouts/PaginaJuego.astro")).toContain("<EncabezadoJuego juegoActual={id} />");
         expect(lee("src/components/EncabezadoJuego.astro")).toContain("data-boton-estadisticas");
         expect(lee("src/components/EncabezadoJuego.astro")).not.toContain("pestanas-juegos");
+    });
+});
+
+describe("juegos pausados", () => {
+    it("no se ofrecen en ningún lado y su dirección lleva a la portada", () => {
+        const redirecciones = JSON.stringify(JSON.parse(leer("vercel.json")).redirects ?? []);
+        for (const id of JUEGOS_PAUSADOS) {
+            const juego = TODOS_LOS_JUEGOS.find((item) => item.id === id)!;
+            expect(JUEGOS).not.toContain(juego);
+            expect(redirecciones, "falta la redirección de " + id).toContain(juego.archivo.replace(".html", ""));
+        }
+    });
+
+    it("un juego que vuelve no queda redirigido", () => {
+        const redirecciones = JSON.stringify(JSON.parse(leer("vercel.json")).redirects ?? []);
+        for (const juego of JUEGOS) {
+            expect(redirecciones).not.toContain(juego.archivo.replace(".html", ""));
+        }
     });
 });

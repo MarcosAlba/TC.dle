@@ -4,16 +4,19 @@ import ProximaCarrera from "../components/ProximaCarrera.astro";
 import TarjetaJuego from "../components/TarjetaJuego.astro";
 import Pagina from "../layouts/Pagina.astro";
 import { dejarLogoQuieto } from "../lib/inicio-pagina";
+import { JUEGOS, type JuegoId } from "../lib/juegos";
 import { ruta, urlImagen } from "../lib/rutas";
 import "../styles/portada.css";
+import "../styles/paneles.css";
 import { huellaScript } from "../lib/huella-script";
 
+const activo = (id: JuegoId) => JUEGOS.some((juego) => juego.id === id);
 const scriptLogo = `(${dejarLogoQuieto})();`;
 // Astro no calcula la huella de los scripts is:inline: sin esto la política de contenido lo bloquearía.
 Astro.csp?.insertScriptHash(huellaScript(scriptLogo));
 ---
 
-<Pagina titulo="TCdle" descripcion="Elegí uno de los ocho desafíos diarios de TCdle." claseBody="portada">
+<Pagina titulo="TCdle" descripcion={`Elegí uno de los ${JUEGOS.length} desafíos diarios de TCdle.`} claseBody="portada">
     <header class="encabezado-inicio">
         <img class="logo-inicio logo-inicio--normal" src={urlImagen("tcdle-logo-frenada.svg")} alt="TCdle" width="1570" height="384" />
         <!-- Lazy: oculto fuera de Halloween, así no se descarga el resto del año. -->
@@ -37,9 +40,9 @@ Astro.csp?.insertScriptHash(huellaScript(scriptLogo));
                 <div id="progreso-dia" class="progreso-dia" hidden>
                     <p class="progreso-dia__texto"><span>Completados</span> <b id="progreso-dia-cuenta"></b></p>
                     <span class="progreso-dia__barra" aria-hidden="true">
-                        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                        {JUEGOS.map(() => <i />)}
                     </span>
-                    <!-- Con los ocho terminados: el resumen del día en un solo mensaje. -->
+                    <!-- Con todos terminados: el resumen del día en un solo mensaje. -->
                     <button id="compartir-dia" class="progreso-dia__compartir" type="button" hidden>Compartir el día</button>
                 </div>
             </div>
@@ -52,7 +55,7 @@ Astro.csp?.insertScriptHash(huellaScript(scriptLogo));
                         class="tarjeta-juego__medio"
                         src={urlImagen("pilotos/mini/julian_santero.webp")}
                         srcset={`${urlImagen("pilotos/mini/julian_santero.webp")} 240w, ${urlImagen("pilotos/julian_santero.webp")} 500w`}
-                        sizes="(max-width: 700px) 340px, 228px"
+                        sizes="(max-width: 700px) 340px, 560px"
                         alt=""
                         width="240"
                         height="240"
@@ -66,7 +69,7 @@ Astro.csp?.insertScriptHash(huellaScript(scriptLogo));
                     <img
                         class="tarjeta-juego__borrosa"
                         src={urlImagen("portada/auto-480.webp")}
-                        sizes="(max-width: 700px) 340px, 228px"
+                        sizes="(max-width: 700px) 340px, 560px"
                         alt=""
                         width="480"
                         height="472"
@@ -75,7 +78,7 @@ Astro.csp?.insertScriptHash(huellaScript(scriptLogo));
                         class="tarjeta-juego__nitida"
                         src={urlImagen("portada/auto-480.webp")}
                         srcset={`${urlImagen("portada/auto-480.webp")} 480w, ${urlImagen("autos/agustin_canapino_2026.webp")} 915w`}
-                        sizes="(max-width: 700px) 340px, 228px"
+                        sizes="(max-width: 700px) 340px, 560px"
                         alt=""
                         width="480"
                         height="472"
@@ -121,6 +124,7 @@ Astro.csp?.insertScriptHash(huellaScript(scriptLogo));
                     </span>
                 </TarjetaJuego>
 
+                {activo("grilla") && (
                 <TarjetaJuego juego="grilla">
                     <span class="tarjeta-juego__tablero" aria-hidden="true">
                         <i><img src={urlImagen("pilotos/mini/julian_santero.webp")} alt="" /></i><i>+</i><i>+</i>
@@ -128,9 +132,11 @@ Astro.csp?.insertScriptHash(huellaScript(scriptLogo));
                         <i>+</i><i>+</i><i><img src={urlImagen("pilotos/mini/mariano_werner.webp")} alt="" /></i>
                     </span>
                 </TarjetaJuego>
+                )}
 
+                {activo("conexiones") && (
                 <TarjetaJuego juego="conexiones">
-                    <!-- Conexiones: cuatro pilotos unidos por hilos a un "?": ¿qué tienen en común? -->
+                    {/* Conexiones: cuatro pilotos unidos por hilos a un "?": ¿qué tienen en común? */}
                     <span class="tarjeta-juego__lamina tarjeta-juego__hilos" aria-hidden="true">
                         <svg viewBox="0 0 200 184"><path d="M100 92 30 28M100 92 170 28M100 92 30 156M100 92 170 156"></path></svg>
                         <img src={urlImagen("pilotos/mini/matias_rossi.webp")} alt="" />
@@ -140,6 +146,7 @@ Astro.csp?.insertScriptHash(huellaScript(scriptLogo));
                         <b>?</b>
                     </span>
                 </TarjetaJuego>
+                )}
             </div>
         </section>
 

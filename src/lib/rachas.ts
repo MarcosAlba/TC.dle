@@ -2,7 +2,7 @@
 // "rachasTCdle" como { piloto: { fecha, racha }, ... }.
 import { leerJson, type Almacenamiento } from "./almacenamiento";
 import { obtenerFechaAnterior, obtenerFechaLocal } from "./fechas";
-import { JUEGOS, type Juego, type JuegoId } from "./juegos";
+import { JUEGOS, TODOS_LOS_JUEGOS, type Juego, type JuegoId } from "./juegos";
 
 export const CLAVE_RACHAS = "rachasTCdle";
 
@@ -26,7 +26,7 @@ export function registrarResultadoRacha(
     fecha: string,
     acerto: boolean
 ): void {
-    const juego = JUEGOS.find((item) => item.clavePartida === clavePartida);
+    const juego = TODOS_LOS_JUEGOS.find((item) => item.clavePartida === clavePartida);
     if (!juego) {
         return;
     }

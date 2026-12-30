@@ -172,8 +172,8 @@ describe("conexión entre juegos", () => {
         expect(obtenerSiguienteJuego("auto", lista)?.id).toBe("wordle");
         expect(obtenerSiguienteJuego("wordle", lista)?.id).toBe("top10");
         expect(obtenerSiguienteJuego("top10", lista)?.id).toBe("trayectoria");
-        expect(obtenerSiguienteJuego("conexiones", lista)?.id).toBe("piloto");
-        expect(contarPendientes("piloto", lista)).toBe(6);
+        expect(obtenerSiguienteJuego("trayectoria", lista)?.id).toBe("piloto");
+        expect(contarPendientes("piloto", lista)).toBe(4);
     });
 
     it("sin pendientes no hay siguiente", () => {
@@ -184,8 +184,6 @@ describe("conexión entre juegos", () => {
             wordle: "acertado",
             top10: "fallado",
             trayectoria: "acertado",
-            grilla: "fallado",
-            conexiones: "acertado",
         });
 
         expect(obtenerSiguienteJuego("piloto", lista)).toBeNull();

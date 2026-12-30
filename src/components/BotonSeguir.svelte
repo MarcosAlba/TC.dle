@@ -1,6 +1,6 @@
 <script lang="ts">
     // Al terminar: el próximo juego pendiente de hoy, a un toque ("Seguí: Auto · quedan 7").
-    // Con los ocho hechos lleva a la portada, donde se comparte el día. Se dibuja recién con
+    // Con todos hechos lleva a la portada, donde se comparte el día. Se dibuja recién con
     // la partida terminada, cuando su resultado ya está guardado.
     import { obtenerAlmacenamiento } from "../lib/almacenamiento";
     import type { JuegoId } from "../lib/juegos";

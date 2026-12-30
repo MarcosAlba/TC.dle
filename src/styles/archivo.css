@@ -142,10 +142,10 @@
     }
 
     /* Una rayita por juego, inclinada como los cortes de los zócalos. */
-    /* Una marca por juego: con ocho van en dos filas de cuatro, para que entren en el casillero del día. */
+    /* Una marca por juego: con seis van en dos filas de tres, para que entren en el casillero del día. */
     .archivo__marcas {
         display: grid;
-        grid-template-columns: repeat(4, 0.75rem);
+        grid-template-columns: repeat(3, 0.75rem);
         gap: 0.1875rem 0.25rem;
     }
 

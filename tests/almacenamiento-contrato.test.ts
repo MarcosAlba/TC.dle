@@ -6,7 +6,7 @@ import { describe, expect, it } from "vitest";
 import { crearAlmacenamientoEnMemoria } from "../src/lib/almacenamiento";
 import { crearDatoDiario } from "../src/lib/dato-diario";
 import { MILISEGUNDOS_POR_DIA, obtenerFechaLocal } from "../src/lib/fechas";
-import { JUEGOS, obtenerJuego } from "../src/lib/juegos";
+import { TODOS_LOS_JUEGOS, obtenerJuego } from "../src/lib/juegos";
 import { crearPartidaDiaria } from "../src/lib/partida";
 import { obtenerEstadoJuego, obtenerEstadoJuegos, obtenerProgresoJuego } from "../src/lib/rachas";
 import { crearPartidaExtra } from "../src/lib/partida-extra";
@@ -18,7 +18,7 @@ const ayer = obtenerFechaLocal(new Date(Date.now() - MILISEGUNDOS_POR_DIA));
 
 describe("contrato de localStorage", () => {
     it("las claves y los ids de cada modo no pueden cambiar de nombre", () => {
-        expect(JUEGOS.map(({ id, clavePartida }) => [id, clavePartida]), "Cambiaron las claves de partida guardadas en el navegador").toEqual([
+        expect(TODOS_LOS_JUEGOS.map(({ id, clavePartida }) => [id, clavePartida]), "Cambiaron las claves de partida guardadas en el navegador").toEqual([
             ["piloto", "partidaTCdle"],
             ["auto", "partidaTCdleAuto"],
             ["circuito", "partidaTCdleCircuito"],
@@ -28,7 +28,7 @@ describe("contrato de localStorage", () => {
             ["grilla", "partidaTCdleGrilla"],
             ["conexiones", "partidaTCdleConexiones"],
         ]);
-        expect(JUEGOS.map(({ claveIntro }) => claveIntro)).toEqual([
+        expect(TODOS_LOS_JUEGOS.map(({ claveIntro }) => claveIntro)).toEqual([
             "tcdleIntroPilotoVista",
             "tcdleIntroAutoVista",
             "tcdleIntroCircuitoVista",
@@ -120,8 +120,6 @@ describe("contrato de localStorage", () => {
             wordle: { estado: "pendiente", racha: 0 },
             top10: { estado: "pendiente", racha: 0 },
             trayectoria: { estado: "pendiente", racha: 0 },
-            grilla: { estado: "pendiente", racha: 0 },
-            conexiones: { estado: "pendiente", racha: 0 },
         });
     });
 
