@@ -1,0 +1,398 @@
+{
+    "1": {
+        "tipo": "carrerasGanadas",
+        "valor": 22
+    },
+    "2": {
+        "tipo": "carrerasGanadas",
+        "valor": 4
+    },
+    "3": {
+        "tipo": "carrerasGanadas",
+        "valor": 7
+    },
+    "4": {
+        "tipo": "series",
+        "valor": 2
+    },
+    "5": {
+        "tipo": "carrerasGanadas",
+        "valor": 3
+    },
+    "6": {
+        "tipo": "carrerasGanadas",
+        "valor": 5
+    },
+    "7": {
+        "tipo": "carrerasCorridas",
+        "valor": 25
+    },
+    "8": {
+        "tipo": "carrerasGanadas",
+        "valor": 32
+    },
+    "9": {
+        "tipo": "carrerasGanadas",
+        "valor": 27
+    },
+    "10": {
+        "tipo": "series",
+        "valor": 2
+    },
+    "11": {
+        "tipo": "carrerasGanadas",
+        "valor": 8
+    },
+    "12": {
+        "tipo": "carrerasGanadas",
+        "valor": 4
+    },
+    "13": {
+        "tipo": "series",
+        "valor": 3
+    },
+    "14": {
+        "tipo": "carrerasCorridas",
+        "valor": 29
+    },
+    "15": {
+        "tipo": "carrerasGanadas",
+        "valor": 10
+    },
+    "16": {
+        "tipo": "carrerasGanadas",
+        "valor": 2
+    },
+    "17": {
+        "tipo": "carrerasCorridas",
+        "valor": 80
+    },
+    "18": {
+        "tipo": "carrerasGanadas",
+        "valor": 2
+    },
+    "19": {
+        "tipo": "carrerasGanadas",
+        "valor": 3
+    },
+    "20": {
+        "tipo": "carrerasCorridas",
+        "valor": 227
+    },
+    "21": {
+        "tipo": "carrerasCorridas",
+        "valor": 20
+    },
+    "22": {
+        "tipo": "series",
+        "valor": 2
+    },
+    "23": {
+        "tipo": "carrerasGanadas",
+        "valor": 10
+    },
+    "24": {
+        "tipo": "carrerasCorridas",
+        "valor": 21
+    },
+    "25": {
+        "tipo": "carrerasCorridas",
+        "valor": 104
+    },
+    "26": {
+        "tipo": "carrerasGanadas",
+        "valor": 2
+    },
+    "27": {
+        "tipo": "carrerasCorridas",
+        "valor": 72
+    },
+    "28": {
+        "tipo": "carrerasGanadas",
+        "valor": 2
+    },
+    "29": {
+        "tipo": "carrerasCorridas",
+        "valor": 2
+    },
+    "30": {
+        "tipo": "carrerasCorridas",
+        "valor": 3
+    },
+    "31": {
+        "tipo": "carrerasGanadas",
+        "valor": 9
+    },
+    "32": {
+        "tipo": "series",
+        "valor": 1
+    },
+    "33": {
+        "tipo": "carrerasGanadas",
+        "valor": 1
+    },
+    "34": {
+        "tipo": "carrerasCorridas",
+        "valor": 26
+    },
+    "35": {
+        "tipo": "carrerasGanadas",
+        "valor": 2
+    },
+    "36": {
+        "tipo": "carrerasCorridas",
+        "valor": 89
+    },
+    "37": {
+        "tipo": "carrerasGanadas",
+        "valor": 4
+    },
+    "38": {
+        "tipo": "carrerasGanadas",
+        "valor": 9
+    },
+    "39": {
+        "tipo": "carrerasGanadas",
+        "valor": 2
+    },
+    "40": {
+        "tipo": "carrerasGanadas",
+        "valor": 1
+    },
+    "41": {
+        "tipo": "carrerasCorridas",
+        "valor": 29
+    },
+    "42": {
+        "tipo": "carrerasCorridas",
+        "valor": 14
+    },
+    "43": {
+        "tipo": "carrerasCorridas",
+        "valor": 15
+    },
+    "44": {
+        "tipo": "carrerasCorridas",
+        "valor": 102
+    },
+    "45": {
+        "tipo": "carrerasCorridas",
+        "valor": 258
+    },
+    "46": {
+        "tipo": "carrerasCorridas",
+        "valor": 67
+    },
+    "47": {
+        "tipo": "carrerasGanadas",
+        "valor": 27
+    },
+    "48": {
+        "tipo": "series",
+        "valor": 1
+    },
+    "49": {
+        "tipo": "series",
+        "valor": 1
+    },
+    "50": {
+        "tipo": "carrerasGanadas",
+        "valor": 1
+    },
+    "51": {
+        "tipo": "carrerasCorridas",
+        "valor": 9
+    },
+    "52": {
+        "tipo": "carrerasGanadas",
+        "valor": 7
+    },
+    "53": {
+        "tipo": "series",
+        "valor": 4
+    },
+    "54": {
+        "tipo": "carrerasCorridas",
+        "valor": 26
+    },
+    "55": {
+        "tipo": "carrerasCorridas",
+        "valor": 14
+    },
+    "56": {
+        "tipo": "carrerasCorridas",
+        "valor": 12
+    },
+    "57": {
+        "tipo": "series",
+        "valor": 1
+    },
+    "58": {
+        "tipo": "carrerasCorridas",
+        "valor": 15
+    },
+    "59": {
+        "tipo": "carrerasGanadas",
+        "valor": 6
+    },
+    "60": {
+        "tipo": "carrerasGanadas",
+        "valor": 1
+    },
+    "61": {
+        "tipo": "carrerasCorridas",
+        "valor": 2
+    },
+    "62": {
+        "tipo": "carrerasCorridas",
+        "valor": 11
+    },
+    "63": {
+        "tipo": "series",
+        "valor": 4
+    },
+    "64": {
+        "tipo": "carrerasGanadas",
+        "valor": 7
+    },
+    "65": {
+        "tipo": "carrerasGanadas",
+        "valor": 4
+    },
+    "66": {
+        "tipo": "carrerasGanadas",
+        "valor": 6
+    },
+    "67": {
+        "tipo": "carrerasGanadas",
+        "valor": 43
+    },
+    "68": {
+        "tipo": "carrerasGanadas",
+        "valor": 56
+    },
+    "69": {
+        "tipo": "carrerasGanadas",
+        "valor": 21
+    },
+    "70": {
+        "tipo": "carrerasGanadas",
+        "valor": 22
+    },
+    "71": {
+        "tipo": "carrerasGanadas",
+        "valor": 20
+    },
+    "72": {
+        "tipo": "carrerasGanadas",
+        "valor": 50
+    },
+    "73": {
+        "tipo": "carrerasGanadas",
+        "valor": 16
+    },
+    "74": {
+        "tipo": "carrerasGanadas",
+        "valor": 46
+    },
+    "75": {
+        "tipo": "carrerasGanadas",
+        "valor": 33
+    },
+    "76": {
+        "tipo": "carrerasGanadas",
+        "valor": 15
+    },
+    "77": {
+        "tipo": "carrerasGanadas",
+        "valor": 10
+    },
+    "78": {
+        "tipo": "carrerasGanadas",
+        "valor": 5
+    },
+    "79": {
+        "tipo": "carrerasGanadas",
+        "valor": 11
+    },
+    "80": {
+        "tipo": "carrerasGanadas",
+        "valor": 27
+    },
+    "81": {
+        "tipo": "carrerasGanadas",
+        "valor": 24
+    },
+    "82": {
+        "tipo": "carrerasGanadas",
+        "valor": 16
+    },
+    "83": {
+        "tipo": "carrerasGanadas",
+        "valor": 6
+    },
+    "84": {
+        "tipo": "carrerasGanadas",
+        "valor": 32
+    },
+    "85": {
+        "tipo": "carrerasGanadas",
+        "valor": 4
+    },
+    "86": {
+        "tipo": "carrerasGanadas",
+        "valor": 8
+    },
+    "87": {
+        "tipo": "carrerasGanadas",
+        "valor": 3
+    },
+    "88": {
+        "tipo": "carrerasGanadas",
+        "valor": 1
+    },
+    "89": {
+        "tipo": "carrerasGanadas",
+        "valor": 3
+    },
+    "90": {
+        "tipo": "carrerasGanadas",
+        "valor": 3
+    },
+    "91": {
+        "tipo": "carrerasGanadas",
+        "valor": 3
+    },
+    "92": {
+        "tipo": "carrerasGanadas",
+        "valor": 8
+    },
+    "93": {
+        "tipo": "carrerasGanadas",
+        "valor": 11
+    },
+    "94": {
+        "tipo": "carrerasGanadas",
+        "valor": 9
+    },
+    "95": {
+        "tipo": "carrerasGanadas",
+        "valor": 18
+    },
+    "96": {
+        "tipo": "carrerasGanadas",
+        "valor": 9
+    },
+    "97": {
+        "tipo": "carrerasGanadas",
+        "valor": 15
+    },
+    "98": {
+        "tipo": "carrerasGanadas",
+        "valor": 27
+    },
+    "99": {
+        "tipo": "carrerasGanadas",
+        "valor": 8
+    }
+}

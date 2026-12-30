@@ -9,6 +9,7 @@
     import { palabraIntentos } from "../lib/intentos";
     import { crearPartidaDiaria } from "../lib/partida";
     import { urlSitio } from "../lib/rutas";
+    import { etiquetas, vigentes } from "../lib/altas";
     import { obtenerSeleccionDiaria } from "../lib/seleccion-diaria";
     import {
         ANIMACION_FILA,
@@ -34,7 +35,11 @@
     // Hoy, o un día anterior del archivo (?dia=AAAA-MM-DD): ver lib/dia-juego.ts.
     const dia = leerDiaJuego(location.search);
     const fecha = dia.fecha;
-    const palabraDelDia = obtenerSeleccionDiaria(filtrarPalabrasJugables(palabras), "wordle", dia.fechaSeleccion)!;
+    const palabraDelDia = obtenerSeleccionDiaria(
+        vigentes(filtrarPalabrasJugables(palabras), "palabras", etiquetas.palabras, dia.fechaSeleccion),
+        "wordle",
+        dia.fechaSeleccion
+    )!;
     const largo = palabraDelDia.length;
     const maximoIntentos = largo + 1;
 

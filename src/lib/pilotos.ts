@@ -114,8 +114,9 @@ export function compararPiloto(intento: Piloto, secreto: Piloto, ahora: Date = n
 export const ETIQUETAS_ESTADISTICA = {
     carrerasGanadas: "Carreras ganadas",
     series: "Series ganadas",
-    clasificaciones: "Clasificaciones",
-    carrerasCorridas: "Carreras corridas",
+    clasificaciones: "Poles",
+    // Se cuentan de las finales: un fin de semana sin final (abandono en las series) no entra.
+    carrerasCorridas: "Finales corridas",
 } as const;
 
 export interface PistaPiloto {
@@ -126,29 +127,37 @@ export interface PistaPiloto {
     texto: string | null;
 }
 
-/** Las tres fichas de pistas del piloto del día; una cuyo dato no está cargado no tiene texto. */
+/**
+ * Las tres fichas de pistas del piloto del día, de la que menos ayuda a la que más:
+ * la estadística ubica al piloto sin nombrarlo, el número achica mucho para quien
+ * sigue el TC y el dato peculiar suele cerrar la respuesta. Una cuyo dato no está
+ * cargado no tiene texto (y no se muestra).
+ */
 export function obtenerPistasPiloto(piloto: Piloto): PistaPiloto[] {
     const estadistica = piloto.estadisticaDestacada;
 
     return [
         {
-            id: "numero",
-            nombre: "Número de auto",
-            intentos: 3,
-            texto:
-                piloto.numeroAuto === null || piloto.numeroAuto === undefined
-                    ? null
-                    : (piloto.retirado ? "Corría" : "Corre") + " con el número " + piloto.numeroAuto + ".",
-        },
-        { id: "dato", nombre: "Dato peculiar", intentos: 5, texto: piloto.datoPeculiar || null },
-        {
             id: "estadistica",
             nombre: "Estadística",
-            intentos: 7,
+            intentos: 3,
             texto: estadistica
                 ? (ETIQUETAS_ESTADISTICA[estadistica.tipo] || "Estadística") + ": " + estadistica.valor + "."
                 : null,
         },
+        {
+            id: "numero",
+            nombre: "Número de auto",
+            intentos: 5,
+            // Los que ya no corren: el número de su última carrera en el TC.
+            texto:
+                piloto.numeroAuto === null || piloto.numeroAuto === undefined
+                    ? null
+                    : piloto.retirado || piloto.ultimaTemporada !== undefined
+                      ? "En su última carrera de TC corrió con el número " + piloto.numeroAuto + "."
+                      : "Corre con el número " + piloto.numeroAuto + ".",
+        },
+        { id: "dato", nombre: "Dato peculiar", intentos: 7, texto: piloto.datoPeculiar || null },
     ];
 }
 

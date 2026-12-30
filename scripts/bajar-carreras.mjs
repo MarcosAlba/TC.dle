@@ -1,5 +1,6 @@
 // Baja del repo tcdle-resultados el catálogo de finales del TC
-// (src/data/carreras.json) y las fotos de la ACTC de los pilotos de esas
+// (src/data/carreras.json), los ganadores de series y poles de cada fecha
+// (src/data/sesiones.json) y las fotos de la ACTC de los pilotos de esas
 // carreras que no están en pilotos.json (public/assets/images/pilotos-carreras
 // y src/data/fotos-carreras.json).
 //
@@ -49,8 +50,47 @@ try {
     if (catalogo.version !== 1 || !Array.isArray(catalogo.carreras)) {
         throw new Error("El catálogo no tiene el formato esperado (version 1): hay que actualizar TCdle.");
     }
-    await writeFile(path.join(raiz, "src/data/carreras.json"), JSON.stringify(catalogo.carreras, null, 2) + "\n");
+    // Las finales nuevas entran al Top 10 desde mañana: si no, cambiaría la final de todos los
+    // días, incluida la de hoy y las del archivo (ver src/lib/altas.ts).
+    const archivoCarreras = path.join(raiz, "src/data/carreras.json");
+    const archivoAltas = path.join(raiz, "src/data/altas.json");
+    const anteriores = new Set(JSON.parse(await readFile(archivoCarreras, "utf8")).map((carrera) => carrera.id));
+    const quitadas = [...anteriores].filter((id) => !catalogo.carreras.some((carrera) => carrera.id === id));
+    if (quitadas.length) {
+        throw new Error(`El catálogo nuevo no trae finales que ya estaban (${quitadas.join(", ")}): cambiaría el Top 10 de los días pasados.`);
+    }
+    const altas = JSON.parse(await readFile(archivoAltas, "utf8"));
+    const manana = new Date(Date.now() - 3 * 60 * 60 * 1000 + 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
+    const nuevas = catalogo.carreras.filter((carrera) => !anteriores.has(carrera.id) && !altas.carreras[carrera.id]);
+    for (const carrera of nuevas) {
+        altas.carreras[carrera.id] = manana;
+    }
+    await writeFile(archivoCarreras, JSON.stringify(catalogo.carreras, null, 2) + "\n");
+    await writeFile(archivoAltas, JSON.stringify(altas, null, 4) + "\n");
     console.log(`${catalogo.carreras.length} carreras (${etiqueta ?? desde}, generado ${catalogo.generado})`);
+    if (nuevas.length) {
+        console.log(`${nuevas.length} finales nuevas entran al Top 10 desde el ${manana}: ${nuevas.map((carrera) => carrera.id).join(", ")}`);
+    }
+
+    // Ganadores de series y poles de cada fecha: las estadísticas de los pilotos (scripts/estadisticas.mjs).
+    // Los tags viejos no lo traen: entonces queda el que había.
+    const sesiones = await leer("datos/sesiones-tc.json").catch(() => null);
+    if (sesiones) {
+        if (sesiones.version !== 1 || !Array.isArray(sesiones.fechas)) {
+            throw new Error("Las sesiones no tienen el formato esperado (version 1): hay que actualizar TCdle.");
+        }
+        const minimas = sesiones.fechas.map(({ anio, fechaNro, fecha, series, pole }) => ({
+            anio,
+            fechaNro,
+            fecha,
+            series: series.map(({ piloto, numero }) => ({ piloto, numero })),
+            pole: pole && { piloto: pole.piloto, numero: pole.numero },
+        }));
+        await writeFile(path.join(raiz, "src/data/sesiones.json"), JSON.stringify(minimas, null, 1) + "\n");
+        console.log(`${minimas.length} fechas con ganadores de series y pole`);
+    } else {
+        console.log("Este tag no trae series ni poles (datos/sesiones-tc.json): quedan las que había.");
+    }
 
     const fotos = await leer("datos/fotos-pilotos.json");
     if (fotos.version !== 1 || !Array.isArray(fotos.fotos)) {
@@ -69,6 +109,9 @@ try {
     }
     await writeFile(path.join(raiz, "src/data/fotos-carreras.json"), JSON.stringify(faltantes, null, 2) + "\n");
     console.log(`${faltantes.length} fotos de pilotos sin foto propia en ${path.relative(raiz, carpetaFotos)}`);
+
+    // Con las finales, las series y las poles nuevas se recalcula la estadística de cada piloto.
+    await import("./estadisticas.mjs");
 } catch (error) {
     console.error(error instanceof Error ? error.message : error);
     process.exit(1);

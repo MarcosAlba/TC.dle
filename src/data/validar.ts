@@ -44,6 +44,7 @@ export function validarPilotos(pilotos: Piloto[]): void {
         exigir(typeof piloto.campeonTC === "boolean", `${donde}: campeonTC booleano`);
         exigir(Number.isInteger(piloto.anioDebutTC), `${donde}: anioDebutTC entero`);
         exigir(piloto.numeroAuto === null || Number.isInteger(piloto.numeroAuto), `${donde}: numeroAuto`);
+        exigir(piloto.ultimaTemporada === undefined || Number.isInteger(piloto.ultimaTemporada), `${donde}: ultimaTemporada entero`);
         exigir(piloto.datoPeculiar === null || esTextoNoVacio(piloto.datoPeculiar), `${donde}: datoPeculiar`);
 
         const estadistica = piloto.estadisticaDestacada;

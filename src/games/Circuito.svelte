@@ -22,6 +22,7 @@
     import { construirTextoCompartir, filaIntentos } from "../lib/compartir";
     import { rutaOculta } from "../lib/nombre-oculto.js";
     import { urlImagen, urlSitio } from "../lib/rutas";
+    import { etiquetas, vigentes } from "../lib/altas";
     import { obtenerSeleccionDiaria } from "../lib/seleccion-diaria";
     import { crearJuegoAdivinanza } from "./compartido/juego-adivinanza.svelte";
 
@@ -29,7 +30,7 @@
     // Hoy, o un día anterior del archivo (?dia=AAAA-MM-DD): ver lib/dia-juego.ts.
     const dia = leerDiaJuego(location.search);
     const fecha = dia.fecha;
-    const secreto = obtenerSeleccionDiaria(circuitos, "circuitos", dia.fechaSeleccion)!;
+    const secreto = obtenerSeleccionDiaria(vigentes(circuitos, "circuitos", etiquetas.circuitos, dia.fechaSeleccion), "circuitos", dia.fechaSeleccion)!;
     const etiqueta = (circuito: Circuito) => obtenerEtiquetaCircuito(circuito, circuitos);
 
     const juego = crearJuegoAdivinanza<Circuito, string>({

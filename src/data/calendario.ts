@@ -45,4 +45,13 @@ export const calendarioTC: Carrera[] = [
         circuitoResultados: "Roberto José Mouras - La Plata",
         largada: "2026-12-06T14:00:00-03:00",
     },
+    // Temporada 2027: por ahora la ACTC confirmó solo la sede de la primera fecha (calendario
+    // del 15/12/2026). Las demás se suman cuando se confirmen. La hora es la habitual.
+    {
+        fecha: 1,
+        lugar: "Rosario",
+        circuito: "rosario",
+        circuitoResultados: "Rosario- Santa Fe",
+        largada: "2027-02-14T14:00:00-03:00",
+    },
 ];

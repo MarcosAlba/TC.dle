@@ -4,10 +4,11 @@
  *
  * IMPORTANTE: el piloto, el auto, el circuito y la palabra de cada día salen
  * de mezclar cada catálogo con una semilla que depende de su ORDEN y su
- * CANTIDAD. Sumar, sacar o reordenar elementos cambia lo que sale cada día
- * para todos los jugadores (tests/seleccion-catalogos.test.ts lo avisa).
- * Para sumar uno sin romper nada de lo que ya salió hay que regenerar el
- * fixture a propósito: `node tests/fixtures/generar-seleccion.mjs`.
+ * CANTIDAD. Lo que se suma lleva fecha de alta en altas.json (de mañana en
+ * adelante): cada día se sortea solo entre lo que ya estaba (src/lib/altas.ts),
+ * así no cambia ningún día que ya salió. Después se regenera el fixture con
+ * `node tests/fixtures/generar-seleccion.mjs`, que se niega si cambia algún día
+ * hasta hoy. Sacar o reordenar lo que ya está sí cambia los días pasados.
  */
 
 /** "carrerasGanadas" > "series" > "clasificaciones" > "carrerasCorridas": se usa el primero que tenga sentido. */
@@ -43,11 +44,18 @@ export interface Piloto {
     anioDebutTC: number;
     /** Leyendas que ya no corren: la pista del número dice "Corría con…". */
     retirado?: boolean;
+    /**
+     * Dejó de correr en el TC después de esa temporada, pero no se lo marca `retirado`
+     * (eso lo sacaría de Conexiones y cambiaría días que ya salieron). Solo cambia el
+     * texto de la pista del número: "En su última carrera de TC corrió con el número…".
+     */
+    ultimaTemporada?: number;
     /** Foto, relativa a public/assets/images. La miniatura está en pilotos/mini/<nombre>.webp. */
     foto: string;
     /** Pistas extra del modo piloto: null mientras no se cargue el dato (no se muestra la pista). */
     numeroAuto: number | null;
     datoPeculiar: string | null;
+    /** No está en pilotos.json: se calcula de las finales (src/lib/estadisticas-pilotos.ts). */
     estadisticaDestacada: EstadisticaDestacada | null;
 }
 

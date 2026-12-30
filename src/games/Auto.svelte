@@ -29,6 +29,7 @@
     import { construirTextoCompartir, filaIntentos } from "../lib/compartir";
     import { rutaOculta } from "../lib/nombre-oculto.js";
     import { urlImagen, urlSitio } from "../lib/rutas";
+    import { etiquetas, vigentes } from "../lib/altas";
     import { obtenerSeleccionDiaria } from "../lib/seleccion-diaria";
     import { crearJuegoAdivinanza } from "./compartido/juego-adivinanza.svelte";
 
@@ -36,7 +37,7 @@
     // Hoy, o un día anterior del archivo (?dia=AAAA-MM-DD): ver lib/dia-juego.ts.
     const dia = leerDiaJuego(location.search);
     const fecha = dia.fecha;
-    const autoDelDia = obtenerSeleccionDiaria(autos, "autos", dia.fechaSeleccion)!;
+    const autoDelDia = obtenerSeleccionDiaria(vigentes(autos, "autos", etiquetas.autos, dia.fechaSeleccion), "autos", dia.fechaSeleccion)!;
     const secreto = pilotos.find((piloto) => piloto.id === autoDelDia.pilotoId)!;
     const anioDelAuto = autoDelDia.anio !== null && Number.isFinite(Number(autoDelDia.anio)) ? Number(autoDelDia.anio) : null;
     const datoAnio = crearDatoDiario<number>({ almacenamiento, clave: claveDelDia("partidaTCdleAutoAnio", dia), fecha });

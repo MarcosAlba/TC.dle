@@ -3,14 +3,15 @@
   "private": true,
   "description": "TCdle: juego diario de Turismo Carretera",
   "scripts": {
-    "dev": "node scripts/variantes-autos.mjs && astro dev",
-    "build": "node scripts/variantes-autos.mjs && astro build",
+    "dev": "node scripts/variantes-autos.mjs && node scripts/estadisticas.mjs && astro dev",
+    "build": "node scripts/variantes-autos.mjs && node scripts/estadisticas.mjs && astro build",
     "preview": "astro preview",
     "test": "vitest run",
     "check": "astro check && svelte-check --tsconfig ./tsconfig.json",
     "imagenes": "node scripts/optimizar-imagenes.mjs",
     "carreras": "node scripts/bajar-carreras.mjs",
-    "variantes": "node scripts/variantes-autos.mjs"
+    "variantes": "node scripts/variantes-autos.mjs",
+    "estadisticas": "node scripts/estadisticas.mjs"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",

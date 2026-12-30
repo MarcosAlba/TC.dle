@@ -6,6 +6,8 @@
     // se ve el mismo esqueleto que antes de que cargue la página.
     import type { Component } from "svelte";
     import type { FichaPiloto } from "../../lib/extra";
+    import { fichasVigentes } from "../../lib/altas";
+    import { leerDiaJuego } from "../../lib/dia-juego";
     import { ruta } from "../../lib/rutas";
 
     type Juego = "grilla" | "conexiones" | "trayectoria";
@@ -22,7 +24,9 @@
         if (!respuesta.ok) {
             throw new Error(String(respuesta.status));
         }
-        const fichas = (await respuesta.json()) as FichaPiloto[];
+        // Sin los pilotos que se suman después de ese día: así no cambia la grilla, las conexiones
+        // ni la campaña de los días que ya salieron (lib/altas.ts).
+        const fichas = fichasVigentes((await respuesta.json()) as FichaPiloto[], leerDiaJuego(location.search).fechaSeleccion);
         return { Juego: modulo.default, fichas };
     }
 

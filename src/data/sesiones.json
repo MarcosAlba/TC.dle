@@ -1,0 +1,5596 @@
+[
+ {
+  "anio": 2010,
+  "fechaNro": 1,
+  "fecha": "2010-02-21",
+  "series": [
+   {
+    "piloto": "Emanuel Moriatis",
+    "numero": 1
+   },
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 9
+   },
+   {
+    "piloto": "Guido Falaschi",
+    "numero": 35
+   }
+  ],
+  "pole": {
+   "piloto": "Emanuel Moriatis",
+   "numero": 1
+  }
+ },
+ {
+  "anio": 2010,
+  "fechaNro": 2,
+  "fecha": "2010-03-07",
+  "series": [
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 7
+   },
+   {
+    "piloto": "Omar Martínez",
+    "numero": 14
+   },
+   {
+    "piloto": "Gabriel Ponce de León",
+    "numero": 17
+   }
+  ],
+  "pole": {
+   "piloto": "Juan B. De Benedictis",
+   "numero": 20
+  }
+ },
+ {
+  "anio": 2010,
+  "fechaNro": 3,
+  "fecha": "2010-03-28",
+  "series": [
+   {
+    "piloto": "Juan B. De Benedictis",
+    "numero": 20
+   },
+   {
+    "piloto": "Lionel Ugalde",
+    "numero": 8
+   },
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 9
+   }
+  ],
+  "pole": {
+   "piloto": "Próspero Bonelli",
+   "numero": 31
+  }
+ },
+ {
+  "anio": 2010,
+  "fechaNro": 4,
+  "fecha": "2010-04-18",
+  "series": [
+   {
+    "piloto": "Gabriel Ponce de León",
+    "numero": 17
+   },
+   {
+    "piloto": "Lionel Ugalde",
+    "numero": 8
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 18
+   }
+  ],
+  "pole": {
+   "piloto": "Gabriel Ponce de León",
+   "numero": 17
+  }
+ },
+ {
+  "anio": 2010,
+  "fechaNro": 5,
+  "fecha": "2010-05-09",
+  "series": [
+   {
+    "piloto": "Mariano Altuna",
+    "numero": 2
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 18
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 13
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Altuna",
+   "numero": 2
+  }
+ },
+ {
+  "anio": 2010,
+  "fechaNro": 6,
+  "fecha": "2010-05-23",
+  "series": [
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 9
+   },
+   {
+    "piloto": "Tomás Urretavizcaya",
+    "numero": 175
+   },
+   {
+    "piloto": "Gabriel Ponce de León",
+    "numero": 17
+   }
+  ],
+  "pole": {
+   "piloto": "Jonatan Castellano",
+   "numero": 9
+  }
+ },
+ {
+  "anio": 2010,
+  "fechaNro": 7,
+  "fecha": "2010-06-13",
+  "series": [
+   {
+    "piloto": "Gabriel Ponce de León",
+    "numero": 17
+   },
+   {
+    "piloto": "Juan B. De Benedictis",
+    "numero": 20
+   },
+   {
+    "piloto": "Emiliano Spataro",
+    "numero": 21
+   }
+  ],
+  "pole": {
+   "piloto": "Gabriel Ponce de León",
+   "numero": 17
+  }
+ },
+ {
+  "anio": 2010,
+  "fechaNro": 8,
+  "fecha": "2010-07-04",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 13
+   },
+   {
+    "piloto": "Emanuel Moriatis",
+    "numero": 1
+   },
+   {
+    "piloto": "Norberto Fontana",
+    "numero": 6
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 13
+  }
+ },
+ {
+  "anio": 2010,
+  "fechaNro": 9,
+  "fecha": "2010-08-01",
+  "series": [
+   {
+    "piloto": "Gabriel Ponce de León",
+    "numero": 17
+   },
+   {
+    "piloto": "Mariano Altuna",
+    "numero": 2
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 11
+   }
+  ],
+  "pole": {
+   "piloto": "Gabriel Ponce de León",
+   "numero": 17
+  }
+ },
+ {
+  "anio": 2010,
+  "fechaNro": 10,
+  "fecha": "2010-08-15",
+  "series": [
+   {
+    "piloto": "Omar Tanoni",
+    "numero": 16
+   },
+   {
+    "piloto": "Gabriel Ponce de León",
+    "numero": 17
+   },
+   {
+    "piloto": "Juan Pablo Gianini",
+    "numero": 23
+   }
+  ],
+  "pole": {
+   "piloto": "Omar Tanoni",
+   "numero": 16
+  }
+ },
+ {
+  "anio": 2010,
+  "fechaNro": 11,
+  "fecha": "2010-09-05",
+  "series": [
+   {
+    "piloto": "Juan Marcos Angelini",
+    "numero": 36
+   },
+   {
+    "piloto": "Maximiliano Juan",
+    "numero": 28
+   },
+   {
+    "piloto": "Julio Catalán Magni",
+    "numero": 26
+   }
+  ],
+  "pole": {
+   "piloto": "Lionel Ugalde",
+   "numero": 8
+  }
+ },
+ {
+  "anio": 2010,
+  "fechaNro": 12,
+  "fecha": "2010-09-26",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 18
+   },
+   {
+    "piloto": "Ricardo Risatti",
+    "numero": 34
+   },
+   {
+    "piloto": "Juan Pablo Gianini",
+    "numero": 23
+   }
+  ],
+  "pole": {
+   "piloto": "Néstor Girolami",
+   "numero": 44
+  }
+ },
+ {
+  "anio": 2010,
+  "fechaNro": 13,
+  "fecha": "2010-10-10",
+  "series": [
+   {
+    "piloto": "Mariano Altuna",
+    "numero": 2
+   },
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 9
+   },
+   {
+    "piloto": "Lionel Ugalde",
+    "numero": 8
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 13
+  }
+ },
+ {
+  "anio": 2010,
+  "fechaNro": 14,
+  "fecha": "2010-10-31",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 18
+   },
+   {
+    "piloto": "Mariano Altuna",
+    "numero": 2
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 11
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 18
+  }
+ },
+ {
+  "anio": 2010,
+  "fechaNro": 15,
+  "fecha": "2010-11-14",
+  "series": [
+   {
+    "piloto": "Norberto Fontana",
+    "numero": 6
+   },
+   {
+    "piloto": "Guido Falaschi",
+    "numero": 35
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 13
+   }
+  ],
+  "pole": {
+   "piloto": "Norberto Fontana",
+   "numero": 6
+  }
+ },
+ {
+  "anio": 2010,
+  "fechaNro": 16,
+  "fecha": "2010-11-28",
+  "series": [
+   {
+    "piloto": "Norberto Fontana",
+    "numero": 6
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 11
+   },
+   {
+    "piloto": "Próspero Bonelli",
+    "numero": 31
+   }
+  ],
+  "pole": {
+   "piloto": "Norberto Fontana",
+   "numero": 6
+  }
+ },
+ {
+  "anio": 2011,
+  "fechaNro": 1,
+  "fecha": "2011-02-13",
+  "series": [
+   {
+    "piloto": "Lionel Ugalde",
+    "numero": 7
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 17
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 1
+   }
+  ],
+  "pole": {
+   "piloto": "Lionel Ugalde",
+   "numero": 7
+  }
+ },
+ {
+  "anio": 2011,
+  "fechaNro": 2,
+  "fecha": "2011-03-06",
+  "series": [
+   {
+    "piloto": "Leonel Pernía",
+    "numero": 26
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 17
+   },
+   {
+    "piloto": "Néstor Girolami",
+    "numero": 25
+   }
+  ],
+  "pole": {
+   "piloto": "Leonel Pernía",
+   "numero": 26
+  }
+ },
+ {
+  "anio": 2011,
+  "fechaNro": 3,
+  "fecha": "2011-03-27",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 4
+   },
+   {
+    "piloto": "Mauro Giallombardo",
+    "numero": 129
+   },
+   {
+    "piloto": "Próspero Bonelli",
+    "numero": 20
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 4
+  }
+ },
+ {
+  "anio": 2011,
+  "fechaNro": 4,
+  "fecha": "2011-04-17",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 3
+   },
+   {
+    "piloto": "Guido Falaschi",
+    "numero": 16
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 17
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 3
+  }
+ },
+ {
+  "anio": 2011,
+  "fechaNro": 5,
+  "fecha": "2011-05-08",
+  "series": [
+   {
+    "piloto": "Lionel Ugalde",
+    "numero": 7
+   },
+   {
+    "piloto": "Leonel Pernía",
+    "numero": 26
+   },
+   {
+    "piloto": "Gabriel Ponce de León",
+    "numero": 2
+   }
+  ],
+  "pole": {
+   "piloto": "Lionel Ugalde",
+   "numero": 7
+  }
+ },
+ {
+  "anio": 2011,
+  "fechaNro": 6,
+  "fecha": "2011-05-29",
+  "series": [
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 17
+   },
+   {
+    "piloto": "Leonel Pernía",
+    "numero": 26
+   },
+   {
+    "piloto": "Juan Marcos Angelini",
+    "numero": 15
+   }
+  ],
+  "pole": {
+   "piloto": "Guillermo Ortelli",
+   "numero": 17
+  }
+ },
+ {
+  "anio": 2011,
+  "fechaNro": 7,
+  "fecha": "2011-06-12",
+  "series": [
+   {
+    "piloto": "Lionel Ugalde",
+    "numero": 7
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 1
+   },
+   {
+    "piloto": "José María López",
+    "numero": 37
+   }
+  ],
+  "pole": {
+   "piloto": "Lionel Ugalde",
+   "numero": 7
+  }
+ },
+ {
+  "anio": 2011,
+  "fechaNro": 8,
+  "fecha": "2011-07-03",
+  "series": [
+   {
+    "piloto": "Juan Marcos Angelini",
+    "numero": 15
+   },
+   {
+    "piloto": "José María López",
+    "numero": 37
+   },
+   {
+    "piloto": "Emiliano Spataro",
+    "numero": 24
+   }
+  ],
+  "pole": {
+   "piloto": "Juan Marcos Angelini",
+   "numero": 15
+  }
+ },
+ {
+  "anio": 2011,
+  "fechaNro": 9,
+  "fecha": "2011-07-24",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 3
+   },
+   {
+    "piloto": "Omar Martínez",
+    "numero": 13
+   },
+   {
+    "piloto": "Mariano Altuna",
+    "numero": 8
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 3
+  }
+ },
+ {
+  "anio": 2011,
+  "fechaNro": 10,
+  "fecha": "2011-08-07",
+  "series": [
+   {
+    "piloto": "Guido Falaschi",
+    "numero": 16
+   },
+   {
+    "piloto": "Norberto Fontana",
+    "numero": 11
+   },
+   {
+    "piloto": "Mauro Giallombardo",
+    "numero": 129
+   }
+  ],
+  "pole": {
+   "piloto": "Guido Falaschi",
+   "numero": 16
+  }
+ },
+ {
+  "anio": 2011,
+  "fechaNro": 11,
+  "fecha": "2011-08-28",
+  "series": [
+   {
+    "piloto": "Norberto Fontana",
+    "numero": 11
+   },
+   {
+    "piloto": "Juan Manuel Silva",
+    "numero": 14
+   },
+   {
+    "piloto": "Mauro Giallombardo",
+    "numero": 129
+   }
+  ],
+  "pole": {
+   "piloto": "Guido Falaschi",
+   "numero": 16
+  }
+ },
+ {
+  "anio": 2011,
+  "fechaNro": 12,
+  "fecha": "2011-09-18",
+  "series": [
+   {
+    "piloto": "José María López",
+    "numero": 37
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 4
+   },
+   {
+    "piloto": "Lionel Ugalde",
+    "numero": 7
+   }
+  ],
+  "pole": {
+   "piloto": "José María López",
+   "numero": 37
+  }
+ },
+ {
+  "anio": 2011,
+  "fechaNro": 13,
+  "fecha": "2011-10-09",
+  "series": [
+   {
+    "piloto": "Juan Pablo Gianini",
+    "numero": 19
+   },
+   {
+    "piloto": "Juan Manuel Silva",
+    "numero": 14
+   },
+   {
+    "piloto": "Diego AventíN",
+    "numero": 9
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 4
+  }
+ },
+ {
+  "anio": 2011,
+  "fechaNro": 14,
+  "fecha": "2011-10-30",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 3
+   },
+   {
+    "piloto": "Omar Martínez",
+    "numero": 13
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 4
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 3
+  }
+ },
+ {
+  "anio": 2011,
+  "fechaNro": 15,
+  "fecha": "2011-11-13",
+  "series": [
+   {
+    "piloto": "Guido Falaschi",
+    "numero": 16
+   },
+   {
+    "piloto": "Mauro Giallombardo",
+    "numero": 129
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 17
+   }
+  ],
+  "pole": {
+   "piloto": "Guido Falaschi",
+   "numero": 16
+  }
+ },
+ {
+  "anio": 2011,
+  "fechaNro": 16,
+  "fecha": "2011-12-11",
+  "series": [
+   {
+    "piloto": "Emiliano Spataro",
+    "numero": 24
+   },
+   {
+    "piloto": "Juan Martín Trucco",
+    "numero": 87
+   },
+   {
+    "piloto": "Juan Manuel Silva",
+    "numero": 14
+   }
+  ],
+  "pole": {
+   "piloto": "Emiliano Spataro",
+   "numero": 24
+  }
+ },
+ {
+  "anio": 2012,
+  "fechaNro": 1,
+  "fecha": "2012-02-26",
+  "series": [
+   {
+    "piloto": "Néstor Girolami",
+    "numero": 20
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 24
+   },
+   {
+    "piloto": "Lionel Ugalde",
+    "numero": 2
+   }
+  ],
+  "pole": {
+   "piloto": "Néstor Girolami",
+   "numero": 20
+  }
+ },
+ {
+  "anio": 2012,
+  "fechaNro": 2,
+  "fecha": "2012-03-18",
+  "series": [
+   {
+    "piloto": "Néstor Girolami",
+    "numero": 20
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 3
+   },
+   {
+    "piloto": "Mauro Giallombardo",
+    "numero": 5
+   }
+  ],
+  "pole": {
+   "piloto": "Néstor Girolami",
+   "numero": 20
+  }
+ },
+ {
+  "anio": 2012,
+  "fechaNro": 3,
+  "fecha": "2012-04-08",
+  "series": [
+   {
+    "piloto": "Néstor Girolami",
+    "numero": 20
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 3
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 13
+   }
+  ],
+  "pole": {
+   "piloto": "Néstor Girolami",
+   "numero": 20
+  }
+ },
+ {
+  "anio": 2012,
+  "fechaNro": 4,
+  "fecha": "2012-04-29",
+  "series": [
+   {
+    "piloto": "Emiliano Spataro",
+    "numero": 14
+   },
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 6
+   },
+   {
+    "piloto": "Mariano Altuna",
+    "numero": 11
+   }
+  ],
+  "pole": {
+   "piloto": "Juan B. De Benedictis",
+   "numero": 22
+  }
+ },
+ {
+  "anio": 2012,
+  "fechaNro": 5,
+  "fecha": "2012-05-13",
+  "series": [
+   {
+    "piloto": "Martín Basso",
+    "numero": 42
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 3
+   },
+   {
+    "piloto": "Martín Ponte",
+    "numero": 30
+   }
+  ],
+  "pole": {
+   "piloto": "Martín Basso",
+   "numero": 42
+  }
+ },
+ {
+  "anio": 2012,
+  "fechaNro": 6,
+  "fecha": "2012-06-03",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 3
+   },
+   {
+    "piloto": "Martín Ponte",
+    "numero": 30
+   },
+   {
+    "piloto": "Juan B. De Benedictis",
+    "numero": 22
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 3
+  }
+ },
+ {
+  "anio": 2012,
+  "fechaNro": 7,
+  "fecha": "2012-06-24",
+  "series": [
+   {
+    "piloto": "Norberto Fontana",
+    "numero": 15
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 24
+   },
+   {
+    "piloto": "Carlos Okulovich",
+    "numero": 31
+   }
+  ],
+  "pole": {
+   "piloto": "Norberto Fontana",
+   "numero": 15
+  }
+ },
+ {
+  "anio": 2012,
+  "fechaNro": 8,
+  "fecha": "2012-07-08",
+  "series": [
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 18
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 1
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 3
+   }
+  ],
+  "pole": {
+   "piloto": "Christian Ledesma",
+   "numero": 18
+  }
+ },
+ {
+  "anio": 2012,
+  "fechaNro": 9,
+  "fecha": "2012-07-22",
+  "series": [
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 18
+   },
+   {
+    "piloto": "Sergio Alaux",
+    "numero": 26
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 3
+   }
+  ],
+  "pole": {
+   "piloto": "Christian Ledesma",
+   "numero": 18
+  }
+ },
+ {
+  "anio": 2012,
+  "fechaNro": 10,
+  "fecha": "2012-08-05",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 3
+   },
+   {
+    "piloto": "Sergio Alaux",
+    "numero": 26
+   },
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 18
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 3
+  }
+ },
+ {
+  "anio": 2012,
+  "fechaNro": 11,
+  "fecha": "2012-08-26",
+  "series": [
+   {
+    "piloto": "Gabriel Ponce de León",
+    "numero": 8
+   },
+   {
+    "piloto": "Mauro Giallombardo",
+    "numero": 5
+   },
+   {
+    "piloto": "Diego AventíN",
+    "numero": 17
+   }
+  ],
+  "pole": {
+   "piloto": "Gabriel Ponce de León",
+   "numero": 8
+  }
+ },
+ {
+  "anio": 2012,
+  "fechaNro": 12,
+  "fecha": "2012-09-16",
+  "series": [
+   {
+    "piloto": "Emanuel Moriatis",
+    "numero": 23
+   },
+   {
+    "piloto": "Emiliano Spataro",
+    "numero": 14
+   },
+   {
+    "piloto": "Gabriel Ponce de León",
+    "numero": 8
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 13
+  }
+ },
+ {
+  "anio": 2012,
+  "fechaNro": 13,
+  "fecha": "2012-10-07",
+  "series": [
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 1
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 24
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 3
+   }
+  ],
+  "pole": {
+   "piloto": "Diego AventíN",
+   "numero": 17
+  }
+ },
+ {
+  "anio": 2012,
+  "fechaNro": 14,
+  "fecha": "2012-10-28",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 13
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 1
+   },
+   {
+    "piloto": "Diego AventíN",
+    "numero": 17
+   }
+  ],
+  "pole": {
+   "piloto": "Agustín Canapino",
+   "numero": 24
+  }
+ },
+ {
+  "anio": 2012,
+  "fechaNro": 15,
+  "fecha": "2012-11-11",
+  "series": [
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 24
+   },
+   {
+    "piloto": "Juan B. De Benedictis",
+    "numero": 22
+   },
+   {
+    "piloto": "Emiliano Spataro",
+    "numero": 14
+   }
+  ],
+  "pole": {
+   "piloto": "Agustín Canapino",
+   "numero": 24
+  }
+ },
+ {
+  "anio": 2012,
+  "fechaNro": 16,
+  "fecha": "2012-12-02",
+  "series": [
+   {
+    "piloto": "Mauro Giallombardo",
+    "numero": 5
+   },
+   {
+    "piloto": "Diego AventíN",
+    "numero": 17
+   },
+   {
+    "piloto": "Juan Manuel Silva",
+    "numero": 111
+   }
+  ],
+  "pole": {
+   "piloto": "Mauro Giallombardo",
+   "numero": 5
+  }
+ },
+ {
+  "anio": 2013,
+  "fechaNro": 1,
+  "fecha": "2013-02-10",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 2
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 8
+   },
+   {
+    "piloto": "Diego AventíN",
+    "numero": 14
+   }
+  ],
+  "pole": {
+   "piloto": "Luciano Ventricelli",
+   "numero": 61
+  }
+ },
+ {
+  "anio": 2013,
+  "fechaNro": 2,
+  "fecha": "2013-03-03",
+  "series": [
+   {
+    "piloto": "Néstor Girolami",
+    "numero": 7
+   },
+   {
+    "piloto": "Gabriel Ponce de León",
+    "numero": 5
+   },
+   {
+    "piloto": "Juan Martín Trucco",
+    "numero": 26
+   }
+  ],
+  "pole": {
+   "piloto": "Christian Ledesma",
+   "numero": 4
+  }
+ },
+ {
+  "anio": 2013,
+  "fechaNro": 3,
+  "fecha": "2013-03-24",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 15
+   },
+   {
+    "piloto": "Juan Martín Trucco",
+    "numero": 26
+   },
+   {
+    "piloto": "Mauro Giallombardo",
+    "numero": 1
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 15
+  }
+ },
+ {
+  "anio": 2013,
+  "fechaNro": 4,
+  "fecha": "2013-04-14",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 15
+   },
+   {
+    "piloto": "Mauro Giallombardo",
+    "numero": 1
+   },
+   {
+    "piloto": "Juan B. De Benedictis",
+    "numero": 6
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 15
+  }
+ },
+ {
+  "anio": 2013,
+  "fechaNro": 5,
+  "fecha": "2013-04-28",
+  "series": [
+   {
+    "piloto": "José María López",
+    "numero": 23
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 2
+   },
+   {
+    "piloto": "Juan Manuel Silva",
+    "numero": 111
+   }
+  ],
+  "pole": {
+   "piloto": "José María López",
+   "numero": 23
+  }
+ },
+ {
+  "anio": 2013,
+  "fechaNro": 6,
+  "fecha": "2013-05-19",
+  "series": [
+   {
+    "piloto": "José María López",
+    "numero": 23
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 15
+   },
+   {
+    "piloto": "Mauro Giallombardo",
+    "numero": 1
+   }
+  ],
+  "pole": {
+   "piloto": "Leonel Sotro",
+   "numero": 35
+  }
+ },
+ {
+  "anio": 2013,
+  "fechaNro": 7,
+  "fecha": "2013-06-09",
+  "series": [
+   {
+    "piloto": "Néstor Girolami",
+    "numero": 7
+   },
+   {
+    "piloto": "Omar Martínez",
+    "numero": 22
+   },
+   {
+    "piloto": "Luis José Di Palma",
+    "numero": 37
+   }
+  ],
+  "pole": {
+   "piloto": "José María López",
+   "numero": 23
+  }
+ },
+ {
+  "anio": 2013,
+  "fechaNro": 8,
+  "fecha": "2013-06-30",
+  "series": [
+   {
+    "piloto": "José María López",
+    "numero": 23
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 15
+   },
+   {
+    "piloto": "Norberto Fontana",
+    "numero": 9
+   }
+  ],
+  "pole": {
+   "piloto": "José María López",
+   "numero": 23
+  }
+ },
+ {
+  "anio": 2013,
+  "fechaNro": 9,
+  "fecha": "2013-07-21",
+  "series": [
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 4
+   },
+   {
+    "piloto": "Omar Martínez",
+    "numero": 22
+   },
+   {
+    "piloto": "José María López",
+    "numero": 23
+   }
+  ],
+  "pole": {
+   "piloto": "Christian Ledesma",
+   "numero": 4
+  }
+ },
+ {
+  "anio": 2013,
+  "fechaNro": 10,
+  "fecha": "2013-08-25",
+  "series": [
+   {
+    "piloto": "Omar Martínez",
+    "numero": 22
+   },
+   {
+    "piloto": "Juan Manuel Silva",
+    "numero": 111
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 2
+   }
+  ],
+  "pole": {
+   "piloto": "Omar Martínez",
+   "numero": 22
+  }
+ },
+ {
+  "anio": 2013,
+  "fechaNro": 11,
+  "fecha": "2013-09-08",
+  "series": [
+   {
+    "piloto": "Luis José Di Palma",
+    "numero": 37
+   },
+   {
+    "piloto": "Diego AventíN",
+    "numero": 14
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 3
+   }
+  ],
+  "pole": {
+   "piloto": "Luis José Di Palma",
+   "numero": 37
+  }
+ },
+ {
+  "anio": 2013,
+  "fechaNro": 12,
+  "fecha": "2013-09-29",
+  "series": [
+   {
+    "piloto": "José María López",
+    "numero": 23
+   },
+   {
+    "piloto": "Juan Marcos Angelini",
+    "numero": 17
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 2
+   }
+  ],
+  "pole": {
+   "piloto": "Juan Manuel Silva",
+   "numero": 111
+  }
+ },
+ {
+  "anio": 2013,
+  "fechaNro": 13,
+  "fecha": "2013-10-13",
+  "series": [
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 3
+   },
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 10
+   },
+   {
+    "piloto": "Luis José Di Palma",
+    "numero": 37
+   }
+  ],
+  "pole": {
+   "piloto": "Agustín Canapino",
+   "numero": 8
+  }
+ },
+ {
+  "anio": 2013,
+  "fechaNro": 14,
+  "fecha": "2013-11-03",
+  "series": [
+   {
+    "piloto": "Juan Marcos Angelini",
+    "numero": 17
+   },
+   {
+    "piloto": "José María López",
+    "numero": 23
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 3
+   }
+  ],
+  "pole": {
+   "piloto": "Juan Marcos Angelini",
+   "numero": 17
+  }
+ },
+ {
+  "anio": 2013,
+  "fechaNro": 15,
+  "fecha": "2013-11-24",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 15
+   },
+   {
+    "piloto": "Diego AventíN",
+    "numero": 14
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 3
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 15
+  }
+ },
+ {
+  "anio": 2013,
+  "fechaNro": 16,
+  "fecha": "2013-12-08",
+  "series": [
+   {
+    "piloto": "Juan Manuel Silva",
+    "numero": 111
+   },
+   {
+    "piloto": "Juan Marcos Angelini",
+    "numero": 17
+   },
+   {
+    "piloto": "Omar Martínez",
+    "numero": 22
+   }
+  ],
+  "pole": {
+   "piloto": "Diego AventíN",
+   "numero": 14
+  }
+ },
+ {
+  "anio": 2014,
+  "fechaNro": 1,
+  "fecha": "2014-02-09",
+  "series": [
+   {
+    "piloto": "Luis José Di Palma",
+    "numero": 3
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 117
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 2
+   }
+  ],
+  "pole": {
+   "piloto": "Luis José Di Palma",
+   "numero": 3
+  }
+ },
+ {
+  "anio": 2014,
+  "fechaNro": 2,
+  "fecha": "2014-02-23",
+  "series": [
+   {
+    "piloto": "Juan Manuel Silva",
+    "numero": 111
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 5
+   },
+   {
+    "piloto": "Luis José Di Palma",
+    "numero": 3
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 2
+  }
+ },
+ {
+  "anio": 2014,
+  "fechaNro": 3,
+  "fecha": "2014-03-09",
+  "series": [
+   {
+    "piloto": "Leonel Pernía",
+    "numero": 15
+   },
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 12
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   }
+  ],
+  "pole": {
+   "piloto": "Leonel Pernía",
+   "numero": 15
+  }
+ },
+ {
+  "anio": 2014,
+  "fechaNro": 4,
+  "fecha": "2014-03-30",
+  "series": [
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 38
+   },
+   {
+    "piloto": "Juan Pablo Gianini",
+    "numero": 23
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 2
+   }
+  ],
+  "pole": {
+   "piloto": "Facundo Ardusso",
+   "numero": 38
+  }
+ },
+ {
+  "anio": 2014,
+  "fechaNro": 5,
+  "fecha": "2014-04-20",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 5
+   },
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 12
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 38
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 5
+  }
+ },
+ {
+  "anio": 2014,
+  "fechaNro": 6,
+  "fecha": "2014-05-18",
+  "series": [
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 38
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 5
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   }
+  ],
+  "pole": {
+   "piloto": "Facundo Ardusso",
+   "numero": 38
+  }
+ },
+ {
+  "anio": 2014,
+  "fechaNro": 7,
+  "fecha": "2014-06-01",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 2
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 38
+   },
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 12
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 2
+  }
+ },
+ {
+  "anio": 2014,
+  "fechaNro": 8,
+  "fecha": "2014-07-06",
+  "series": [
+   {
+    "piloto": "Leonel Sotro",
+    "numero": 28
+   },
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 12
+   },
+   {
+    "piloto": "Juan Martín Trucco",
+    "numero": 7
+   }
+  ],
+  "pole": {
+   "piloto": "Christian Ledesma",
+   "numero": 12
+  }
+ },
+ {
+  "anio": 2014,
+  "fechaNro": 9,
+  "fecha": "2014-07-27",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 5
+   },
+   {
+    "piloto": "Martín Ponte",
+    "numero": 37
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 38
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 5
+  }
+ },
+ {
+  "anio": 2014,
+  "fechaNro": 10,
+  "fecha": "2014-08-10",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 5
+   },
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 12
+   },
+   {
+    "piloto": "Omar Martínez",
+    "numero": 6
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 5
+  }
+ },
+ {
+  "anio": 2014,
+  "fechaNro": 11,
+  "fecha": "2014-08-31",
+  "series": [
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 12
+   },
+   {
+    "piloto": "Carlos Okulovich",
+    "numero": 20
+   },
+   {
+    "piloto": "Emiliano Spataro",
+    "numero": 36
+   }
+  ],
+  "pole": {
+   "piloto": "Leonel Pernía",
+   "numero": 15
+  }
+ },
+ {
+  "anio": 2014,
+  "fechaNro": 12,
+  "fecha": "2014-09-21",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 5
+   },
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 12
+   },
+   {
+    "piloto": "Matías Rodríguez",
+    "numero": 48
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 5
+  }
+ },
+ {
+  "anio": 2014,
+  "fechaNro": 13,
+  "fecha": "2014-10-12",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 5
+   },
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 12
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 2
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 5
+  }
+ },
+ {
+  "anio": 2014,
+  "fechaNro": 14,
+  "fecha": "2014-11-02",
+  "series": [
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 12
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 2
+   },
+   {
+    "piloto": "Luis José Di Palma",
+    "numero": 3
+   }
+  ],
+  "pole": {
+   "piloto": "Martín Ponte",
+   "numero": 37
+  }
+ },
+ {
+  "anio": 2014,
+  "fechaNro": 15,
+  "fecha": "2014-11-23",
+  "series": [
+   {
+    "piloto": "Matías Rodríguez",
+    "numero": 48
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 5
+   },
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 12
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rodríguez",
+   "numero": 48
+  }
+ },
+ {
+  "anio": 2014,
+  "fechaNro": 16,
+  "fecha": "2014-12-07",
+  "series": [
+   {
+    "piloto": "Martín Ponte",
+    "numero": 37
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 5
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   }
+  ],
+  "pole": {
+   "piloto": "Martín Ponte",
+   "numero": 37
+  }
+ },
+ {
+  "anio": 2015,
+  "fechaNro": 1,
+  "fecha": "2015-03-22",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 1
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 3
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 6
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 1
+  }
+ },
+ {
+  "anio": 2015,
+  "fechaNro": 2,
+  "fecha": "2015-04-05",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 1
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 6
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 1
+  }
+ },
+ {
+  "anio": 2015,
+  "fechaNro": 3,
+  "fecha": "2015-04-19",
+  "series": [
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 1
+   },
+   {
+    "piloto": "Leonel Pernía",
+    "numero": 11
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 9
+  }
+ },
+ {
+  "anio": 2015,
+  "fechaNro": 4,
+  "fecha": "2015-05-10",
+  "series": [
+   {
+    "piloto": "Omar Martínez",
+    "numero": 7
+   },
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 2
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 3
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 1
+  }
+ },
+ {
+  "anio": 2015,
+  "fechaNro": 5,
+  "fecha": "2015-05-31",
+  "series": [
+   {
+    "piloto": "Juan Manuel Silva",
+    "numero": 111
+   },
+   {
+    "piloto": "Emiliano Spataro",
+    "numero": 24
+   },
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 82
+   }
+  ],
+  "pole": {
+   "piloto": "Juan Manuel Silva",
+   "numero": 111
+  }
+ },
+ {
+  "anio": 2015,
+  "fechaNro": 6,
+  "fecha": "2015-06-21",
+  "series": [
+   {
+    "piloto": "Mauro Giallombardo",
+    "numero": 129
+   },
+   {
+    "piloto": "Juan Pablo Gianini",
+    "numero": 31
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 9
+   }
+  ],
+  "pole": {
+   "piloto": "Mauro Giallombardo",
+   "numero": 129
+  }
+ },
+ {
+  "anio": 2015,
+  "fechaNro": 7,
+  "fecha": "2015-07-11",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 9
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 3
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 9
+  }
+ },
+ {
+  "anio": 2015,
+  "fechaNro": 8,
+  "fecha": "2015-07-12",
+  "series": [
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 3
+   },
+   {
+    "piloto": "Juan Marcos Angelini",
+    "numero": 10
+   }
+  ],
+  "pole": null
+ },
+ {
+  "anio": 2015,
+  "fechaNro": 9,
+  "fecha": "2015-08-02",
+  "series": [
+   {
+    "piloto": "Juan Pablo Gianini",
+    "numero": 31
+   },
+   {
+    "piloto": "Omar Martínez",
+    "numero": 7
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 3
+   }
+  ],
+  "pole": {
+   "piloto": "Juan Pablo Gianini",
+   "numero": 31
+  }
+ },
+ {
+  "anio": 2015,
+  "fechaNro": 11,
+  "fecha": "2015-09-06",
+  "series": [
+   {
+    "piloto": "Omar Martínez",
+    "numero": 7
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 6
+   },
+   {
+    "piloto": "Matías Jalaf",
+    "numero": 99
+   }
+  ],
+  "pole": {
+   "piloto": "Omar Martínez",
+   "numero": 7
+  }
+ },
+ {
+  "anio": 2015,
+  "fechaNro": 12,
+  "fecha": "2015-09-20",
+  "series": [
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 6
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 1
+   }
+  ],
+  "pole": {
+   "piloto": "Guillermo Ortelli",
+   "numero": 6
+  }
+ },
+ {
+  "anio": 2015,
+  "fechaNro": 13,
+  "fecha": "2015-10-11",
+  "series": [
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 6
+   },
+   {
+    "piloto": "Omar Martínez",
+    "numero": 7
+   },
+   {
+    "piloto": "Norberto Fontana",
+    "numero": 115
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 1
+  }
+ },
+ {
+  "anio": 2015,
+  "fechaNro": 14,
+  "fecha": "2015-11-01",
+  "series": [
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 6
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 1
+   },
+   {
+    "piloto": "Leonel Pernía",
+    "numero": 11
+   }
+  ],
+  "pole": {
+   "piloto": "Guillermo Ortelli",
+   "numero": 6
+  }
+ },
+ {
+  "anio": 2015,
+  "fechaNro": 15,
+  "fecha": "2015-11-21",
+  "series": [
+   {
+    "piloto": "Luis José Di Palma",
+    "numero": 18
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 1
+   },
+   {
+    "piloto": "Lionel Ugalde",
+    "numero": 101
+   }
+  ],
+  "pole": {
+   "piloto": "Santiago Mangoni",
+   "numero": 55
+  }
+ },
+ {
+  "anio": 2015,
+  "fechaNro": 16,
+  "fecha": "2015-12-13",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 9
+   },
+   {
+    "piloto": "Omar Martínez",
+    "numero": 7
+   },
+   {
+    "piloto": "Martín Ponte",
+    "numero": 23
+   }
+  ],
+  "pole": {
+   "piloto": "Leonel Pernía",
+   "numero": 11
+  }
+ },
+ {
+  "anio": 2016,
+  "fechaNro": 1,
+  "fecha": "2016-02-21",
+  "series": [
+   {
+    "piloto": "Leonel Pernía",
+    "numero": 9
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 6
+   },
+   {
+    "piloto": "Norberto Fontana",
+    "numero": 22
+   }
+  ],
+  "pole": {
+   "piloto": "José Manuel Urcera",
+   "numero": 151
+  }
+ },
+ {
+  "anio": 2016,
+  "fechaNro": 2,
+  "fecha": "2016-03-06",
+  "series": [
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 3
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 5
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 7
+   }
+  ],
+  "pole": {
+   "piloto": "Facundo Ardusso",
+   "numero": 3
+  }
+ },
+ {
+  "anio": 2016,
+  "fechaNro": 3,
+  "fecha": "2016-03-27",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 7
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 6
+   },
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 30
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 7
+  }
+ },
+ {
+  "anio": 2016,
+  "fechaNro": 4,
+  "fecha": "2016-04-17",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 2
+   },
+   {
+    "piloto": "Juan Martín Trucco",
+    "numero": 16
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 6
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 2
+  }
+ },
+ {
+  "anio": 2016,
+  "fechaNro": 6,
+  "fecha": "2016-05-21",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 7
+   },
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 26
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 2
+   }
+  ],
+  "pole": {
+   "piloto": "Facundo Ardusso",
+   "numero": 3
+  }
+ },
+ {
+  "anio": 2016,
+  "fechaNro": 7,
+  "fecha": "2016-05-22",
+  "series": [
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 3
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 6
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 7
+   }
+  ],
+  "pole": null
+ },
+ {
+  "anio": 2016,
+  "fechaNro": 8,
+  "fecha": "2016-06-12",
+  "series": [
+   {
+    "piloto": "José Ignacio Savino",
+    "numero": 144
+   },
+   {
+    "piloto": "Mauro Giallombardo",
+    "numero": 129
+   },
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 30
+   }
+  ],
+  "pole": {
+   "piloto": "José Ignacio Savino",
+   "numero": 144
+  }
+ },
+ {
+  "anio": 2016,
+  "fechaNro": 9,
+  "fecha": "2016-06-26",
+  "series": [
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 6
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 5
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 2
+   }
+  ],
+  "pole": {
+   "piloto": "Guillermo Ortelli",
+   "numero": 6
+  }
+ },
+ {
+  "anio": 2016,
+  "fechaNro": 10,
+  "fecha": "2016-08-14",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 7
+   },
+   {
+    "piloto": "Emanuel Moriatis",
+    "numero": 25
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 2
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 7
+  }
+ },
+ {
+  "anio": 2016,
+  "fechaNro": 11,
+  "fecha": "2016-08-28",
+  "series": [
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 3
+   },
+   {
+    "piloto": "Juan Marcos Angelini",
+    "numero": 12
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 7
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 2
+  }
+ },
+ {
+  "anio": 2016,
+  "fechaNro": 12,
+  "fecha": "2016-09-11",
+  "series": [
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 3
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 2
+   },
+   {
+    "piloto": "Emiliano Spataro",
+    "numero": 28
+   }
+  ],
+  "pole": {
+   "piloto": "Facundo Ardusso",
+   "numero": 3
+  }
+ },
+ {
+  "anio": 2016,
+  "fechaNro": 13,
+  "fecha": "2016-10-02",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 7
+   },
+   {
+    "piloto": "Juan Marcos Angelini",
+    "numero": 12
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 6
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 2
+  }
+ },
+ {
+  "anio": 2016,
+  "fechaNro": 14,
+  "fecha": "2016-10-30",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 2
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 7
+   },
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 30
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 2
+  }
+ },
+ {
+  "anio": 2016,
+  "fechaNro": 15,
+  "fecha": "2016-11-13",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 2
+   },
+   {
+    "piloto": "José Manuel Urcera",
+    "numero": 151
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 7
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 2
+  }
+ },
+ {
+  "anio": 2016,
+  "fechaNro": 16,
+  "fecha": "2016-12-04",
+  "series": [
+   {
+    "piloto": "José Manuel Urcera",
+    "numero": 151
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 2
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 6
+   }
+  ],
+  "pole": {
+   "piloto": "Gastón Mazzacane",
+   "numero": 30
+  }
+ },
+ {
+  "anio": 2017,
+  "fechaNro": 1,
+  "fecha": "2017-02-19",
+  "series": [
+   {
+    "piloto": "Nicolás González",
+    "numero": 30
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 5
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   }
+  ],
+  "pole": {
+   "piloto": "Luis José Di Palma",
+   "numero": 18
+  }
+ },
+ {
+  "anio": 2017,
+  "fechaNro": 2,
+  "fecha": "2017-03-12",
+  "series": [
+   {
+    "piloto": "Luis José Di Palma",
+    "numero": 18
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 1
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 2
+   }
+  ],
+  "pole": {
+   "piloto": "Luis José Di Palma",
+   "numero": 18
+  }
+ },
+ {
+  "anio": 2017,
+  "fechaNro": 3,
+  "fecha": "2017-04-02",
+  "series": [
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 10
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   },
+   {
+    "piloto": "Sergio Alaux",
+    "numero": 8
+   }
+  ],
+  "pole": {
+   "piloto": "Gastón Mazzacane",
+   "numero": 10
+  }
+ },
+ {
+  "anio": 2017,
+  "fechaNro": 4,
+  "fecha": "2017-04-16",
+  "series": [
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 1
+   },
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 11
+   },
+   {
+    "piloto": "Luis José Di Palma",
+    "numero": 18
+   }
+  ],
+  "pole": {
+   "piloto": "Guillermo Ortelli",
+   "numero": 1
+  }
+ },
+ {
+  "anio": 2017,
+  "fechaNro": 5,
+  "fecha": "2017-05-14",
+  "series": [
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 5
+   },
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 10
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 6
+   }
+  ],
+  "pole": {
+   "piloto": "Facundo Ardusso",
+   "numero": 5
+  }
+ },
+ {
+  "anio": 2017,
+  "fechaNro": 6,
+  "fecha": "2017-06-04",
+  "series": [
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 5
+   },
+   {
+    "piloto": "Emiliano Spataro",
+    "numero": 28
+   },
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 82
+   }
+  ],
+  "pole": {
+   "piloto": "Facundo Ardusso",
+   "numero": 5
+  }
+ },
+ {
+  "anio": 2017,
+  "fechaNro": 7,
+  "fecha": "2017-06-25",
+  "series": [
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 11
+   },
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 82
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 6
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 3
+  }
+ },
+ {
+  "anio": 2017,
+  "fechaNro": 10,
+  "fecha": "2017-09-10",
+  "series": [
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 5
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 2
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 6
+   }
+  ],
+  "pole": {
+   "piloto": "Facundo Ardusso",
+   "numero": 5
+  }
+ },
+ {
+  "anio": 2017,
+  "fechaNro": 11,
+  "fecha": "2017-09-24",
+  "series": [
+   {
+    "piloto": "Emanuel Moriatis",
+    "numero": 17
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 6
+   },
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 10
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 2
+  }
+ },
+ {
+  "anio": 2017,
+  "fechaNro": 12,
+  "fecha": "2017-10-08",
+  "series": [
+   {
+    "piloto": "Esteban Gini",
+    "numero": 42
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 5
+   },
+   {
+    "piloto": "Emiliano Spataro",
+    "numero": 28
+   }
+  ],
+  "pole": {
+   "piloto": "Nicolás Bonelli",
+   "numero": 24
+  }
+ },
+ {
+  "anio": 2017,
+  "fechaNro": 13,
+  "fecha": "2017-10-29",
+  "series": [
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 10
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 5
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 6
+   }
+  ],
+  "pole": {
+   "piloto": "Gastón Mazzacane",
+   "numero": 10
+  }
+ },
+ {
+  "anio": 2017,
+  "fechaNro": 14,
+  "fecha": "2017-11-19",
+  "series": [
+   {
+    "piloto": "Luis José Di Palma",
+    "numero": 18
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 5
+   },
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 82
+   }
+  ],
+  "pole": {
+   "piloto": "Luis José Di Palma",
+   "numero": 18
+  }
+ },
+ {
+  "anio": 2017,
+  "fechaNro": 15,
+  "fecha": "2017-12-10",
+  "series": [
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 10
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   },
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 82
+   }
+  ],
+  "pole": {
+   "piloto": "Gastón Mazzacane",
+   "numero": 10
+  }
+ },
+ {
+  "anio": 2018,
+  "fechaNro": 1,
+  "fecha": "2018-02-18",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 68
+   },
+   {
+    "piloto": "Juan Martín Trucco",
+    "numero": 8
+   },
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 4
+   }
+  ],
+  "pole": {
+   "piloto": "Gastón Mazzacane",
+   "numero": 5
+  }
+ },
+ {
+  "anio": 2018,
+  "fechaNro": 2,
+  "fecha": "2018-03-11",
+  "series": [
+   {
+    "piloto": "Valentín Aguirre",
+    "numero": 133
+   },
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 9
+   },
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 12
+   }
+  ],
+  "pole": {
+   "piloto": "Valentín Aguirre",
+   "numero": 133
+  }
+ },
+ {
+  "anio": 2018,
+  "fechaNro": 3,
+  "fecha": "2018-04-01",
+  "series": [
+   {
+    "piloto": "Valentín Aguirre",
+    "numero": 133
+   },
+   {
+    "piloto": "Juan Martín Trucco",
+    "numero": 8
+   },
+   {
+    "piloto": "Leonel Pernía",
+    "numero": 36
+   }
+  ],
+  "pole": {
+   "piloto": "Valentín Aguirre",
+   "numero": 133
+  }
+ },
+ {
+  "anio": 2018,
+  "fechaNro": 4,
+  "fecha": "2018-04-22",
+  "series": [
+   {
+    "piloto": "Julián Santero",
+    "numero": 22
+   },
+   {
+    "piloto": "Juan Manuel Silva",
+    "numero": 111
+   },
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 9
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 15
+  }
+ },
+ {
+  "anio": 2018,
+  "fechaNro": 5,
+  "fecha": "2018-05-06",
+  "series": [
+   {
+    "piloto": "Juan Martín Bruno",
+    "numero": 77
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 2
+   },
+   {
+    "piloto": "Luciano Ventricelli",
+    "numero": 113
+   }
+  ],
+  "pole": {
+   "piloto": "Mauricio Lambiris",
+   "numero": 6
+  }
+ },
+ {
+  "anio": 2018,
+  "fechaNro": 6,
+  "fecha": "2018-05-27",
+  "series": [
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 2
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 68
+   },
+   {
+    "piloto": "Juan B. De Benedictis",
+    "numero": 157
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 15
+  }
+ },
+ {
+  "anio": 2018,
+  "fechaNro": 8,
+  "fecha": "2018-07-29",
+  "series": [
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 6
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 1
+   },
+   {
+    "piloto": "Esteban Gini",
+    "numero": 14
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 68
+  }
+ },
+ {
+  "anio": 2018,
+  "fechaNro": 10,
+  "fecha": "2018-09-09",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 15
+   },
+   {
+    "piloto": "Juan Marcos Angelini",
+    "numero": 18
+   },
+   {
+    "piloto": "Leonel Pernía",
+    "numero": 36
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 15
+  }
+ },
+ {
+  "anio": 2018,
+  "fechaNro": 11,
+  "fecha": "2018-09-30",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 15
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 22
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 1
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 15
+  }
+ },
+ {
+  "anio": 2018,
+  "fechaNro": 12,
+  "fecha": "2018-10-14",
+  "series": [
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 9
+   },
+   {
+    "piloto": "Alan Ruggiero",
+    "numero": 116
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 1
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 15
+  }
+ },
+ {
+  "anio": 2018,
+  "fechaNro": 13,
+  "fecha": "2018-10-28",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 68
+   },
+   {
+    "piloto": "Alan Ruggiero",
+    "numero": 116
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 2
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 68
+  }
+ },
+ {
+  "anio": 2018,
+  "fechaNro": 14,
+  "fecha": "2018-11-18",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 15
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 2
+   },
+   {
+    "piloto": "Juan Pablo Gianini",
+    "numero": 27
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 15
+  }
+ },
+ {
+  "anio": 2018,
+  "fechaNro": 15,
+  "fecha": "2018-12-09",
+  "series": [
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 9
+   },
+   {
+    "piloto": "Juan José Ebarlín",
+    "numero": 26
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 2
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 15
+  }
+ },
+ {
+  "anio": 2019,
+  "fechaNro": 1,
+  "fecha": "2019-02-10",
+  "series": [
+   {
+    "piloto": "Guillermo Ortelli",
+    "numero": 6
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 3
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 4
+   }
+  ],
+  "pole": {
+   "piloto": "José Manuel Urcera",
+   "numero": 11
+  }
+ },
+ {
+  "anio": 2019,
+  "fechaNro": 2,
+  "fecha": "2019-03-03",
+  "series": [
+   {
+    "piloto": "Valentín Aguirre",
+    "numero": 133
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 5
+   },
+   {
+    "piloto": "José Manuel Urcera",
+    "numero": 11
+   }
+  ],
+  "pole": {
+   "piloto": "Valentín Aguirre",
+   "numero": 133
+  }
+ },
+ {
+  "anio": 2019,
+  "fechaNro": 3,
+  "fecha": "2019-03-31",
+  "series": [
+   {
+    "piloto": "Juan B. De Benedictis",
+    "numero": 157
+   },
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 15
+   },
+   {
+    "piloto": "Juan Cruz Benvenuti",
+    "numero": 96
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 5
+  }
+ },
+ {
+  "anio": 2019,
+  "fechaNro": 4,
+  "fecha": "2019-04-14",
+  "series": [
+   {
+    "piloto": "José Manuel Urcera",
+    "numero": 11
+   },
+   {
+    "piloto": "Santiago Mangoni",
+    "numero": 25
+   },
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 15
+   }
+  ],
+  "pole": {
+   "piloto": "José Manuel Urcera",
+   "numero": 11
+  }
+ },
+ {
+  "anio": 2019,
+  "fechaNro": 5,
+  "fecha": "2019-05-05",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 5
+   },
+   {
+    "piloto": "Valentín Aguirre",
+    "numero": 133
+   },
+   {
+    "piloto": "Gabriel Ponce de León",
+    "numero": 26
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 5
+  }
+ },
+ {
+  "anio": 2019,
+  "fechaNro": 6,
+  "fecha": "2019-05-26",
+  "series": [
+   {
+    "piloto": "Juan Tomás Catalán Magni",
+    "numero": 53
+   },
+   {
+    "piloto": "José Manuel Urcera",
+    "numero": 11
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 1
+   }
+  ],
+  "pole": {
+   "piloto": "Valentín Aguirre",
+   "numero": 133
+  }
+ },
+ {
+  "anio": 2019,
+  "fechaNro": 7,
+  "fecha": "2019-06-16",
+  "series": [
+   {
+    "piloto": "Emiliano Spataro",
+    "numero": 17
+   },
+   {
+    "piloto": "Valentín Aguirre",
+    "numero": 133
+   },
+   {
+    "piloto": "Juan Manuel Silva",
+    "numero": 129
+   }
+  ],
+  "pole": {
+   "piloto": "Santiago Mangoni",
+   "numero": 25
+  }
+ },
+ {
+  "anio": 2019,
+  "fechaNro": 8,
+  "fecha": "2019-07-07",
+  "series": [
+   {
+    "piloto": "Juan Pablo Gianini",
+    "numero": 51
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 3
+   },
+   {
+    "piloto": "Leonel Pernía",
+    "numero": 7
+   }
+  ],
+  "pole": {
+   "piloto": "José Manuel Urcera",
+   "numero": 11
+  }
+ },
+ {
+  "anio": 2019,
+  "fechaNro": 9,
+  "fecha": "2019-07-28",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 5
+   },
+   {
+    "piloto": "Leonel Pernía",
+    "numero": 7
+   },
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 21
+   }
+  ],
+  "pole": {
+   "piloto": "Facundo Ardusso",
+   "numero": 3
+  }
+ },
+ {
+  "anio": 2019,
+  "fechaNro": 11,
+  "fecha": "2019-09-08",
+  "series": [
+   {
+    "piloto": "Juan Manuel Silva",
+    "numero": 129
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 1
+   },
+   {
+    "piloto": "Juan B. De Benedictis",
+    "numero": 157
+   }
+  ],
+  "pole": {
+   "piloto": "Juan Manuel Silva",
+   "numero": 129
+  }
+ },
+ {
+  "anio": 2019,
+  "fechaNro": 12,
+  "fecha": "2019-09-22",
+  "series": [
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 82
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 5
+   },
+   {
+    "piloto": "Valentín Aguirre",
+    "numero": 133
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 4
+  }
+ },
+ {
+  "anio": 2019,
+  "fechaNro": 13,
+  "fecha": "2019-10-13",
+  "series": [
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 15
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 1
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 3
+   }
+  ],
+  "pole": {
+   "piloto": "Gastón Mazzacane",
+   "numero": 15
+  }
+ },
+ {
+  "anio": 2019,
+  "fechaNro": 14,
+  "fecha": "2019-11-03",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 4
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 1
+   },
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 2
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 4
+  }
+ },
+ {
+  "anio": 2019,
+  "fechaNro": 15,
+  "fecha": "2019-12-01",
+  "series": [
+   {
+    "piloto": "Juan Manuel Silva",
+    "numero": 129
+   },
+   {
+    "piloto": "Valentín Aguirre",
+    "numero": 133
+   },
+   {
+    "piloto": "Emiliano Spataro",
+    "numero": 17
+   }
+  ],
+  "pole": {
+   "piloto": "Facundo Ardusso",
+   "numero": 3
+  }
+ },
+ {
+  "anio": 2020,
+  "fechaNro": 1,
+  "fecha": "2020-02-16",
+  "series": [
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 4
+   },
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 14
+   }
+  ],
+  "pole": {
+   "piloto": "Julián Santero",
+   "numero": 68
+  }
+ },
+ {
+  "anio": 2020,
+  "fechaNro": 2,
+  "fecha": "2020-03-08",
+  "series": [
+   {
+    "piloto": "Juan Cruz Benvenuti",
+    "numero": 96
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 3
+   },
+   {
+    "piloto": "Valentín Aguirre",
+    "numero": 5
+   }
+  ],
+  "pole": {
+   "piloto": "Juan Cruz Benvenuti",
+   "numero": 96
+  }
+ },
+ {
+  "anio": 2020,
+  "fechaNro": 3,
+  "fecha": "2020-09-12",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 3
+   },
+   {
+    "piloto": "Nicolás Trosset",
+    "numero": 188
+   },
+   {
+    "piloto": "Valentín Aguirre",
+    "numero": 5
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 3
+  }
+ },
+ {
+  "anio": 2020,
+  "fechaNro": 4,
+  "fecha": "2020-09-13",
+  "series": [
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 1
+   },
+   {
+    "piloto": "Valentín Aguirre",
+    "numero": 5
+   },
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 14
+   }
+  ],
+  "pole": null
+ },
+ {
+  "anio": 2020,
+  "fechaNro": 5,
+  "fecha": "2020-10-04",
+  "series": [
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 1
+   },
+   {
+    "piloto": "Valentín Aguirre",
+    "numero": 5
+   },
+   {
+    "piloto": "Juan Martín Trucco",
+    "numero": 18
+   }
+  ],
+  "pole": {
+   "piloto": "Agustín Canapino",
+   "numero": 1
+  }
+ },
+ {
+  "anio": 2020,
+  "fechaNro": 6,
+  "fecha": "2020-10-11",
+  "series": [
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 1
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 3
+   },
+   {
+    "piloto": "Leonel Pernía",
+    "numero": 6
+   }
+  ],
+  "pole": {
+   "piloto": "Agustín Canapino",
+   "numero": 1
+  }
+ },
+ {
+  "anio": 2020,
+  "fechaNro": 7,
+  "fecha": "2020-11-07",
+  "series": [
+   {
+    "piloto": "Juan Cruz Benvenuti",
+    "numero": 96
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 3
+   },
+   {
+    "piloto": "Santiago Mangoni",
+    "numero": 9
+   }
+  ],
+  "pole": {
+   "piloto": "Juan Cruz Benvenuti",
+   "numero": 96
+  }
+ },
+ {
+  "anio": 2020,
+  "fechaNro": 8,
+  "fecha": "2020-11-08",
+  "series": [
+   {
+    "piloto": "Juan Cruz Benvenuti",
+    "numero": 96
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 3
+   },
+   {
+    "piloto": "Santiago Mangoni",
+    "numero": 9
+   }
+  ],
+  "pole": null
+ },
+ {
+  "anio": 2020,
+  "fechaNro": 9,
+  "fecha": "2020-11-15",
+  "series": [
+   {
+    "piloto": "José Manuel Urcera",
+    "numero": 2
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 3
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   }
+  ],
+  "pole": {
+   "piloto": "José Manuel Urcera",
+   "numero": 2
+  }
+ },
+ {
+  "anio": 2020,
+  "fechaNro": 10,
+  "fecha": "2020-12-13",
+  "series": [
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 1
+   },
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 14
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   }
+  ],
+  "pole": {
+   "piloto": "Agustín Canapino",
+   "numero": 1
+  }
+ },
+ {
+  "anio": 2020,
+  "fechaNro": 11,
+  "fecha": "2020-12-20",
+  "series": [
+   {
+    "piloto": "Juan Pablo Gianini",
+    "numero": 51
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 1
+   },
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 82
+   }
+  ],
+  "pole": {
+   "piloto": "Juan Pablo Gianini",
+   "numero": 51
+  }
+ },
+ {
+  "anio": 2021,
+  "fechaNro": 1,
+  "fecha": "2021-02-21",
+  "series": [
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   },
+   {
+    "piloto": "Germán Todino",
+    "numero": 56
+   },
+   {
+    "piloto": "Luis José Di Palma",
+    "numero": 25
+   }
+  ],
+  "pole": {
+   "piloto": "Agustín Canapino",
+   "numero": 86
+  }
+ },
+ {
+  "anio": 2021,
+  "fechaNro": 2,
+  "fecha": "2021-03-07",
+  "series": [
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 7
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 1
+   }
+  ],
+  "pole": {
+   "piloto": "Julián Santero",
+   "numero": 68
+  }
+ },
+ {
+  "anio": 2021,
+  "fechaNro": 3,
+  "fecha": "2021-03-28",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 1
+   },
+   {
+    "piloto": "Juan Pablo Gianini",
+    "numero": 51
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 1
+  }
+ },
+ {
+  "anio": 2021,
+  "fechaNro": 4,
+  "fecha": "2021-04-18",
+  "series": [
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 8
+   },
+   {
+    "piloto": "Diego Ciantini",
+    "numero": 77
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 83
+   }
+  ],
+  "pole": {
+   "piloto": "Jonatan Castellano",
+   "numero": 8
+  }
+ },
+ {
+  "anio": 2021,
+  "fechaNro": 5,
+  "fecha": "2021-05-09",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 1
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 83
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 1
+  }
+ },
+ {
+  "anio": 2021,
+  "fechaNro": 6,
+  "fecha": "2021-06-20",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 1
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   },
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 11
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 1
+  }
+ },
+ {
+  "anio": 2021,
+  "fechaNro": 7,
+  "fecha": "2021-07-11",
+  "series": [
+   {
+    "piloto": "Luis José Di Palma",
+    "numero": 25
+   },
+   {
+    "piloto": "José Manuel Urcera",
+    "numero": 3
+   },
+   {
+    "piloto": "Esteban Gini",
+    "numero": 6
+   }
+  ],
+  "pole": {
+   "piloto": "Julián Santero",
+   "numero": 68
+  }
+ },
+ {
+  "anio": 2021,
+  "fechaNro": 9,
+  "fecha": "2021-08-08",
+  "series": [
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   },
+   {
+    "piloto": "Luis José Di Palma",
+    "numero": 25
+   },
+   {
+    "piloto": "Juan Pablo Gianini",
+    "numero": 51
+   }
+  ],
+  "pole": {
+   "piloto": "Julián Santero",
+   "numero": 68
+  }
+ },
+ {
+  "anio": 2021,
+  "fechaNro": 10,
+  "fecha": "2021-08-22",
+  "series": [
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 7
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 1
+   },
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 11
+   }
+  ],
+  "pole": {
+   "piloto": "Gastón Mazzacane",
+   "numero": 7
+  }
+ },
+ {
+  "anio": 2021,
+  "fechaNro": 11,
+  "fecha": "2021-09-11",
+  "series": [
+   {
+    "piloto": "Juan B. De Benedictis",
+    "numero": 157
+   },
+   {
+    "piloto": "Santiago Mangoni",
+    "numero": 10
+   },
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 5
+   }
+  ],
+  "pole": {
+   "piloto": "Santiago Mangoni",
+   "numero": 10
+  }
+ },
+ {
+  "anio": 2021,
+  "fechaNro": 12,
+  "fecha": "2021-10-03",
+  "series": [
+   {
+    "piloto": "Diego Ciantini",
+    "numero": 77
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 1
+   },
+   {
+    "piloto": "Juan B. De Benedictis",
+    "numero": 157
+   }
+  ],
+  "pole": {
+   "piloto": "Diego Ciantini",
+   "numero": 77
+  }
+ },
+ {
+  "anio": 2021,
+  "fechaNro": 13,
+  "fecha": "2021-10-31",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 1
+   },
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 11
+   },
+   {
+    "piloto": "Leonel Pernía",
+    "numero": 20
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 1
+  }
+ },
+ {
+  "anio": 2021,
+  "fechaNro": 14,
+  "fecha": "2021-11-13",
+  "series": [
+   {
+    "piloto": "Juan Martín Trucco",
+    "numero": 21
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 83
+   },
+   {
+    "piloto": "Juan Pablo Gianini",
+    "numero": 51
+   }
+  ],
+  "pole": {
+   "piloto": "Jonatan Castellano",
+   "numero": 8
+  }
+ },
+ {
+  "anio": 2021,
+  "fechaNro": 15,
+  "fecha": "2021-12-05",
+  "series": [
+   {
+    "piloto": "Germán Todino",
+    "numero": 56
+   },
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 11
+   },
+   {
+    "piloto": "Juan Pablo Gianini",
+    "numero": 51
+   }
+  ],
+  "pole": {
+   "piloto": "Germán Todino",
+   "numero": 56
+  }
+ },
+ {
+  "anio": 2022,
+  "fechaNro": 1,
+  "fecha": "2022-02-13",
+  "series": [
+   {
+    "piloto": "Juan B. De Benedictis",
+    "numero": 157
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 3
+   },
+   {
+    "piloto": "Juan Pablo Gianini",
+    "numero": 4
+   }
+  ],
+  "pole": {
+   "piloto": "Mauricio Lambiris",
+   "numero": 2
+  }
+ },
+ {
+  "anio": 2022,
+  "fechaNro": 2,
+  "fecha": "2022-03-06",
+  "series": [
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 3
+   },
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 15
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   }
+  ],
+  "pole": {
+   "piloto": "Agustín Canapino",
+   "numero": 3
+  }
+ },
+ {
+  "anio": 2022,
+  "fechaNro": 3,
+  "fecha": "2022-03-27",
+  "series": [
+   {
+    "piloto": "Germán Todino",
+    "numero": 56
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 3
+   },
+   {
+    "piloto": "Santiago Mangoni",
+    "numero": 28
+   }
+  ],
+  "pole": {
+   "piloto": "Julián Santero",
+   "numero": 68
+  }
+ },
+ {
+  "anio": 2022,
+  "fechaNro": 4,
+  "fecha": "2022-04-17",
+  "series": [
+   {
+    "piloto": "Luis José Di Palma",
+    "numero": 5
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 3
+   },
+   {
+    "piloto": "Juan Cruz Benvenuti",
+    "numero": 96
+   }
+  ],
+  "pole": {
+   "piloto": "Jonatan Castellano",
+   "numero": 10
+  }
+ },
+ {
+  "anio": 2022,
+  "fechaNro": 5,
+  "fecha": "2022-05-08",
+  "series": [
+   {
+    "piloto": "José Manuel Urcera",
+    "numero": 231
+   },
+   {
+    "piloto": "Santiago Mangoni",
+    "numero": 28
+   },
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 11
+   }
+  ],
+  "pole": {
+   "piloto": "Marcelo Agrelo",
+   "numero": 9
+  }
+ },
+ {
+  "anio": 2022,
+  "fechaNro": 6,
+  "fecha": "2022-05-29",
+  "series": [
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 3
+   },
+   {
+    "piloto": "Esteban Gini",
+    "numero": 14
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 1
+   }
+  ],
+  "pole": {
+   "piloto": "Agustín Canapino",
+   "numero": 3
+  }
+ },
+ {
+  "anio": 2022,
+  "fechaNro": 7,
+  "fecha": "2022-06-26",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 317
+   },
+   {
+    "piloto": "Germán Todino",
+    "numero": 56
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   }
+  ],
+  "pole": {
+   "piloto": "Facundo Ardusso",
+   "numero": 83
+  }
+ },
+ {
+  "anio": 2022,
+  "fechaNro": 8,
+  "fecha": "2022-07-17",
+  "series": [
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 11
+   },
+   {
+    "piloto": "Juan Cruz Benvenuti",
+    "numero": 96
+   },
+   {
+    "piloto": "Luis José Di Palma",
+    "numero": 5
+   }
+  ],
+  "pole": {
+   "piloto": "Christian Ledesma",
+   "numero": 11
+  }
+ },
+ {
+  "anio": 2022,
+  "fechaNro": 10,
+  "fecha": "2022-08-28",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 317
+   },
+   {
+    "piloto": "Facundo Della Motta",
+    "numero": 44
+   },
+   {
+    "piloto": "Leonel Pernía",
+    "numero": 7
+   }
+  ],
+  "pole": {
+   "piloto": "Jonatan Castellano",
+   "numero": 10
+  }
+ },
+ {
+  "anio": 2022,
+  "fechaNro": 11,
+  "fecha": "2022-09-18",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 1
+   },
+   {
+    "piloto": "Esteban Gini",
+    "numero": 14
+   },
+   {
+    "piloto": "José Manuel Urcera",
+    "numero": 231
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 1
+  }
+ },
+ {
+  "anio": 2022,
+  "fechaNro": 12,
+  "fecha": "2022-10-09",
+  "series": [
+   {
+    "piloto": "José Manuel Urcera",
+    "numero": 231
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 3
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 1
+   }
+  ],
+  "pole": {
+   "piloto": "José Manuel Urcera",
+   "numero": 231
+  }
+ },
+ {
+  "anio": 2022,
+  "fechaNro": 13,
+  "fecha": "2022-10-30",
+  "series": [
+   {
+    "piloto": "José Manuel Urcera",
+    "numero": 231
+   },
+   {
+    "piloto": "Germán Todino",
+    "numero": 56
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 1
+   }
+  ],
+  "pole": {
+   "piloto": "José Manuel Urcera",
+   "numero": 231
+  }
+ },
+ {
+  "anio": 2022,
+  "fechaNro": 14,
+  "fecha": "2022-11-19",
+  "series": [
+   {
+    "piloto": "Juan Tomás Catalán Magni",
+    "numero": 53
+   },
+   {
+    "piloto": "Christian Iván Ramos",
+    "numero": 103
+   },
+   {
+    "piloto": "Juan José Ebarlín",
+    "numero": 25
+   }
+  ],
+  "pole": {
+   "piloto": "Mathías Nolesi",
+   "numero": 79
+  }
+ },
+ {
+  "anio": 2022,
+  "fechaNro": 15,
+  "fecha": "2022-12-11",
+  "series": [
+   {
+    "piloto": "José Manuel Urcera",
+    "numero": 231
+   },
+   {
+    "piloto": "Leonel Pernía",
+    "numero": 7
+   },
+   {
+    "piloto": "Esteban Gini",
+    "numero": 14
+   }
+  ],
+  "pole": {
+   "piloto": "José Manuel Urcera",
+   "numero": 231
+  }
+ },
+ {
+  "anio": 2023,
+  "fechaNro": 1,
+  "fecha": "2023-02-12",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 2
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 117
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 2
+  }
+ },
+ {
+  "anio": 2023,
+  "fechaNro": 2,
+  "fecha": "2023-03-05",
+  "series": [
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   },
+   {
+    "piloto": "Juan Tomás Catalán Magni",
+    "numero": 53
+   },
+   {
+    "piloto": "Otto Fritzler",
+    "numero": 137
+   }
+  ],
+  "pole": {
+   "piloto": "Julián Santero",
+   "numero": 68
+  }
+ },
+ {
+  "anio": 2023,
+  "fechaNro": 3,
+  "fecha": "2023-03-26",
+  "series": [],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 117
+  }
+ },
+ {
+  "anio": 2023,
+  "fechaNro": 4,
+  "fecha": "2023-04-16",
+  "series": [
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 9
+   },
+   {
+    "piloto": "Marcos Quijada",
+    "numero": 197
+   },
+   {
+    "piloto": "Santiago Mangoni",
+    "numero": 5
+   }
+  ],
+  "pole": {
+   "piloto": "Otto Fritzler",
+   "numero": 137
+  }
+ },
+ {
+  "anio": 2023,
+  "fechaNro": 5,
+  "fecha": "2023-04-30",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 2
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   },
+   {
+    "piloto": "Santiago Álvarez",
+    "numero": 172
+   }
+  ],
+  "pole": {
+   "piloto": "Jonatan Castellano",
+   "numero": 7
+  }
+ },
+ {
+  "anio": 2023,
+  "fechaNro": 6,
+  "fecha": "2023-05-21",
+  "series": [
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 21
+   },
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 27
+   },
+   {
+    "piloto": "Diego Ciantini",
+    "numero": 25
+   }
+  ],
+  "pole": {
+   "piloto": "Christian Ledesma",
+   "numero": 21
+  }
+ },
+ {
+  "anio": 2023,
+  "fechaNro": 7,
+  "fecha": "2023-06-11",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 117
+   },
+   {
+    "piloto": "Santiago Mangoni",
+    "numero": 5
+   },
+   {
+    "piloto": "Valentín Aguirre",
+    "numero": 133
+   }
+  ],
+  "pole": {
+   "piloto": "Gastón Mazzacane",
+   "numero": 27
+  }
+ },
+ {
+  "anio": 2023,
+  "fechaNro": 8,
+  "fecha": "2023-07-02",
+  "series": [
+   {
+    "piloto": "José Manuel Urcera",
+    "numero": 1
+   },
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 27
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 2
+   }
+  ],
+  "pole": {
+   "piloto": "José Manuel Urcera",
+   "numero": 1
+  }
+ },
+ {
+  "anio": 2023,
+  "fechaNro": 10,
+  "fecha": "2023-08-20",
+  "series": [
+   {
+    "piloto": "Marcos Quijada",
+    "numero": 197
+   },
+   {
+    "piloto": "Santiago Álvarez",
+    "numero": 172
+   },
+   {
+    "piloto": "Leonel Sotro",
+    "numero": 99
+   }
+  ],
+  "pole": {
+   "piloto": "Marcos Quijada",
+   "numero": 197
+  }
+ },
+ {
+  "anio": 2023,
+  "fechaNro": 11,
+  "fecha": "2023-09-17",
+  "series": [
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 83
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 2
+   }
+  ],
+  "pole": {
+   "piloto": "Julián Santero",
+   "numero": 68
+  }
+ },
+ {
+  "anio": 2023,
+  "fechaNro": 12,
+  "fecha": "2023-10-01",
+  "series": [
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 83
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   },
+   {
+    "piloto": "Germán Todino",
+    "numero": 56
+   }
+  ],
+  "pole": {
+   "piloto": "Facundo Ardusso",
+   "numero": 83
+  }
+ },
+ {
+  "anio": 2023,
+  "fechaNro": 13,
+  "fecha": "2023-10-29",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 2
+   },
+   {
+    "piloto": "Diego Ciantini",
+    "numero": 25
+   },
+   {
+    "piloto": "Santiago Mangoni",
+    "numero": 5
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 2
+  }
+ },
+ {
+  "anio": 2023,
+  "fechaNro": 14,
+  "fecha": "2023-11-12",
+  "series": [
+   {
+    "piloto": "Juan Martín Trucco",
+    "numero": 87
+   },
+   {
+    "piloto": "Juan Cruz Benvenuti",
+    "numero": 96
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 78
+   }
+  ],
+  "pole": {
+   "piloto": "Juan Martín Trucco",
+   "numero": 87
+  }
+ },
+ {
+  "anio": 2023,
+  "fechaNro": 15,
+  "fecha": "2023-12-03",
+  "series": [
+   {
+    "piloto": "Germán Todino",
+    "numero": 56
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 2
+   }
+  ],
+  "pole": {
+   "piloto": "Germán Todino",
+   "numero": 56
+  }
+ },
+ {
+  "anio": 2024,
+  "fechaNro": 1,
+  "fecha": "2024-02-25",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 1
+   },
+   {
+    "piloto": "Facundo Ardusso",
+    "numero": 83
+   },
+   {
+    "piloto": "Otto Fritzler",
+    "numero": 21
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 1
+  }
+ },
+ {
+  "anio": 2024,
+  "fechaNro": 2,
+  "fecha": "2024-03-17",
+  "series": [
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 1
+   },
+   {
+    "piloto": "Valentín Aguirre",
+    "numero": 10
+   }
+  ],
+  "pole": {
+   "piloto": "Julián Santero",
+   "numero": 68
+  }
+ },
+ {
+  "anio": 2024,
+  "fechaNro": 3,
+  "fecha": "2024-04-07",
+  "series": [
+   {
+    "piloto": "Juan Cruz Benvenuti",
+    "numero": 96
+   },
+   {
+    "piloto": "Elio Craparo",
+    "numero": 121
+   },
+   {
+    "piloto": "José Manuel Urcera",
+    "numero": 231
+   }
+  ],
+  "pole": {
+   "piloto": "Juan Cruz Benvenuti",
+   "numero": 96
+  }
+ },
+ {
+  "anio": 2024,
+  "fechaNro": 4,
+  "fecha": "2024-04-28",
+  "series": [
+   {
+    "piloto": "Diego Ciantini",
+    "numero": 19
+   },
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 12
+   },
+   {
+    "piloto": "Agustín Martínez",
+    "numero": 95
+   }
+  ],
+  "pole": {
+   "piloto": "Diego Ciantini",
+   "numero": 19
+  }
+ },
+ {
+  "anio": 2024,
+  "fechaNro": 5,
+  "fecha": "2024-05-12",
+  "series": [
+   {
+    "piloto": "Diego Ciantini",
+    "numero": 19
+   },
+   {
+    "piloto": "Gastón Mazzacane",
+    "numero": 12
+   },
+   {
+    "piloto": "Valentín Aguirre",
+    "numero": 10
+   }
+  ],
+  "pole": {
+   "piloto": "Diego Ciantini",
+   "numero": 19
+  }
+ },
+ {
+  "anio": 2024,
+  "fechaNro": 6,
+  "fecha": "2024-05-26",
+  "series": [
+   {
+    "piloto": "Germán Todino",
+    "numero": 3
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   },
+   {
+    "piloto": "Marcos Quijada",
+    "numero": 197
+   }
+  ],
+  "pole": {
+   "piloto": "Germán Todino",
+   "numero": 3
+  }
+ },
+ {
+  "anio": 2024,
+  "fechaNro": 7,
+  "fecha": "2024-06-16",
+  "series": [
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 11
+   },
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 4
+   },
+   {
+    "piloto": "Diego Ciantini",
+    "numero": 19
+   }
+  ],
+  "pole": {
+   "piloto": "Christian Ledesma",
+   "numero": 11
+  }
+ },
+ {
+  "anio": 2024,
+  "fechaNro": 8,
+  "fecha": "2024-07-07",
+  "series": [
+   {
+    "piloto": "Nicolás Trosset",
+    "numero": 88
+   },
+   {
+    "piloto": "Marcos Quijada",
+    "numero": 197
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   }
+  ],
+  "pole": {
+   "piloto": "Nicolás Trosset",
+   "numero": 88
+  }
+ },
+ {
+  "anio": 2024,
+  "fechaNro": 10,
+  "fecha": "2024-08-18",
+  "series": [
+   {
+    "piloto": "Juan Cruz Benvenuti",
+    "numero": 96
+   },
+   {
+    "piloto": "Juan Martín Trucco",
+    "numero": 9
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   }
+  ],
+  "pole": {
+   "piloto": "Facundo Chapur",
+   "numero": 79
+  }
+ },
+ {
+  "anio": 2024,
+  "fechaNro": 11,
+  "fecha": "2024-09-15",
+  "series": [
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   },
+   {
+    "piloto": "Santiago Mangoni",
+    "numero": 5
+   },
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 6
+   }
+  ],
+  "pole": {
+   "piloto": "Julián Santero",
+   "numero": 68
+  }
+ },
+ {
+  "anio": 2024,
+  "fechaNro": 12,
+  "fecha": "2024-09-29",
+  "series": [
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   },
+   {
+    "piloto": "Diego Ciantini",
+    "numero": 19
+   },
+   {
+    "piloto": "Otto Fritzler",
+    "numero": 21
+   }
+  ],
+  "pole": {
+   "piloto": "Julián Santero",
+   "numero": 68
+  }
+ },
+ {
+  "anio": 2024,
+  "fechaNro": 13,
+  "fecha": "2024-10-20",
+  "series": [
+   {
+    "piloto": "Andrés Jakos",
+    "numero": 122
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 1
+   },
+   {
+    "piloto": "Lautaro De La Iglesia",
+    "numero": 94
+   }
+  ],
+  "pole": {
+   "piloto": "Nicolás Trosset",
+   "numero": 88
+  }
+ },
+ {
+  "anio": 2024,
+  "fechaNro": 14,
+  "fecha": "2024-11-10",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 1
+   },
+   {
+    "piloto": "Santiago Mangoni",
+    "numero": 5
+   },
+   {
+    "piloto": "Juan Martín Trucco",
+    "numero": 9
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 1
+  }
+ },
+ {
+  "anio": 2024,
+  "fechaNro": 15,
+  "fecha": "2024-12-01",
+  "series": [
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   },
+   {
+    "piloto": "Otto Fritzler",
+    "numero": 21
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   }
+  ],
+  "pole": {
+   "piloto": "Agustín Canapino",
+   "numero": 86
+  }
+ },
+ {
+  "anio": 2025,
+  "fechaNro": 1,
+  "fecha": "2025-02-16",
+  "series": [
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 4
+   },
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 12
+   }
+  ],
+  "pole": {
+   "piloto": "Agustín Canapino",
+   "numero": 86
+  }
+ },
+ {
+  "anio": 2025,
+  "fechaNro": 2,
+  "fecha": "2025-03-09",
+  "series": [
+   {
+    "piloto": "Juan Martín Trucco",
+    "numero": 87
+   },
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 2
+   },
+   {
+    "piloto": "Santiago Mangoni",
+    "numero": 9
+   }
+  ],
+  "pole": {
+   "piloto": "Juan Martín Trucco",
+   "numero": 87
+  }
+ },
+ {
+  "anio": 2025,
+  "fechaNro": 3,
+  "fecha": "2025-03-30",
+  "series": [
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   },
+   {
+    "piloto": "Santiago Mangoni",
+    "numero": 9
+   },
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 2
+   }
+  ],
+  "pole": {
+   "piloto": "Agustín Canapino",
+   "numero": 86
+  }
+ },
+ {
+  "anio": 2025,
+  "fechaNro": 4,
+  "fecha": "2025-04-20",
+  "series": [],
+  "pole": {
+   "piloto": "Marcelo Agrelo",
+   "numero": 127
+  }
+ },
+ {
+  "anio": 2025,
+  "fechaNro": 5,
+  "fecha": "2025-05-11",
+  "series": [
+   {
+    "piloto": "Marcelo Agrelo",
+    "numero": 127
+   },
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 2
+   },
+   {
+    "piloto": "Juan Martín Trucco",
+    "numero": 87
+   }
+  ],
+  "pole": {
+   "piloto": "Marcelo Agrelo",
+   "numero": 127
+  }
+ },
+ {
+  "anio": 2025,
+  "fechaNro": 6,
+  "fecha": "2025-06-01",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 4
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 1
+   },
+   {
+    "piloto": "Hernán Palazzo",
+    "numero": 219
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 4
+  }
+ },
+ {
+  "anio": 2025,
+  "fechaNro": 7,
+  "fecha": "2025-06-22",
+  "series": [
+   {
+    "piloto": "Otto Fritzler",
+    "numero": 22
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 117
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   }
+  ],
+  "pole": {
+   "piloto": "Otto Fritzler",
+   "numero": 22
+  }
+ },
+ {
+  "anio": 2025,
+  "fechaNro": 8,
+  "fecha": "2025-07-13",
+  "series": [
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 1
+   },
+   {
+    "piloto": "Germán Todino",
+    "numero": 56
+   }
+  ],
+  "pole": {
+   "piloto": "Agustín Canapino",
+   "numero": 86
+  }
+ },
+ {
+  "anio": 2025,
+  "fechaNro": 10,
+  "fecha": "2025-08-24",
+  "series": [
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   },
+   {
+    "piloto": "Elio Craparo",
+    "numero": 27
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 4
+   }
+  ],
+  "pole": {
+   "piloto": "Agustín Canapino",
+   "numero": 86
+  }
+ },
+ {
+  "anio": 2025,
+  "fechaNro": 11,
+  "fecha": "2025-09-14",
+  "series": [
+   {
+    "piloto": "Julián Santero",
+    "numero": 1
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   },
+   {
+    "piloto": "Marcelo Agrelo",
+    "numero": 127
+   }
+  ],
+  "pole": {
+   "piloto": "Julián Santero",
+   "numero": 1
+  }
+ },
+ {
+  "anio": 2025,
+  "fechaNro": 12,
+  "fecha": "2025-10-05",
+  "series": [
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   },
+   {
+    "piloto": "Facundo Chapur",
+    "numero": 79
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 117
+   }
+  ],
+  "pole": {
+   "piloto": "Agustín Canapino",
+   "numero": 86
+  }
+ },
+ {
+  "anio": 2025,
+  "fechaNro": 13,
+  "fecha": "2025-11-02",
+  "series": [
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   },
+   {
+    "piloto": "Agustín Martínez",
+    "numero": 18
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 4
+   }
+  ],
+  "pole": {
+   "piloto": "Agustín Canapino",
+   "numero": 86
+  }
+ },
+ {
+  "anio": 2025,
+  "fechaNro": 14,
+  "fecha": "2025-11-16",
+  "series": [
+   {
+    "piloto": "Mariano Werner",
+    "numero": 4
+   },
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 2
+   },
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 24
+   }
+  ],
+  "pole": {
+   "piloto": "Mariano Werner",
+   "numero": 4
+  }
+ },
+ {
+  "anio": 2025,
+  "fechaNro": 15,
+  "fecha": "2025-12-07",
+  "series": [
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 86
+   },
+   {
+    "piloto": "Luis José Di Palma",
+    "numero": 99
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 4
+   }
+  ],
+  "pole": {
+   "piloto": "Agustín Canapino",
+   "numero": 86
+  }
+ },
+ {
+  "anio": 2026,
+  "fechaNro": 1,
+  "fecha": "2026-02-15",
+  "series": [
+   {
+    "piloto": "Nicolás Moscardini",
+    "numero": 109
+   },
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 101
+   },
+   {
+    "piloto": "Juan B. De Benedictis",
+    "numero": 157
+   }
+  ],
+  "pole": {
+   "piloto": "Nicolás Moscardini",
+   "numero": 109
+  }
+ },
+ {
+  "anio": 2026,
+  "fechaNro": 2,
+  "fecha": "2026-03-08",
+  "series": [
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   },
+   {
+    "piloto": "Elio Craparo",
+    "numero": 29
+   },
+   {
+    "piloto": "Luis José Di Palma",
+    "numero": 24
+   }
+  ],
+  "pole": {
+   "piloto": "Julián Santero",
+   "numero": 68
+  }
+ },
+ {
+  "anio": 2026,
+  "fechaNro": 3,
+  "fecha": "2026-03-29",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 117
+   },
+   {
+    "piloto": "Juan Tomás Catalán Magni",
+    "numero": 53
+   },
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 14
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 117
+  }
+ },
+ {
+  "anio": 2026,
+  "fechaNro": 4,
+  "fecha": "2026-04-19",
+  "series": [
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 3
+   },
+   {
+    "piloto": "Santiago Mangoni",
+    "numero": 7
+   },
+   {
+    "piloto": "José Manuel Urcera",
+    "numero": 231
+   }
+  ],
+  "pole": {
+   "piloto": "Marco Dianda",
+   "numero": 147
+  }
+ },
+ {
+  "anio": 2026,
+  "fechaNro": 5,
+  "fecha": "2026-05-10",
+  "series": [
+   {
+    "piloto": "Matías Rossi",
+    "numero": 117
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 11
+   },
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 3
+   }
+  ],
+  "pole": {
+   "piloto": "Matías Rossi",
+   "numero": 117
+  }
+ },
+ {
+  "anio": 2026,
+  "fechaNro": 6,
+  "fecha": "2026-05-31",
+  "series": [
+   {
+    "piloto": "Juan Tomás Catalán Magni",
+    "numero": 53
+   },
+   {
+    "piloto": "Otto Fritzler",
+    "numero": 256
+   },
+   {
+    "piloto": "Facundo Chapur",
+    "numero": 79
+   }
+  ],
+  "pole": {
+   "piloto": "Juan Tomás Catalán Magni",
+   "numero": 53
+  }
+ },
+ {
+  "anio": 2026,
+  "fechaNro": 7,
+  "fecha": "2026-06-21",
+  "series": [
+   {
+    "piloto": "Valentín Aguirre",
+    "numero": 133
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 1
+   },
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 101
+   }
+  ],
+  "pole": {
+   "piloto": "Valentín Aguirre",
+   "numero": 133
+  }
+ },
+ {
+  "anio": 2026,
+  "fechaNro": 8,
+  "fecha": "2026-07-12",
+  "series": [
+   {
+    "piloto": "Otto Fritzler",
+    "numero": 256
+   },
+   {
+    "piloto": "Christian Ledesma",
+    "numero": 14
+   },
+   {
+    "piloto": "Nicolás Bonelli",
+    "numero": 63
+   }
+  ],
+  "pole": {
+   "piloto": "Otto Fritzler",
+   "numero": 256
+  }
+ },
+ {
+  "anio": 2026,
+  "fechaNro": 10,
+  "fecha": "2026-08-23",
+  "series": [
+   {
+    "piloto": "Juan Martín Trucco",
+    "numero": 6
+   },
+   {
+    "piloto": "Marco Dianda",
+    "numero": 147
+   },
+   {
+    "piloto": "Nicolás Bonelli",
+    "numero": 63
+   }
+  ],
+  "pole": {
+   "piloto": "Juan Martín Trucco",
+   "numero": 6
+  }
+ },
+ {
+  "anio": 2026,
+  "fechaNro": 11,
+  "fecha": "2026-09-13",
+  "series": [
+   {
+    "piloto": "Luis José Di Palma",
+    "numero": 24
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   },
+   {
+    "piloto": "Mariano Werner",
+    "numero": 11
+   }
+  ],
+  "pole": {
+   "piloto": "Luis José Di Palma",
+   "numero": 24
+  }
+ },
+ {
+  "anio": 2026,
+  "fechaNro": 12,
+  "fecha": "2026-10-04",
+  "series": [
+   {
+    "piloto": "Ignacio Faín",
+    "numero": 86
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 117
+   },
+   {
+    "piloto": "Julián Santero",
+    "numero": 68
+   }
+  ],
+  "pole": {
+   "piloto": "Ignacio Faín",
+   "numero": 86
+  }
+ },
+ {
+  "anio": 2026,
+  "fechaNro": 13,
+  "fecha": "2026-10-25",
+  "series": [
+   {
+    "piloto": "Mauricio Lambiris",
+    "numero": 3
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 117
+   },
+   {
+    "piloto": "Otto Fritzler",
+    "numero": 256
+   }
+  ],
+  "pole": {
+   "piloto": "Mauricio Lambiris",
+   "numero": 3
+  }
+ },
+ {
+  "anio": 2026,
+  "fechaNro": 14,
+  "fecha": "2026-11-15",
+  "series": [
+   {
+    "piloto": "Otto Fritzler",
+    "numero": 256
+   },
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 1
+   },
+   {
+    "piloto": "Matías Rossi",
+    "numero": 117
+   }
+  ],
+  "pole": {
+   "piloto": "Otto Fritzler",
+   "numero": 256
+  }
+ },
+ {
+  "anio": 2026,
+  "fechaNro": 15,
+  "fecha": "2026-12-06",
+  "series": [
+   {
+    "piloto": "Agustín Canapino",
+    "numero": 1
+   },
+   {
+    "piloto": "Jonatan Castellano",
+    "numero": 101
+   },
+   {
+    "piloto": "Otto Fritzler",
+    "numero": 256
+   }
+  ],
+  "pole": null
+ }
+]

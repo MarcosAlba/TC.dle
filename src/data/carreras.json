@@ -99418,6 +99418,1449 @@
     ]
   },
   {
+    "id": "2026-06-cordoba",
+    "anio": 2026,
+    "fechaNro": 6,
+    "nombre": "Córdoba",
+    "circuito": "Oscar Cabalén Córdoba",
+    "fecha": "2026-05-31",
+    "resultados": [
+      {
+        "posicion": 1,
+        "numero": 79,
+        "piloto": "Facundo Chapur",
+        "apellido": "Chapur",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 30,
+        "diferencia": null
+      },
+      {
+        "posicion": 2,
+        "numero": 256,
+        "piloto": "Otto Fritzler",
+        "apellido": "Fritzler",
+        "marca": "Mercedes Benz",
+        "vueltas": 30,
+        "diferencia": "1.085"
+      },
+      {
+        "posicion": 3,
+        "numero": 53,
+        "piloto": "Juan Tomás Catalán Magni",
+        "apellido": "Catalán Magni",
+        "marca": "Toyota",
+        "vueltas": 30,
+        "diferencia": "3.367"
+      },
+      {
+        "posicion": 4,
+        "numero": 4,
+        "piloto": "Germán Todino",
+        "apellido": "Todino",
+        "marca": "Ford (Mustang)",
+        "vueltas": 30,
+        "diferencia": "17.323"
+      },
+      {
+        "posicion": 5,
+        "numero": 6,
+        "piloto": "Juan Martín Trucco",
+        "apellido": "Trucco",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 30,
+        "diferencia": "20.046"
+      },
+      {
+        "posicion": 6,
+        "numero": 140,
+        "piloto": "Gaspar Chansard",
+        "apellido": "Chansard",
+        "marca": "Toyota",
+        "vueltas": 30,
+        "diferencia": "20.682"
+      },
+      {
+        "posicion": 7,
+        "numero": 1,
+        "piloto": "Agustín Canapino",
+        "apellido": "Canapino",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 30,
+        "diferencia": "21.459"
+      },
+      {
+        "posicion": 8,
+        "numero": 86,
+        "piloto": "Ignacio Faín",
+        "apellido": "Faín",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 30,
+        "diferencia": "26.251"
+      },
+      {
+        "posicion": 9,
+        "numero": 119,
+        "piloto": "Hernán Palazzo",
+        "apellido": "Palazzo",
+        "marca": "Toyota",
+        "vueltas": 30,
+        "diferencia": "26.635"
+      },
+      {
+        "posicion": 10,
+        "numero": 29,
+        "piloto": "Elio Craparo",
+        "apellido": "Craparo",
+        "marca": "Ford (Mustang)",
+        "vueltas": 30,
+        "diferencia": "27.081"
+      },
+      {
+        "posicion": 11,
+        "numero": 117,
+        "piloto": "Matías Rossi",
+        "apellido": "Rossi",
+        "marca": "Toyota",
+        "vueltas": 30,
+        "diferencia": "27.841"
+      },
+      {
+        "posicion": 12,
+        "numero": 231,
+        "piloto": "José Manuel Urcera",
+        "apellido": "Urcera",
+        "marca": "Toyota",
+        "vueltas": 30,
+        "diferencia": "34.428"
+      },
+      {
+        "posicion": 13,
+        "numero": 63,
+        "piloto": "Nicolás Bonelli",
+        "apellido": "Bonelli",
+        "marca": "Ford (Mustang)",
+        "vueltas": 30,
+        "diferencia": "34.674"
+      },
+      {
+        "posicion": 14,
+        "numero": 133,
+        "piloto": "Valentín Aguirre",
+        "apellido": "Aguirre",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 30,
+        "diferencia": "47.098"
+      },
+      {
+        "posicion": 15,
+        "numero": 11,
+        "piloto": "Mariano Werner",
+        "apellido": "Werner",
+        "marca": "Ford (Mustang)",
+        "vueltas": 30,
+        "diferencia": "48.659"
+      },
+      {
+        "posicion": 16,
+        "numero": 141,
+        "piloto": "Jorge Barrio",
+        "apellido": "Barrio",
+        "marca": "Toyota",
+        "vueltas": 30,
+        "diferencia": "51.707"
+      },
+      {
+        "posicion": 17,
+        "numero": 68,
+        "piloto": "Julián Santero",
+        "apellido": "Santero",
+        "marca": "B M W",
+        "vueltas": 30,
+        "diferencia": "51.851"
+      },
+      {
+        "posicion": 18,
+        "numero": 107,
+        "piloto": "Tobías Martínez",
+        "apellido": "Martínez",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 30,
+        "diferencia": "52.320"
+      },
+      {
+        "posicion": 19,
+        "numero": 14,
+        "piloto": "Christian Ledesma",
+        "apellido": "Ledesma",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 30,
+        "diferencia": "52.757"
+      },
+      {
+        "posicion": 20,
+        "numero": 3,
+        "piloto": "Mauricio Lambiris",
+        "apellido": "Lambiris",
+        "marca": "Ford (Mustang)",
+        "vueltas": 30,
+        "diferencia": "53.114"
+      },
+      {
+        "posicion": 21,
+        "numero": 57,
+        "piloto": "Juan Pablo Gianini",
+        "apellido": "Gianini",
+        "marca": "Ford (Mustang)",
+        "vueltas": 30,
+        "diferencia": "53.526"
+      },
+      {
+        "posicion": 22,
+        "numero": 15,
+        "piloto": "Juan José Ebarlín",
+        "apellido": "Ebarlín",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 30,
+        "diferencia": "53.643"
+      },
+      {
+        "posicion": 23,
+        "numero": 101,
+        "piloto": "Jonatan Castellano",
+        "apellido": "Castellano",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 30,
+        "diferencia": "53.834"
+      },
+      {
+        "posicion": 24,
+        "numero": 7,
+        "piloto": "Santiago Mangoni",
+        "apellido": "Mangoni",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 30,
+        "diferencia": "53.922"
+      },
+      {
+        "posicion": 25,
+        "numero": 95,
+        "piloto": "Marcos Landa",
+        "apellido": "Landa",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 30,
+        "diferencia": "54.236"
+      },
+      {
+        "posicion": 26,
+        "numero": 83,
+        "piloto": "Facundo Ardusso",
+        "apellido": "Ardusso",
+        "marca": "Ford (Mustang)",
+        "vueltas": 30,
+        "diferencia": "54.873"
+      },
+      {
+        "posicion": 27,
+        "numero": 154,
+        "piloto": "Joaquín Ochoa",
+        "apellido": "Ochoa",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 30,
+        "diferencia": "54.974"
+      },
+      {
+        "posicion": 28,
+        "numero": 112,
+        "piloto": "Lucas Valle",
+        "apellido": "Valle",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 30,
+        "diferencia": "55.750"
+      },
+      {
+        "posicion": 29,
+        "numero": 24,
+        "piloto": "Luis José Di Palma",
+        "apellido": "Di Palma",
+        "marca": "Toyota",
+        "vueltas": 30,
+        "diferencia": "55.819"
+      },
+      {
+        "posicion": 30,
+        "numero": 9,
+        "piloto": "Jeremías Olmedo",
+        "apellido": "Olmedo",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 30,
+        "diferencia": "55.956"
+      },
+      {
+        "posicion": 31,
+        "numero": 32,
+        "piloto": "Matías Canapino",
+        "apellido": "Canapino",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 30,
+        "diferencia": "56.892"
+      },
+      {
+        "posicion": 32,
+        "numero": 147,
+        "piloto": "Marco Dianda",
+        "apellido": "Dianda",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 30,
+        "diferencia": "56.893"
+      },
+      {
+        "posicion": 33,
+        "numero": 137,
+        "piloto": "Jeremías Scialchi",
+        "apellido": "Scialchi",
+        "marca": "Ford (Mustang)",
+        "vueltas": 30,
+        "diferencia": "57.093"
+      },
+      {
+        "posicion": 34,
+        "numero": 109,
+        "piloto": "Nicolás Moscardini",
+        "apellido": "Moscardini",
+        "marca": "Ford (Mustang)",
+        "vueltas": 30,
+        "diferencia": "57.398"
+      },
+      {
+        "posicion": 35,
+        "numero": 113,
+        "piloto": "Rodrigo Lugón",
+        "apellido": "Lugón",
+        "marca": "Ford (Mustang)",
+        "vueltas": 30,
+        "diferencia": "58.483"
+      },
+      {
+        "posicion": 36,
+        "numero": 197,
+        "piloto": "Marcos Quijada",
+        "apellido": "Quijada",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 30,
+        "diferencia": "1:02.407"
+      },
+      {
+        "posicion": 37,
+        "numero": 27,
+        "piloto": "Emiliano Spataro",
+        "apellido": "Spataro",
+        "marca": "Ford (Mustang)",
+        "vueltas": 30,
+        "diferencia": "1:02.734"
+      },
+      {
+        "posicion": 38,
+        "numero": 88,
+        "piloto": "Nicolás Trosset",
+        "apellido": "Trosset",
+        "marca": "Ford (Mustang)",
+        "vueltas": 30,
+        "diferencia": "1:04.908"
+      },
+      {
+        "posicion": 39,
+        "numero": 126,
+        "piloto": "Thomas Ricciardi",
+        "apellido": "Ricciardi",
+        "marca": "Toyota",
+        "vueltas": 30,
+        "diferencia": "1:06.681"
+      },
+      {
+        "posicion": 40,
+        "numero": 5,
+        "piloto": "Marcelo Agrelo",
+        "apellido": "Agrelo",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 30,
+        "diferencia": "1:06.691"
+      },
+      {
+        "posicion": 41,
+        "numero": 193,
+        "piloto": "Marcos Castro",
+        "apellido": "Castro",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 30,
+        "diferencia": "1:07.139"
+      },
+      {
+        "posicion": 42,
+        "numero": 87,
+        "piloto": "Nicolás Impiombato",
+        "apellido": "Impiombato",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 30,
+        "diferencia": "1:07.723"
+      },
+      {
+        "posicion": 43,
+        "numero": 96,
+        "piloto": "Juan Cruz Benvenuti",
+        "apellido": "Benvenuti",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 30,
+        "diferencia": "1:08.063"
+      },
+      {
+        "posicion": 44,
+        "numero": 110,
+        "piloto": "Diego Azar",
+        "apellido": "Azar",
+        "marca": "Mercedes Benz",
+        "vueltas": 30,
+        "diferencia": "1:08.464"
+      },
+      {
+        "posicion": 45,
+        "numero": 37,
+        "piloto": "Norberto Fontana",
+        "apellido": "Fontana",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 30,
+        "diferencia": "1:08.806"
+      },
+      {
+        "posicion": 46,
+        "numero": 172,
+        "piloto": "Santiago Álvarez",
+        "apellido": "Álvarez",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 30,
+        "diferencia": "1:27.045"
+      },
+      {
+        "posicion": 47,
+        "numero": 77,
+        "piloto": "Augusto Carinelli",
+        "apellido": "Carinelli",
+        "marca": "Ford (Mustang)",
+        "vueltas": 29,
+        "diferencia": "1 Vuelta"
+      },
+      {
+        "posicion": 48,
+        "numero": 100,
+        "piloto": "Bernardo Llaver",
+        "apellido": "Llaver",
+        "marca": "Ford (Mustang)",
+        "vueltas": 29,
+        "diferencia": "1 Vuelta"
+      },
+      {
+        "posicion": 49,
+        "numero": 71,
+        "piloto": "Sebastián Abella",
+        "apellido": "Abella",
+        "marca": "Ford (Mustang)",
+        "vueltas": 28,
+        "diferencia": "2 Vueltas"
+      },
+      {
+        "posicion": 50,
+        "numero": 157,
+        "piloto": "Juan B. De Benedictis",
+        "apellido": "De Benedictis",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "5 Vueltas"
+      },
+      {
+        "posicion": 51,
+        "numero": 60,
+        "piloto": "Jerónimo Teti",
+        "apellido": "Teti",
+        "marca": "Ford (Mustang)",
+        "vueltas": 24,
+        "diferencia": "6 Vueltas"
+      },
+      {
+        "posicion": 52,
+        "numero": 85,
+        "piloto": "Ricardo Risatti",
+        "apellido": "Risatti",
+        "marca": "Ford (Mustang)",
+        "vueltas": 21,
+        "diferencia": "9 Vueltas"
+      },
+      {
+        "posicion": 53,
+        "numero": 114,
+        "piloto": "Gastón Ferrante",
+        "apellido": "Ferrante",
+        "marca": "Ford (Mustang)",
+        "vueltas": 19,
+        "diferencia": "11 Vueltas"
+      },
+      {
+        "posicion": 54,
+        "numero": 123,
+        "piloto": "Martín Vázquez",
+        "apellido": "Vázquez",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 14,
+        "diferencia": "16 Vueltas"
+      },
+      {
+        "posicion": 55,
+        "numero": 122,
+        "piloto": "Andrés Jakos",
+        "apellido": "Jakos",
+        "marca": "Toyota",
+        "vueltas": 2,
+        "diferencia": "28 Vueltas"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-rafaela",
+    "anio": 2026,
+    "fechaNro": 7,
+    "nombre": "Rafaela",
+    "circuito": "Autódromo Ciudad de Rafaela",
+    "fecha": "2026-06-21",
+    "resultados": [
+      {
+        "posicion": 1,
+        "numero": 133,
+        "piloto": "Valentín Aguirre",
+        "apellido": "Aguirre",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": null
+      },
+      {
+        "posicion": 2,
+        "numero": 1,
+        "piloto": "Agustín Canapino",
+        "apellido": "Canapino",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "0.704"
+      },
+      {
+        "posicion": 3,
+        "numero": 147,
+        "piloto": "Marco Dianda",
+        "apellido": "Dianda",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 25,
+        "diferencia": "21.918"
+      },
+      {
+        "posicion": 4,
+        "numero": 68,
+        "piloto": "Julián Santero",
+        "apellido": "Santero",
+        "marca": "B M W",
+        "vueltas": 25,
+        "diferencia": "27.174"
+      },
+      {
+        "posicion": 5,
+        "numero": 14,
+        "piloto": "Christian Ledesma",
+        "apellido": "Ledesma",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "29.179"
+      },
+      {
+        "posicion": 6,
+        "numero": 95,
+        "piloto": "Marcos Landa",
+        "apellido": "Landa",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "29.180"
+      },
+      {
+        "posicion": 7,
+        "numero": 57,
+        "piloto": "Juan Pablo Gianini",
+        "apellido": "Gianini",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "31.015"
+      },
+      {
+        "posicion": 8,
+        "numero": 86,
+        "piloto": "Ignacio Faín",
+        "apellido": "Faín",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 25,
+        "diferencia": "34.683"
+      },
+      {
+        "posicion": 9,
+        "numero": 15,
+        "piloto": "Juan José Ebarlín",
+        "apellido": "Ebarlín",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "34.864"
+      },
+      {
+        "posicion": 10,
+        "numero": 157,
+        "piloto": "Juan B. De Benedictis",
+        "apellido": "De Benedictis",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "35.100"
+      },
+      {
+        "posicion": 11,
+        "numero": 24,
+        "piloto": "Luis José Di Palma",
+        "apellido": "Di Palma",
+        "marca": "Toyota",
+        "vueltas": 25,
+        "diferencia": "37.480"
+      },
+      {
+        "posicion": 12,
+        "numero": 119,
+        "piloto": "Hernán Palazzo",
+        "apellido": "Palazzo",
+        "marca": "Toyota",
+        "vueltas": 25,
+        "diferencia": "37.726"
+      },
+      {
+        "posicion": 13,
+        "numero": 53,
+        "piloto": "Juan Tomás Catalán Magni",
+        "apellido": "Catalán Magni",
+        "marca": "Toyota",
+        "vueltas": 25,
+        "diferencia": "40.113"
+      },
+      {
+        "posicion": 14,
+        "numero": 101,
+        "piloto": "Jonatan Castellano",
+        "apellido": "Castellano",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 25,
+        "diferencia": "40.824"
+      },
+      {
+        "posicion": 15,
+        "numero": 27,
+        "piloto": "Emiliano Spataro",
+        "apellido": "Spataro",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "41.599"
+      },
+      {
+        "posicion": 16,
+        "numero": 83,
+        "piloto": "Facundo Ardusso",
+        "apellido": "Ardusso",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "41.976"
+      },
+      {
+        "posicion": 17,
+        "numero": 29,
+        "piloto": "Elio Craparo",
+        "apellido": "Craparo",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "42.735"
+      },
+      {
+        "posicion": 18,
+        "numero": 107,
+        "piloto": "Tobías Martínez",
+        "apellido": "Martínez",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "42.970"
+      },
+      {
+        "posicion": 19,
+        "numero": 85,
+        "piloto": "Ricardo Risatti",
+        "apellido": "Risatti",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "44.050"
+      },
+      {
+        "posicion": 20,
+        "numero": 4,
+        "piloto": "Germán Todino",
+        "apellido": "Todino",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "46.653"
+      },
+      {
+        "posicion": 21,
+        "numero": 11,
+        "piloto": "Mariano Werner",
+        "apellido": "Werner",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "46.977"
+      },
+      {
+        "posicion": 22,
+        "numero": 116,
+        "piloto": "Kevin Candela",
+        "apellido": "Candela",
+        "marca": "B M W",
+        "vueltas": 25,
+        "diferencia": "48.315"
+      },
+      {
+        "posicion": 23,
+        "numero": 3,
+        "piloto": "Mauricio Lambiris",
+        "apellido": "Lambiris",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "50.371"
+      },
+      {
+        "posicion": 24,
+        "numero": 197,
+        "piloto": "Marcos Quijada",
+        "apellido": "Quijada",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "53.498"
+      },
+      {
+        "posicion": 25,
+        "numero": 122,
+        "piloto": "Andrés Jakos",
+        "apellido": "Jakos",
+        "marca": "Toyota",
+        "vueltas": 25,
+        "diferencia": "53.913"
+      },
+      {
+        "posicion": 26,
+        "numero": 117,
+        "piloto": "Matías Rossi",
+        "apellido": "Rossi",
+        "marca": "Toyota",
+        "vueltas": 25,
+        "diferencia": "54.211"
+      },
+      {
+        "posicion": 27,
+        "numero": 79,
+        "piloto": "Facundo Chapur",
+        "apellido": "Chapur",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 25,
+        "diferencia": "54.370"
+      },
+      {
+        "posicion": 28,
+        "numero": 137,
+        "piloto": "Jeremías Scialchi",
+        "apellido": "Scialchi",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "55.431"
+      },
+      {
+        "posicion": 29,
+        "numero": 109,
+        "piloto": "Nicolás Moscardini",
+        "apellido": "Moscardini",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "55.963"
+      },
+      {
+        "posicion": 30,
+        "numero": 115,
+        "piloto": "Diego De Carlo",
+        "apellido": "De Carlo",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "57.767"
+      },
+      {
+        "posicion": 31,
+        "numero": 154,
+        "piloto": "Joaquín Ochoa",
+        "apellido": "Ochoa",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 25,
+        "diferencia": "58.498"
+      },
+      {
+        "posicion": 32,
+        "numero": 9,
+        "piloto": "Jeremías Olmedo",
+        "apellido": "Olmedo",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 25,
+        "diferencia": "59.655"
+      },
+      {
+        "posicion": 33,
+        "numero": 63,
+        "piloto": "Nicolás Bonelli",
+        "apellido": "Bonelli",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "1:00.943"
+      },
+      {
+        "posicion": 34,
+        "numero": 231,
+        "piloto": "José Manuel Urcera",
+        "apellido": "Urcera",
+        "marca": "Toyota",
+        "vueltas": 25,
+        "diferencia": "1:01.687"
+      },
+      {
+        "posicion": 35,
+        "numero": 96,
+        "piloto": "Juan Cruz Benvenuti",
+        "apellido": "Benvenuti",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "1:07.054"
+      },
+      {
+        "posicion": 36,
+        "numero": 141,
+        "piloto": "Jorge Barrio",
+        "apellido": "Barrio",
+        "marca": "Toyota",
+        "vueltas": 25,
+        "diferencia": "1:07.920"
+      },
+      {
+        "posicion": 37,
+        "numero": 140,
+        "piloto": "Gaspar Chansard",
+        "apellido": "Chansard",
+        "marca": "Toyota",
+        "vueltas": 25,
+        "diferencia": "1:07.921"
+      },
+      {
+        "posicion": 38,
+        "numero": 87,
+        "piloto": "Nicolás Impiombato",
+        "apellido": "Impiombato",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 25,
+        "diferencia": "1:08.099"
+      },
+      {
+        "posicion": 39,
+        "numero": 32,
+        "piloto": "Matías Canapino",
+        "apellido": "Canapino",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "1:10.988"
+      },
+      {
+        "posicion": 40,
+        "numero": 60,
+        "piloto": "Jerónimo Teti",
+        "apellido": "Teti",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "1:16.836"
+      },
+      {
+        "posicion": 41,
+        "numero": 113,
+        "piloto": "Rodrigo Lugón",
+        "apellido": "Lugón",
+        "marca": "Ford (Mustang)",
+        "vueltas": 23,
+        "diferencia": "2 Vueltas"
+      },
+      {
+        "posicion": 42,
+        "numero": 256,
+        "piloto": "Otto Fritzler",
+        "apellido": "Fritzler",
+        "marca": "Mercedes Benz",
+        "vueltas": 22,
+        "diferencia": "3 Vueltas"
+      },
+      {
+        "posicion": 43,
+        "numero": 193,
+        "piloto": "Marcos Castro",
+        "apellido": "Castro",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 15,
+        "diferencia": "10 Vueltas"
+      },
+      {
+        "posicion": 44,
+        "numero": 5,
+        "piloto": "Marcelo Agrelo",
+        "apellido": "Agrelo",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 14,
+        "diferencia": "11 Vueltas"
+      },
+      {
+        "posicion": 45,
+        "numero": 112,
+        "piloto": "Lucas Valle",
+        "apellido": "Valle",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 13,
+        "diferencia": "12 Vueltas"
+      },
+      {
+        "posicion": 46,
+        "numero": 6,
+        "piloto": "Juan Martín Trucco",
+        "apellido": "Trucco",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 13,
+        "diferencia": "12 Vueltas"
+      },
+      {
+        "posicion": 47,
+        "numero": 77,
+        "piloto": "Augusto Carinelli",
+        "apellido": "Carinelli",
+        "marca": "Ford (Mustang)",
+        "vueltas": 11,
+        "diferencia": "14 Vueltas"
+      },
+      {
+        "posicion": 48,
+        "numero": 123,
+        "piloto": "Martín Vázquez",
+        "apellido": "Vázquez",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 9,
+        "diferencia": "16 Vueltas"
+      },
+      {
+        "posicion": 49,
+        "numero": 7,
+        "piloto": "Santiago Mangoni",
+        "apellido": "Mangoni",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 9,
+        "diferencia": "16 Vueltas"
+      },
+      {
+        "posicion": 50,
+        "numero": 172,
+        "piloto": "Santiago Álvarez",
+        "apellido": "Álvarez",
+        "marca": "Toyota",
+        "vueltas": 7,
+        "diferencia": "18 Vueltas"
+      },
+      {
+        "posicion": 51,
+        "numero": 110,
+        "piloto": "Diego Azar",
+        "apellido": "Azar",
+        "marca": "Mercedes Benz",
+        "vueltas": 5,
+        "diferencia": "20 Vueltas"
+      },
+      {
+        "posicion": 52,
+        "numero": 88,
+        "piloto": "Nicolás Trosset",
+        "apellido": "Trosset",
+        "marca": "Ford (Mustang)",
+        "vueltas": 3,
+        "diferencia": "22 Vueltas"
+      },
+      {
+        "posicion": 53,
+        "numero": 126,
+        "piloto": "Thomas Ricciardi",
+        "apellido": "Ricciardi",
+        "marca": "Toyota",
+        "vueltas": 2,
+        "diferencia": "23 Vueltas"
+      }
+    ]
+  },
+  {
+    "id": "2026-08-posadas",
+    "anio": 2026,
+    "fechaNro": 8,
+    "nombre": "Posadas",
+    "circuito": "Rosamonte",
+    "fecha": "2026-07-12",
+    "resultados": [
+      {
+        "posicion": 1,
+        "numero": 256,
+        "piloto": "Otto Fritzler",
+        "apellido": "Fritzler",
+        "marca": "Mercedes Benz",
+        "vueltas": 25,
+        "diferencia": null
+      },
+      {
+        "posicion": 2,
+        "numero": 63,
+        "piloto": "Nicolás Bonelli",
+        "apellido": "Bonelli",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "0.501"
+      },
+      {
+        "posicion": 3,
+        "numero": 68,
+        "piloto": "Julián Santero",
+        "apellido": "Santero",
+        "marca": "B M W",
+        "vueltas": 25,
+        "diferencia": "0.853"
+      },
+      {
+        "posicion": 4,
+        "numero": 88,
+        "piloto": "Nicolás Trosset",
+        "apellido": "Trosset",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "4.412"
+      },
+      {
+        "posicion": 5,
+        "numero": 14,
+        "piloto": "Christian Ledesma",
+        "apellido": "Ledesma",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "5.726"
+      },
+      {
+        "posicion": 6,
+        "numero": 11,
+        "piloto": "Mariano Werner",
+        "apellido": "Werner",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "5.971"
+      },
+      {
+        "posicion": 7,
+        "numero": 83,
+        "piloto": "Facundo Ardusso",
+        "apellido": "Ardusso",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "7.014"
+      },
+      {
+        "posicion": 8,
+        "numero": 101,
+        "piloto": "Jonatan Castellano",
+        "apellido": "Castellano",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 25,
+        "diferencia": "7.349"
+      },
+      {
+        "posicion": 9,
+        "numero": 137,
+        "piloto": "Jeremías Scialchi",
+        "apellido": "Scialchi",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "7.960"
+      },
+      {
+        "posicion": 10,
+        "numero": 86,
+        "piloto": "Ignacio Faín",
+        "apellido": "Faín",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 25,
+        "diferencia": "8.161"
+      },
+      {
+        "posicion": 11,
+        "numero": 5,
+        "piloto": "Marcelo Agrelo",
+        "apellido": "Agrelo",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 25,
+        "diferencia": "8.534"
+      },
+      {
+        "posicion": 12,
+        "numero": 147,
+        "piloto": "Marco Dianda",
+        "apellido": "Dianda",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 25,
+        "diferencia": "9.152"
+      },
+      {
+        "posicion": 13,
+        "numero": 95,
+        "piloto": "Marcos Landa",
+        "apellido": "Landa",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "9.635"
+      },
+      {
+        "posicion": 14,
+        "numero": 27,
+        "piloto": "Emiliano Spataro",
+        "apellido": "Spataro",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "10.186"
+      },
+      {
+        "posicion": 15,
+        "numero": 3,
+        "piloto": "Mauricio Lambiris",
+        "apellido": "Lambiris",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "11.485"
+      },
+      {
+        "posicion": 16,
+        "numero": 79,
+        "piloto": "Facundo Chapur",
+        "apellido": "Chapur",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 25,
+        "diferencia": "11.731"
+      },
+      {
+        "posicion": 17,
+        "numero": 1,
+        "piloto": "Agustín Canapino",
+        "apellido": "Canapino",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "13.938"
+      },
+      {
+        "posicion": 18,
+        "numero": 109,
+        "piloto": "Nicolás Moscardini",
+        "apellido": "Moscardini",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "14.307"
+      },
+      {
+        "posicion": 19,
+        "numero": 123,
+        "piloto": "Martín Vázquez",
+        "apellido": "Vázquez",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 25,
+        "diferencia": "16.277"
+      },
+      {
+        "posicion": 20,
+        "numero": 114,
+        "piloto": "Gastón Ferrante",
+        "apellido": "Ferrante",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "17.111"
+      },
+      {
+        "posicion": 21,
+        "numero": 6,
+        "piloto": "Juan Martín Trucco",
+        "apellido": "Trucco",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 25,
+        "diferencia": "17.267"
+      },
+      {
+        "posicion": 22,
+        "numero": 231,
+        "piloto": "José Manuel Urcera",
+        "apellido": "Urcera",
+        "marca": "Mercedes Benz",
+        "vueltas": 25,
+        "diferencia": "17.567"
+      },
+      {
+        "posicion": 23,
+        "numero": 172,
+        "piloto": "Santiago Álvarez",
+        "apellido": "Álvarez",
+        "marca": "Toyota",
+        "vueltas": 25,
+        "diferencia": "18.138"
+      },
+      {
+        "posicion": 24,
+        "numero": 197,
+        "piloto": "Marcos Quijada",
+        "apellido": "Quijada",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "18.470"
+      },
+      {
+        "posicion": 25,
+        "numero": 140,
+        "piloto": "Gaspar Chansard",
+        "apellido": "Chansard",
+        "marca": "Toyota",
+        "vueltas": 25,
+        "diferencia": "20.633"
+      },
+      {
+        "posicion": 26,
+        "numero": 7,
+        "piloto": "Santiago Mangoni",
+        "apellido": "Mangoni",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "22.188"
+      },
+      {
+        "posicion": 27,
+        "numero": 57,
+        "piloto": "Juan Pablo Gianini",
+        "apellido": "Gianini",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "22.761"
+      },
+      {
+        "posicion": 28,
+        "numero": 113,
+        "piloto": "Rodrigo Lugón",
+        "apellido": "Lugón",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "25.271"
+      },
+      {
+        "posicion": 29,
+        "numero": 37,
+        "piloto": "Norberto Fontana",
+        "apellido": "Fontana",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "30.099"
+      },
+      {
+        "posicion": 30,
+        "numero": 4,
+        "piloto": "Germán Todino",
+        "apellido": "Todino",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "30.632"
+      },
+      {
+        "posicion": 31,
+        "numero": 115,
+        "piloto": "Diego De Carlo",
+        "apellido": "De Carlo",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "31.694"
+      },
+      {
+        "posicion": 32,
+        "numero": 133,
+        "piloto": "Valentín Aguirre",
+        "apellido": "Aguirre",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "31.695"
+      },
+      {
+        "posicion": 33,
+        "numero": 110,
+        "piloto": "Diego Azar",
+        "apellido": "Azar",
+        "marca": "Mercedes Benz",
+        "vueltas": 25,
+        "diferencia": "36.446"
+      },
+      {
+        "posicion": 34,
+        "numero": 53,
+        "piloto": "Juan Tomás Catalán Magni",
+        "apellido": "Catalán Magni",
+        "marca": "Toyota",
+        "vueltas": 25,
+        "diferencia": "37.130"
+      },
+      {
+        "posicion": 35,
+        "numero": 157,
+        "piloto": "Juan B. De Benedictis",
+        "apellido": "De Benedictis",
+        "marca": "Ford (Mustang)",
+        "vueltas": 23,
+        "diferencia": "2 Vueltas"
+      },
+      {
+        "posicion": 36,
+        "numero": 87,
+        "piloto": "Nicolás Impiombato",
+        "apellido": "Impiombato",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 23,
+        "diferencia": "2 Vueltas"
+      },
+      {
+        "posicion": 37,
+        "numero": 15,
+        "piloto": "Juan José Ebarlín",
+        "apellido": "Ebarlín",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 17,
+        "diferencia": "8 Vueltas"
+      },
+      {
+        "posicion": 38,
+        "numero": 117,
+        "piloto": "Matías Rossi",
+        "apellido": "Rossi",
+        "marca": "Toyota",
+        "vueltas": 17,
+        "diferencia": "8 Vueltas"
+      },
+      {
+        "posicion": 39,
+        "numero": 107,
+        "piloto": "Tobías Martínez",
+        "apellido": "Martínez",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 16,
+        "diferencia": "9 Vueltas"
+      },
+      {
+        "posicion": 40,
+        "numero": 154,
+        "piloto": "Joaquín Ochoa",
+        "apellido": "Ochoa",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 15,
+        "diferencia": "10 Vueltas"
+      },
+      {
+        "posicion": 41,
+        "numero": 29,
+        "piloto": "Elio Craparo",
+        "apellido": "Craparo",
+        "marca": "Ford (Mustang)",
+        "vueltas": 15,
+        "diferencia": "10 Vueltas"
+      },
+      {
+        "posicion": 42,
+        "numero": 24,
+        "piloto": "Luis José Di Palma",
+        "apellido": "Di Palma",
+        "marca": "Toyota",
+        "vueltas": 14,
+        "diferencia": "11 Vueltas"
+      },
+      {
+        "posicion": 43,
+        "numero": 77,
+        "piloto": "Augusto Carinelli",
+        "apellido": "Carinelli",
+        "marca": "Ford (Mustang)",
+        "vueltas": 12,
+        "diferencia": "13 Vueltas"
+      },
+      {
+        "posicion": 44,
+        "numero": 9,
+        "piloto": "Jeremías Olmedo",
+        "apellido": "Olmedo",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 9,
+        "diferencia": "16 Vueltas"
+      },
+      {
+        "posicion": 45,
+        "numero": 112,
+        "piloto": "Lucas Valle",
+        "apellido": "Valle",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 7,
+        "diferencia": "18 Vueltas"
+      },
+      {
+        "posicion": 46,
+        "numero": 193,
+        "piloto": "Marcos Castro",
+        "apellido": "Castro",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 6,
+        "diferencia": "19 Vueltas"
+      },
+      {
+        "posicion": 47,
+        "numero": 32,
+        "piloto": "Matías Canapino",
+        "apellido": "Canapino",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 4,
+        "diferencia": "21 Vueltas"
+      },
+      {
+        "posicion": 48,
+        "numero": 122,
+        "piloto": "Andrés Jakos",
+        "apellido": "Jakos",
+        "marca": "Toyota",
+        "vueltas": 1,
+        "diferencia": "24 Vueltas"
+      },
+      {
+        "posicion": 49,
+        "numero": 71,
+        "piloto": "Sebastián Abella",
+        "apellido": "Abella",
+        "marca": "Ford (Mustang)",
+        "vueltas": 0,
+        "diferencia": "25 Vueltas"
+      }
+    ]
+  },
+  {
     "id": "2026-09-san-juan",
     "anio": 2026,
     "fechaNro": 9,
@@ -102201,6 +103644,475 @@
         "marca": "Ford (Mustang)",
         "vueltas": 0,
         "diferencia": null
+      }
+    ]
+  },
+  {
+    "id": "2026-15-la-plata",
+    "anio": 2026,
+    "fechaNro": 15,
+    "nombre": "La Plata",
+    "circuito": "Roberto José Mouras - La Plata",
+    "fecha": "2026-12-06",
+    "resultados": [
+      {
+        "posicion": 1,
+        "numero": 256,
+        "piloto": "Otto Fritzler",
+        "apellido": "Fritzler",
+        "marca": "Mercedes Benz",
+        "vueltas": 25,
+        "diferencia": null
+      },
+      {
+        "posicion": 2,
+        "numero": 68,
+        "piloto": "Julián Santero",
+        "apellido": "Santero",
+        "marca": "B M W",
+        "vueltas": 25,
+        "diferencia": "0.195"
+      },
+      {
+        "posicion": 3,
+        "numero": 117,
+        "piloto": "Matías Rossi",
+        "apellido": "Rossi",
+        "marca": "Toyota",
+        "vueltas": 25,
+        "diferencia": "0.500"
+      },
+      {
+        "posicion": 4,
+        "numero": 1,
+        "piloto": "Agustín Canapino",
+        "apellido": "Canapino",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "0.836"
+      },
+      {
+        "posicion": 5,
+        "numero": 95,
+        "piloto": "Marcos Landa",
+        "apellido": "Landa",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "1.356"
+      },
+      {
+        "posicion": 6,
+        "numero": 101,
+        "piloto": "Jonatan Castellano",
+        "apellido": "Castellano",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 25,
+        "diferencia": "1.554"
+      },
+      {
+        "posicion": 7,
+        "numero": 6,
+        "piloto": "Juan Martín Trucco",
+        "apellido": "Trucco",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 25,
+        "diferencia": "1.785"
+      },
+      {
+        "posicion": 8,
+        "numero": 29,
+        "piloto": "Elio Craparo",
+        "apellido": "Craparo",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "2.476"
+      },
+      {
+        "posicion": 9,
+        "numero": 11,
+        "piloto": "Mariano Werner",
+        "apellido": "Werner",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "2.730"
+      },
+      {
+        "posicion": 10,
+        "numero": 110,
+        "piloto": "Diego Azar",
+        "apellido": "Azar",
+        "marca": "Mercedes Benz",
+        "vueltas": 25,
+        "diferencia": "2.962"
+      },
+      {
+        "posicion": 11,
+        "numero": 27,
+        "piloto": "Emiliano Spataro",
+        "apellido": "Spataro",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "3.208"
+      },
+      {
+        "posicion": 12,
+        "numero": 119,
+        "piloto": "Hernán Palazzo",
+        "apellido": "Palazzo",
+        "marca": "Toyota",
+        "vueltas": 25,
+        "diferencia": "3.701"
+      },
+      {
+        "posicion": 13,
+        "numero": 15,
+        "piloto": "Juan José Ebarlín",
+        "apellido": "Ebarlín",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "3.838"
+      },
+      {
+        "posicion": 14,
+        "numero": 53,
+        "piloto": "Juan Tomás Catalán Magni",
+        "apellido": "Catalán Magni",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "4.135"
+      },
+      {
+        "posicion": 15,
+        "numero": 157,
+        "piloto": "Juan B. De Benedictis",
+        "apellido": "De Benedictis",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "4.804"
+      },
+      {
+        "posicion": 16,
+        "numero": 83,
+        "piloto": "Facundo Ardusso",
+        "apellido": "Ardusso",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "5.104"
+      },
+      {
+        "posicion": 17,
+        "numero": 3,
+        "piloto": "Mauricio Lambiris",
+        "apellido": "Lambiris",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "5.349"
+      },
+      {
+        "posicion": 18,
+        "numero": 133,
+        "piloto": "Valentín Aguirre",
+        "apellido": "Aguirre",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "6.716"
+      },
+      {
+        "posicion": 19,
+        "numero": 88,
+        "piloto": "Nicolás Trosset",
+        "apellido": "Trosset",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "6.717"
+      },
+      {
+        "posicion": 20,
+        "numero": 24,
+        "piloto": "Luis José Di Palma",
+        "apellido": "Di Palma",
+        "marca": "Toyota",
+        "vueltas": 25,
+        "diferencia": "6.727"
+      },
+      {
+        "posicion": 21,
+        "numero": 197,
+        "piloto": "Marcos Quijada",
+        "apellido": "Quijada",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "7.125"
+      },
+      {
+        "posicion": 22,
+        "numero": 231,
+        "piloto": "José Manuel Urcera",
+        "apellido": "Urcera",
+        "marca": "Mercedes Benz",
+        "vueltas": 25,
+        "diferencia": "7.945"
+      },
+      {
+        "posicion": 23,
+        "numero": 7,
+        "piloto": "Santiago Mangoni",
+        "apellido": "Mangoni",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "9.039"
+      },
+      {
+        "posicion": 24,
+        "numero": 137,
+        "piloto": "Jeremías Scialchi",
+        "apellido": "Scialchi",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "10.339"
+      },
+      {
+        "posicion": 25,
+        "numero": 140,
+        "piloto": "Gaspar Chansard",
+        "apellido": "Chansard",
+        "marca": "Toyota",
+        "vueltas": 25,
+        "diferencia": "11.211"
+      },
+      {
+        "posicion": 26,
+        "numero": 141,
+        "piloto": "Jorge Barrio",
+        "apellido": "Barrio",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "11.451"
+      },
+      {
+        "posicion": 27,
+        "numero": 115,
+        "piloto": "Diego De Carlo",
+        "apellido": "De Carlo",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "11.707"
+      },
+      {
+        "posicion": 28,
+        "numero": 122,
+        "piloto": "Andrés Jakos",
+        "apellido": "Jakos",
+        "marca": "Toyota",
+        "vueltas": 25,
+        "diferencia": "14.596"
+      },
+      {
+        "posicion": 29,
+        "numero": 154,
+        "piloto": "Joaquín Ochoa",
+        "apellido": "Ochoa",
+        "marca": "Toyota",
+        "vueltas": 25,
+        "diferencia": "14.724"
+      },
+      {
+        "posicion": 30,
+        "numero": 37,
+        "piloto": "Norberto Fontana",
+        "apellido": "Fontana",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "15.073"
+      },
+      {
+        "posicion": 31,
+        "numero": 86,
+        "piloto": "Ignacio Faín",
+        "apellido": "Faín",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 25,
+        "diferencia": "15.492"
+      },
+      {
+        "posicion": 32,
+        "numero": 112,
+        "piloto": "Lucas Valle",
+        "apellido": "Valle",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 25,
+        "diferencia": "15.997"
+      },
+      {
+        "posicion": 33,
+        "numero": 60,
+        "piloto": "Jerónimo Teti",
+        "apellido": "Teti",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "16.458"
+      },
+      {
+        "posicion": 34,
+        "numero": 147,
+        "piloto": "Marco Dianda",
+        "apellido": "Dianda",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 25,
+        "diferencia": "16.709"
+      },
+      {
+        "posicion": 35,
+        "numero": 109,
+        "piloto": "Nicolás Moscardini",
+        "apellido": "Moscardini",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 25,
+        "diferencia": "16.878"
+      },
+      {
+        "posicion": 36,
+        "numero": 4,
+        "piloto": "Germán Todino",
+        "apellido": "Todino",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "17.211"
+      },
+      {
+        "posicion": 37,
+        "numero": 57,
+        "piloto": "Juan Pablo Gianini",
+        "apellido": "Gianini",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "17.528"
+      },
+      {
+        "posicion": 38,
+        "numero": 32,
+        "piloto": "Matías Canapino",
+        "apellido": "Canapino",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 25,
+        "diferencia": "17.529"
+      },
+      {
+        "posicion": 39,
+        "numero": 80,
+        "piloto": "Tomás Abdala",
+        "apellido": "Abdala",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "18.302"
+      },
+      {
+        "posicion": 40,
+        "numero": 77,
+        "piloto": "Augusto Carinelli",
+        "apellido": "Carinelli",
+        "marca": "Ford (Mustang)",
+        "vueltas": 25,
+        "diferencia": "18.415"
+      },
+      {
+        "posicion": 41,
+        "numero": 107,
+        "piloto": "Tobías Martínez",
+        "apellido": "Martínez",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 24,
+        "diferencia": "1 Vuelta"
+      },
+      {
+        "posicion": 42,
+        "numero": 63,
+        "piloto": "Nicolás Bonelli",
+        "apellido": "Bonelli",
+        "marca": "Ford (Mustang)",
+        "vueltas": 20,
+        "diferencia": "5 Vueltas"
+      },
+      {
+        "posicion": 43,
+        "numero": 126,
+        "piloto": "Thomas Ricciardi",
+        "apellido": "Ricciardi",
+        "marca": "Toyota",
+        "vueltas": 17,
+        "diferencia": "8 Vueltas"
+      },
+      {
+        "posicion": 44,
+        "numero": 79,
+        "piloto": "Facundo Chapur",
+        "apellido": "Chapur",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 17,
+        "diferencia": "8 Vueltas"
+      },
+      {
+        "posicion": 45,
+        "numero": 87,
+        "piloto": "Nicolás Impiombato",
+        "apellido": "Impiombato",
+        "marca": "Torino (Torino NG)",
+        "vueltas": 14,
+        "diferencia": "11 Vueltas"
+      },
+      {
+        "posicion": 46,
+        "numero": 172,
+        "piloto": "Santiago Álvarez",
+        "apellido": "Álvarez",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 14,
+        "diferencia": "11 Vueltas"
+      },
+      {
+        "posicion": 47,
+        "numero": 113,
+        "piloto": "Rodrigo Lugón",
+        "apellido": "Lugón",
+        "marca": "Ford (Mustang)",
+        "vueltas": 14,
+        "diferencia": "11 Vueltas"
+      },
+      {
+        "posicion": 48,
+        "numero": 14,
+        "piloto": "Christian Ledesma",
+        "apellido": "Ledesma",
+        "marca": "Chevrolet (Camaro)",
+        "vueltas": 13,
+        "diferencia": "12 Vueltas"
+      },
+      {
+        "posicion": 49,
+        "numero": 123,
+        "piloto": "Martín Vázquez",
+        "apellido": "Vázquez",
+        "marca": "Dodge (Challenger)",
+        "vueltas": 13,
+        "diferencia": "12 Vueltas"
+      },
+      {
+        "posicion": 50,
+        "numero": 114,
+        "piloto": "Gastón Ferrante",
+        "apellido": "Ferrante",
+        "marca": "Ford (Mustang)",
+        "vueltas": 8,
+        "diferencia": "17 Vueltas"
+      },
+      {
+        "posicion": 51,
+        "numero": 116,
+        "piloto": "Kevin Candela",
+        "apellido": "Candela",
+        "marca": "B M W",
+        "vueltas": 3,
+        "diferencia": "22 Vueltas"
       }
     ]
   }

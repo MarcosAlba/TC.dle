@@ -5,6 +5,7 @@
     // que antes de que cargue el juego.
     import { leerDiaJuego } from "../lib/dia-juego";
     import { ruta } from "../lib/rutas";
+    import { etiquetas, vigentes } from "../lib/altas";
     import { obtenerSeleccionDiaria } from "../lib/seleccion-diaria";
     import type { PilotoCarrera } from "../lib/top10";
     import type { Carrera } from "../data/tipos";
@@ -13,7 +14,9 @@
     let { idsJugables, candidatos }: { idsJugables: string[]; candidatos: PilotoCarrera[] } = $props();
 
     // La misma elección que con la lista completa: depende solo del orden y la cantidad.
-    const id = obtenerSeleccionDiaria(idsJugables, "top10", leerDiaJuego(location.search).fechaSeleccion)!;
+    // Solo entre las finales que ya estaban ese día: una final nueva no cambia los días anteriores (lib/altas.ts).
+    const { fechaSeleccion } = leerDiaJuego(location.search);
+    const id = obtenerSeleccionDiaria(vigentes(idsJugables, "carreras", etiquetas.carreras, fechaSeleccion), "top10", fechaSeleccion)!;
 
     async function bajarCarrera(): Promise<Carrera> {
         const respuesta = await fetch(ruta("datos/carreras/" + id + ".json"));

@@ -68,18 +68,25 @@ describe("piloto: edad", () => {
 });
 
 describe("piloto: pistas", () => {
-    it("el verbo cambia para las leyendas y una pista sin dato no tiene texto", () => {
+    it("a los que ya no corren se les da el número de su última carrera, y una pista sin dato no tiene texto", () => {
         const activo = { ...piloto(1), numeroAuto: 1, datoPeculiar: null, estadisticaDestacada: null, retirado: undefined };
         const leyenda = { ...piloto(1), numeroAuto: 7, retirado: true, estadisticaDestacada: { tipo: "series" as const, valor: 4 } };
 
-        expect(obtenerPistasPiloto(activo).map((pista) => pista.texto)).toEqual(["Corre con el número 1.", null, null]);
-        expect(obtenerPistasPiloto(leyenda).map((pista) => pista.texto)[0]).toBe("Corría con el número 7.");
-        expect(obtenerPistasPiloto(leyenda)[2].texto).toBe("Series ganadas: 4.");
-        expect(obtenerPistasPiloto(activo).map((pista) => pista.intentos)).toEqual([3, 5, 7]);
+        expect(obtenerPistasPiloto(activo).map((pista) => pista.texto)).toEqual([null, "Corre con el número 1.", null]);
+        expect(obtenerPistasPiloto(leyenda)[1].texto).toBe("En su última carrera de TC corrió con el número 7.");
+        expect(obtenerPistasPiloto(leyenda)[0].texto).toBe("Series ganadas: 4.");
+    });
+
+    it("van de la que menos ayuda a la que más: estadística, número y dato peculiar", () => {
+        expect(obtenerPistasPiloto(piloto(1)).map((pista) => [pista.id, pista.intentos])).toEqual([
+            ["estadistica", 3],
+            ["numero", 5],
+            ["dato", 7],
+        ]);
     });
 
     it("las pistas aparecen con el dato cargado", () => {
-        expect(obtenerPistasPiloto(piloto(1))[1].texto).toMatch(/18 campeonatos/);
+        expect(obtenerPistasPiloto(piloto(1))[2].texto).toMatch(/18 campeonatos/);
     });
 });
 
@@ -195,7 +202,7 @@ describe("portada: próxima carrera", () => {
     });
 
     it("sin carreras por delante devuelve null", () => {
-        expect(obtenerProximaCarrera(calendarioTC, new Date("2027-01-01T00:00:00-03:00"))).toBeNull();
+        expect(obtenerProximaCarrera(calendarioTC, new Date("2030-01-01T00:00:00-03:00"))).toBeNull();
     });
 
     it("descompone el tiempo restante", () => {

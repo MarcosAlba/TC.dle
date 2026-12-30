@@ -93,7 +93,7 @@ describe("trayectoria", () => {
 
 describe("grilla", () => {
     it("«Corre o corrió con» cuenta las marcas de todas sus finales, no solo la de hoy", () => {
-        const rossi = fichas.find((ficha) => ficha.nombre === "Matias Rossi")!;
+        const rossi = fichas.find((ficha) => ficha.nombre === "Matías Rossi")!;
         const chevrolet = CONDICIONES.find((condicion) => condicion.id === "marca-Chevrolet")!;
 
         expect(rossi.marca).toBe("Toyota");

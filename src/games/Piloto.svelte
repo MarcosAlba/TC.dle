@@ -20,6 +20,7 @@
         obtenerTextoBusquedaPiloto,
     } from "../lib/pilotos";
     import { urlImagen, urlSitio } from "../lib/rutas";
+    import { etiquetas, vigentes } from "../lib/altas";
     import { obtenerSeleccionDiaria } from "../lib/seleccion-diaria";
     import { crearJuegoAdivinanza } from "./compartido/juego-adivinanza.svelte";
     import FilaIntento from "./piloto/FilaIntento.svelte";
@@ -35,7 +36,8 @@
     // Hoy, o un día anterior del archivo (?dia=AAAA-MM-DD): ver lib/dia-juego.ts.
     const dia = leerDiaJuego(location.search);
     const fecha = dia.fecha;
-    const secreto = obtenerSeleccionDiaria(pilotos, "pilotos", dia.fechaSeleccion)!;
+    // Solo entre los pilotos que ya estaban ese día (ver lib/altas.ts).
+    const secreto = obtenerSeleccionDiaria(vigentes(pilotos, "pilotos", etiquetas.pilotos, dia.fechaSeleccion), "pilotos", dia.fechaSeleccion)!;
 
     const juego = crearJuegoAdivinanza<Piloto, number>({
         partida: crearPartidaDiaria<number>({

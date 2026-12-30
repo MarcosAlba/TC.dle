@@ -8,7 +8,8 @@ import carreras from "../src/data/carreras.json";
 import circuitos from "../src/data/circuitos.json";
 import fotosCarreras from "../src/data/fotos-carreras.json";
 import palabras from "../src/data/palabras.json";
-import pilotos from "../src/data/pilotos.json";
+// El catálogo como lo usan los juegos: pilotos.json más la estadística calculada de las finales.
+import { pilotos } from "../src/data/catalogo/pilotos";
 import type { Auto, Carrera, Circuito, FotoCarrera, Piloto } from "../src/data/tipos";
 import {
     validarAutos,
