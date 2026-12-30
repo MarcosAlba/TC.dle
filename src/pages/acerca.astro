@@ -4,10 +4,11 @@
 import EncabezadoJuego from "../components/EncabezadoJuego.astro";
 import Pagina from "../layouts/Pagina.astro";
 import { JUEGOS } from "../lib/juegos";
-import { urlJuego } from "../lib/rutas";
+import { ruta, urlJuego } from "../lib/rutas";
 import { SITIO, urlCafecito } from "../lib/sitio";
 import "../styles/juego.css";
 import "../styles/acerca.css";
+import "../styles/envios.css";
 
 const cafecito = urlCafecito();
 ---
@@ -54,9 +55,16 @@ const cafecito = urlCafecito();
 
             <h2>Avisar algo</h2>
             <p>
-                Errores, datos mal cargados o fotos para bajar: abrí un aviso en{" "}
+                Si ves un dato mal en la pregunta del día, tocá la bandera de arriba del juego o "¿Algún dato está mal?" debajo del
+                resultado. Para fotos que hay que bajar u otras cosas, abrí un aviso en{" "}
                 <a href={SITIO.repositorio + "/issues"} target="_blank" rel="noopener">el repositorio de TCdle en GitHub</a>.
             </p>
+
+            <div class="acerca__sugerir">
+                <h2>¿Falta alguien?</h2>
+                <p>Si un piloto o un auto no está en el juego, mandalo y lo sumamos.</p>
+                <a class="boton-envio" href={ruta("sugerir.html")}>Sugerir piloto o auto</a>
+            </div>
 
             {
                 cafecito && (

@@ -11,7 +11,7 @@
     import { obtenerFechaLocal } from "../lib/fechas";
     import { obtenerJuego, type JuegoId } from "../lib/juegos";
     import BotonCompartir from "./BotonCompartir.svelte";
-    import { urlInicio } from "../lib/rutas";
+    import BotonSeguir from "./BotonSeguir.svelte";
     import "../styles/estadisticas.css";
 
     /** Tiempo hasta abrirse solo: el festejo del tablero y la entrada del resultado. */
@@ -23,8 +23,10 @@
     let fecha = $state(obtenerFechaLocal());
     let marcador = $state<MarcadorJuego | null>(null);
     let texto = $state("");
+    let respuesta = $state<string | undefined>();
     let datos = $state<Estadisticas | null>(null);
     let abiertoSolo = false;
+    const esHoy = $derived(fecha === obtenerFechaLocal());
 
     const maximaBarra = $derived(Math.max(1, ...(datos?.barras.map((barra) => barra.cantidad) ?? [1])));
 
@@ -37,13 +39,14 @@
 
     onMount(() => {
         const alResultado = (evento: Event) => {
-            const detalle = (evento as CustomEvent).detail as { juego: JuegoId; fecha: string; texto: string; marcador: MarcadorJuego; recien: boolean };
+            const detalle = (evento as CustomEvent).detail as { juego: JuegoId; fecha: string; texto: string; marcador: MarcadorJuego; recien: boolean; respuesta?: string };
             if (detalle.juego !== juego) {
                 return;
             }
             fecha = detalle.fecha;
             marcador = detalle.marcador;
             texto = detalle.texto;
+            respuesta = detalle.respuesta;
             if (detalle.recien && !abiertoSolo) {
                 abiertoSolo = true;
                 setTimeout(abrir, window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 400 : ESPERA_APERTURA);
@@ -72,6 +75,12 @@
         </button>
         <h2 id="titulo-estadisticas" class="estadisticas__titulo">Estadísticas</h2>
         <p class="estadisticas__juego">{nombre}</p>
+        {#if respuesta && marcador}
+            <!-- Se abre solo encima del resultado: sin esto, al perder tapaba la respuesta. -->
+            <p class="estadisticas__respuesta" class:estadisticas__respuesta--gano={marcador.gano}>
+                <span>{marcador.gano ? "Acertaste:" : "Era"}</span> <strong>{respuesta}</strong>
+            </p>
+        {/if}
 
         {#if datos}
             <dl class="estadisticas__numeros">
@@ -99,10 +108,7 @@
         {#if texto}
             <div class="estadisticas__acciones">
                 <BotonCompartir {texto} etiqueta="Copiar" clase="estadisticas__compartir" />
-                <a class="jugar-mas" href={urlInicio()}>
-                    Jugar más juegos
-                    <svg class="icono" viewBox="0 0 22 16" aria-hidden="true"><use href="#icono-avanzar"></use></svg>
-                </a>
+                {#if esHoy}<BotonSeguir {juego} />{/if}
             </div>
         {:else}
             <p class="estadisticas__nota">Terminá la partida de hoy para compartir el resultado.</p>

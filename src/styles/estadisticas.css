@@ -286,4 +286,24 @@
             grid-template-columns: minmax(0, 1fr);
         }
     }
+
+    .estadisticas__respuesta {
+        margin: 0;
+        color: var(--color-texto-suave);
+        font-size: var(--texto-s);
+        text-align: center;
+    }
+
+    .estadisticas__respuesta strong {
+        color: var(--color-texto);
+        font-size: var(--texto-l);
+        font-stretch: var(--ancho-zocalo);
+        font-style: italic;
+        font-weight: 900;
+        text-transform: uppercase;
+    }
+
+    .estadisticas__respuesta--gano strong {
+        color: var(--color-texto-exito);
+    }
 }

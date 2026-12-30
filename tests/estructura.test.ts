@@ -80,7 +80,10 @@ describe("piezas compartidas", () => {
         }
         expect(leer("src/components/ResultadoEnLinea.svelte")).toMatch(/AccionesResultado/);
         // Al terminar: compartir y volver a la portada a elegir otro juego.
-        expect(leer("src/components/AccionesResultado.svelte")).toMatch(/Jugar más juegos/);
+        // Al terminar se sigue con el próximo juego pendiente, en el resultado y en las estadísticas.
+        for (const archivo of ["AccionesResultado", "EstadisticasJuego"]) {
+            expect(leer("src/components/" + archivo + ".svelte")).toMatch(/<BotonSeguir/);
+        }
         expect(leer("src/components/AccionesResultado.svelte")).toMatch(/BotonCompartir/);
     });
 

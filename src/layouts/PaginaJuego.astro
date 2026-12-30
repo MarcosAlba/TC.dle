@@ -4,6 +4,7 @@
 // html.intro-vista, que pone el script del <head> antes del primer pintado.
 import EncabezadoJuego from "../components/EncabezadoJuego.astro";
 import EstadisticasJuego from "../components/EstadisticasJuego.svelte";
+import HojaReporte from "../components/HojaReporte.astro";
 import { obtenerJuego, type JuegoId } from "../lib/juegos";
 import "../styles/juego.css";
 import Pagina from "./Pagina.astro";
@@ -61,6 +62,8 @@ const imagenOg = existsSync(path.join(process.cwd(), "public/assets/images/og", 
     </main>
     <!-- Pop up de estadísticas: se abre solo al terminar y desde el botón del encabezado. -->
     <EstadisticasJuego client:only="svelte" juego={id} />
+    <!-- Reportar la pregunta: la abren la bandera del encabezado y el enlace del resultado. -->
+    <HojaReporte juego={id} />
 
     <script>
         import { obtenerAlmacenamiento } from "../lib/almacenamiento";

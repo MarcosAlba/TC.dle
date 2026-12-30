@@ -1,0 +1,122 @@
+---
+// Reportar la pregunta del día: un diálogo con los motivos del juego y un texto
+// opcional. Lo abre cualquier botón con data-abrir-reporte (la bandera del
+// encabezado y el enlace debajo del resultado). El juego y la fecha se mandan
+// solos; la respuesta no se muestra, así que se puede reportar sin terminar.
+import { motivosDe, LARGO_TEXTO } from "../lib/envios.js";
+import { obtenerJuego, type JuegoId } from "../lib/juegos";
+import "../styles/envios.css";
+
+interface Props {
+    juego: JuegoId;
+}
+
+const { juego } = Astro.props;
+const motivos = motivosDe(juego);
+const nombre = obtenerJuego(juego).nombre;
+---
+
+<dialog class="hoja-envio" aria-labelledby="titulo-reporte" data-hoja-reporte data-juego={juego}>
+    <form class="hoja-envio__form" data-form-reporte>
+        <div class="hoja-envio__cabecera">
+            <h2 id="titulo-reporte" class="hoja-envio__titulo">Reportar un error</h2>
+            <button type="button" class="hoja-envio__cerrar" data-cerrar-hoja aria-label="Cerrar">
+                <svg class="icono" aria-hidden="true"><use href="#icono-cerrar"></use></svg>
+            </button>
+        </div>
+        <p class="hoja-envio__sub">Revisamos todos los reportes. Si hay un error, lo arreglamos para todos.</p>
+        <p class="hoja-envio__contexto">
+            <span>{nombre}</span>
+            <span data-reporte-fecha></span>
+        </p>
+
+        <fieldset class="hoja-envio__motivos">
+            <legend class="solo-lectores">Qué está mal</legend>
+            {
+                motivos.map((motivo, indice) => (
+                    <label class="hoja-envio__motivo">
+                        <input type="radio" name="motivo" value={motivo.id} required checked={indice === 0} />
+                        <span>{motivo.texto}</span>
+                    </label>
+                ))
+            }
+        </fieldset>
+
+        <label class="campo-envio">
+            <span>Contanos qué viste (opcional)</span>
+            <textarea name="texto" rows="3" maxlength={LARGO_TEXTO} placeholder="Por ejemplo: ese auto es el de 2018, no el de 2017."></textarea>
+        </label>
+
+        <p class="hoja-envio__error" role="alert" data-error-envio hidden></p>
+        <button type="submit" class="boton-envio">Mandar reporte</button>
+    </form>
+
+    <div class="hoja-envio__gracias" data-gracias-reporte hidden>
+        <div class="hoja-envio__check" aria-hidden="true">✓</div>
+        <h2 class="hoja-envio__titulo">¡Gracias por avisar!</h2>
+        <p class="hoja-envio__sub">Ya nos llegó. Si es un error, lo corregimos.</p>
+        <p class="hoja-envio__otros" data-otros-reporte hidden></p>
+        <button type="button" class="boton-envio boton-envio--secundario" data-cerrar-hoja>Volver al juego</button>
+    </div>
+</dialog>
+
+<script>
+    import { leerDiaJuego } from "../lib/dia-juego";
+    import { enviar } from "../lib/enviar";
+
+    const hoja = document.querySelector<HTMLDialogElement>("[data-hoja-reporte]");
+    if (hoja) {
+        const form = hoja.querySelector<HTMLFormElement>("[data-form-reporte]")!;
+        const gracias = hoja.querySelector<HTMLElement>("[data-gracias-reporte]")!;
+        const error = hoja.querySelector<HTMLElement>("[data-error-envio]")!;
+        const boton = form.querySelector<HTMLButtonElement>("button[type=submit]")!;
+        const dia = leerDiaJuego(location.search);
+        const [anio, mes, numero] = dia.fecha.split("-").map(Number);
+        hoja.querySelector("[data-reporte-fecha]")!.textContent = new Date(anio, mes - 1, numero).toLocaleDateString("es-AR", { day: "numeric", month: "long" });
+
+        const abrir = () => {
+            form.hidden = false;
+            gracias.hidden = true;
+            error.hidden = true;
+            hoja.showModal();
+        };
+        document.addEventListener("click", (evento) => {
+            if ((evento.target as HTMLElement).closest?.("[data-abrir-reporte]")) {
+                abrir();
+            }
+        });
+        hoja.addEventListener("click", (evento) => {
+            const destino = evento.target as HTMLElement;
+            if (destino === hoja || destino.closest("[data-cerrar-hoja]")) {
+                hoja.close();
+            }
+        });
+
+        form.addEventListener("submit", async (evento) => {
+            evento.preventDefault();
+            const campos = new FormData(form);
+            boton.disabled = true;
+            error.hidden = true;
+            const respuesta = await enviar({
+                tipo: "reporte",
+                juego: hoja.dataset.juego,
+                fecha: dia.fecha,
+                motivo: campos.get("motivo"),
+                texto: campos.get("texto"),
+            });
+            boton.disabled = false;
+            if (!respuesta.ok) {
+                error.textContent = respuesta.error;
+                error.hidden = false;
+                return;
+            }
+            const otros = Number(respuesta.datos.total ?? 1) - 1;
+            const aviso = hoja.querySelector<HTMLElement>("[data-otros-reporte]")!;
+            aviso.textContent = otros === 1 ? "Otra persona también lo reportó." : `Otras ${otros} personas también lo reportaron.`;
+            aviso.hidden = otros < 1;
+            form.reset();
+            form.hidden = true;
+            gracias.hidden = false;
+        });
+    }
+</script>

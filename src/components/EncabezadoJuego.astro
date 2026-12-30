@@ -1,6 +1,6 @@
 ---
 // Encabezado de las páginas: el logo al centro (lleva a la portada) y, a la derecha,
-// estadísticas y el menú Apariencia. Nada más: para pasar a otro juego está el
+// reportar un error, estadísticas y el menú Apariencia. Nada más: para pasar a otro juego está el
 // botón "Jugar más juegos" del resultado. Los atajos de teclado siguen con "?".
 import { JUEGOS, type JuegoId } from "../lib/juegos";
 import { urlImagen, urlInicio } from "../lib/rutas";
@@ -15,7 +15,7 @@ interface Props {
 const { juegoActual } = Astro.props;
 ---
 
-<header class="encabezado-juego">
+<header class="encabezado-juego" data-con-acciones={juegoActual ? "" : undefined}>
     <a class="encabezado-juego__logo" href={urlInicio()} aria-label="Volver al inicio">
         <img
             class="logo-juego"
@@ -30,6 +30,22 @@ const { juegoActual } = Astro.props;
         <img class="logo-juego__calabaza" src={calabaza.src} width={calabaza.width} height={calabaza.height} alt="" loading="lazy" />
     </a>
     <div class="encabezado-juego__acciones">
+        {
+            juegoActual && (
+                <button type="button" class="boton-encabezado boton-encabezado--ayuda" data-ver-intro title="Cómo se juega">
+                    <span aria-hidden="true">?</span>
+                    <span class="solo-lectores">Cómo se juega</span>
+                </button>
+            )
+        }
+        {
+            juegoActual && (
+                <button type="button" class="boton-encabezado" data-abrir-reporte title="Reportar un error en la pregunta">
+                    <svg class="icono" aria-hidden="true"><use href="#icono-reportar" /></svg>
+                    <span class="solo-lectores">Reportar un error</span>
+                </button>
+            )
+        }
         {
             juegoActual && (
                 <button type="button" class="boton-encabezado" data-boton-estadisticas title="Estadísticas">
@@ -75,6 +91,12 @@ const { juegoActual } = Astro.props;
 
     // En un día del archivo los atajos a otros juegos siguen en ese día.
     const dia = leerDiaJuego(location.search);
+
+    // "?" vuelve a mostrar la introducción; "Empezar" regresa a la partida donde estaba.
+    document.querySelector("[data-ver-intro]")?.addEventListener("click", () => {
+        document.documentElement.classList.toggle("intro-vista");
+        window.scrollTo({ top: 0 });
+    });
 
     document.querySelector("[data-boton-estadisticas]")?.addEventListener("click", () => document.dispatchEvent(new Event("tcdle:abrir-estadisticas")));
 

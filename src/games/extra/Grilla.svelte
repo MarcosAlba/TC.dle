@@ -343,7 +343,8 @@
 </div>
 
 {#snippet consigna(condicion: Condicion, rol: "columnheader" | "rowheader")}
-    <div class="grilla__consigna" role={rol} aria-label={condicion.texto} title={condicion.texto}>
+    <!-- La insignia ya dice el texto: el rótulo de abajo lo repetía y, en el celular, se cortaba. -->
+    <div class="grilla__consigna" class:grilla__consigna--insignia={Boolean(condicion.insignia && insigniaDe(condicion.insignia))} role={rol} aria-label={condicion.texto} title={condicion.texto}>
         {#if condicion.insignia && insigniaDe(condicion.insignia)}
             <span class="grilla__insignia" aria-hidden="true">{@html insigniaDe(condicion.insignia)}</span>
         {:else if condicion.logo}
@@ -351,6 +352,6 @@
         {:else}
             <span class="grilla__simbolo" aria-hidden="true">{condicion.simbolo}</span>
         {/if}
-        <small aria-hidden="true">{condicion.rotulo}</small>
+        {#if !(condicion.insignia && insigniaDe(condicion.insignia))}<small aria-hidden="true">{condicion.rotulo}</small>{/if}
     </div>
 {/snippet}

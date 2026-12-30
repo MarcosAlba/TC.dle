@@ -277,7 +277,7 @@
             </div>
         </section>
         <div class="resultado-final__acciones">
-            <AccionesResultado juego="piloto" {fecha} terminada={estado.terminada} {armarTexto} {marcador} />
+            <AccionesResultado juego="piloto" {fecha} terminada={estado.terminada} {armarTexto} {marcador} respuesta={secreto.nombre} />
         </div>
     </div>
 

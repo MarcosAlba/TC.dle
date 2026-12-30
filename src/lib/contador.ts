@@ -31,13 +31,16 @@ export async function leerConteo(fecha: string): Promise<Partial<Record<JuegoId,
     }
 }
 
+const MINIMO_PARA_MOSTRAR = 10;
+
 /** "1.284 terminaron hoy · 61 % lo sacó"; null si todavía no hay datos. */
 export function describirConteo(conteo: ConteoJuego | undefined): string | null {
-    if (!conteo || conteo.jugaron < 1) {
+    // Con muy poca gente el dato juega en contra ("2 personas lo terminaron hoy").
+    if (!conteo || conteo.jugaron < MINIMO_PARA_MOSTRAR) {
         return null;
     }
 
     const porcentaje = Math.round((100 * conteo.ganaron) / conteo.jugaron);
-    const personas = conteo.jugaron === 1 ? "1 persona lo terminó hoy" : conteo.jugaron.toLocaleString("es-AR") + " lo terminaron hoy";
+    const personas = conteo.jugaron.toLocaleString("es-AR") + " lo terminaron hoy";
     return personas + " · " + porcentaje + " % lo sacó";
 }

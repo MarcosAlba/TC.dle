@@ -11,36 +11,12 @@
 // desde el propio sitio (cabecera Origin) y cada conexión suma como mucho
 // LIMITE_POR_DIA partidas por día. La IP no se guarda: se usa una huella que
 // cambia cada día y vence sola.
-import { createHash } from "node:crypto";
+import { UN_DIA, hayBase, huella, origenPermitido, redis } from "./_comun.js";
 
 const JUEGOS = ["piloto", "auto", "circuito", "wordle", "top10", "trayectoria", "grilla", "conexiones"];
 const DIAS_GUARDADOS = 40 * 24 * 60 * 60;
 // Ocho juegos por persona y margen para varias personas detrás de la misma conexión (una casa, un trabajo).
 export const LIMITE_POR_DIA = 40;
-const UN_DIA = 24 * 60 * 60;
-
-/** El sitio publicado, sus versiones de prueba en Vercel y el servidor local. */
-function origenPermitido(origen) {
-    try {
-        const { hostname } = new URL(origen);
-        return (
-            hostname === "tc-dle.vercel.app" ||
-            hostname === process.env.VERCEL_URL ||
-            hostname === process.env.VERCEL_BRANCH_URL ||
-            hostname === "localhost" ||
-            hostname === "127.0.0.1"
-        );
-    } catch {
-        return false;
-    }
-}
-
-/** Huella de la conexión para el límite diario: no permite recuperar la IP y cambia con la fecha. */
-function huella(req, fecha) {
-    const encabezados = req.headers ?? {};
-    const ip = String(encabezados["x-real-ip"] ?? encabezados["x-forwarded-for"] ?? "").split(",")[0].trim() || "desconocida";
-    return createHash("sha256").update(fecha + ":" + ip).digest("hex").slice(0, 16);
-}
 
 /** Fecha de hoy en Argentina: el único día que se puede sumar (más ayer, por quien juega pasada la medianoche). */
 function fechasValidas() {
@@ -49,24 +25,12 @@ function fechasValidas() {
     return [formato(ahora), formato(ahora - 24 * 60 * 60 * 1000)];
 }
 
-async function redis(comandos) {
-    const respuesta = await fetch(process.env.KV_REST_API_URL + "/pipeline", {
-        method: "POST",
-        headers: { Authorization: "Bearer " + process.env.KV_REST_API_TOKEN },
-        body: JSON.stringify(comandos),
-    });
-    if (!respuesta.ok) {
-        throw new Error("Redis respondió " + respuesta.status);
-    }
-    return (await respuesta.json()).map((item) => item.result);
-}
-
 const clave = (fecha, juego, campo) => `tcdle:${fecha}:${juego}:${campo}`;
 
 export default async function handler(req, res) {
     res.setHeader("Cache-Control", "no-store");
 
-    if (!process.env.KV_REST_API_URL || !process.env.KV_REST_API_TOKEN) {
+    if (!hayBase()) {
         res.status(503).json({ error: "Contador sin configurar" });
         return;
     }
@@ -80,7 +44,7 @@ export default async function handler(req, res) {
                 return;
             }
             const origen = req.headers?.origin;
-            if (origen && !origenPermitido(origen)) {
+            if (origen && !origenPermitido(origen, req)) {
                 res.status(403).json({ error: "Origen no permitido" });
                 return;
             }

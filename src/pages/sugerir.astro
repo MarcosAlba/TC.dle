@@ -1,0 +1,193 @@
+---
+// Sugerir un piloto, un auto o una idea. Lo que se manda llega al panel de admin
+// (api/envios.js); los pedidos del mismo piloto o del mismo auto se juntan.
+// Mientras se escribe, avisa si el piloto ya está en el juego y qué autos de él
+// ya tenemos, para que no lleguen pedidos repetidos.
+import EncabezadoJuego from "../components/EncabezadoJuego.astro";
+import Pagina from "../layouts/Pagina.astro";
+import { autos } from "../data/catalogo/autos";
+import { plantelExtra } from "../data/catalogo/plantel-extra";
+import { LARGO_TEXTO, MARCAS, normalizarNombre } from "../lib/envios.js";
+import "../styles/juego.css";
+import "../styles/envios.css";
+
+// Para el aviso de repetidos: nombre normalizado, nombre y años de los autos que ya hay.
+const conocidos = plantelExtra.map((piloto) => ({
+    c: normalizarNombre(piloto.nombre),
+    n: piloto.nombre,
+    a: [...new Set(autos.filter((auto) => auto.pilotoId === piloto.id && auto.anio !== null).map((auto) => auto.anio))].sort(),
+}));
+const anioActual = new Date().getFullYear();
+---
+
+<Pagina titulo="TCdle | Sugerir un piloto o un auto" descripcion="¿Falta un piloto o un auto en TCdle? Mandalo y lo sumamos.">
+    <EncabezadoJuego />
+
+    <main class="sugerir">
+        <section class="presentacion-juego" aria-labelledby="titulo-sugerir">
+            <p class="modo-juego">TCdle</p>
+            <h1 id="titulo-sugerir">Sugerir</h1>
+        </section>
+
+        <p class="sugerir__intro">¿Falta un piloto o un auto? Mandalo y lo sumamos. Si varios piden lo mismo, va primero en la fila.</p>
+
+        <form class="sugerir__caja" data-form-sugerir data-clase="piloto">
+            <fieldset class="sugerir__pestanas">
+                <legend class="solo-lectores">Qué querés sugerir</legend>
+                <label class="sugerir__pestana"><input type="radio" name="clase" value="piloto" checked /><span>Piloto</span></label>
+                <label class="sugerir__pestana"><input type="radio" name="clase" value="auto" /><span>Auto</span></label>
+                <label class="sugerir__pestana"><input type="radio" name="clase" value="idea" /><span>Otra idea</span></label>
+            </fieldset>
+
+            <label class="campo-envio" data-solo="piloto auto">
+                <span>Nombre del piloto</span>
+                <input name="nombre" autocomplete="off" maxlength="80" required data-campo-nombre />
+            </label>
+            <p class="campo-envio__ayuda" data-aviso-nombre aria-live="polite" hidden></p>
+
+            <div class="sugerir__dos" data-solo="piloto auto">
+                <label class="campo-envio">
+                    <span data-etiqueta-anio>Debut en TC</span>
+                    <input name="anio" type="number" inputmode="numeric" min="1937" max={anioActual + 1} />
+                </label>
+                <label class="campo-envio">
+                    <span>Marca</span>
+                    <select name="marca">
+                        <option value="">No sé</option>
+                        {MARCAS.map((marca) => <option>{marca}</option>)}
+                    </select>
+                </label>
+            </div>
+
+            <label class="campo-envio" data-solo="auto piloto">
+                <span data-etiqueta-enlace>Enlace con más datos (opcional)</span>
+                <input name="enlace" type="url" inputmode="url" maxlength="300" placeholder="https://" />
+            </label>
+            <p class="campo-envio__ayuda" data-solo="auto">Una foto de costado, que se vea el auto entero. Sirve Instagram, la ACTC o un foro.</p>
+
+            <label class="campo-envio">
+                <span data-etiqueta-texto>¿Por qué debería estar? (opcional)</span>
+                <textarea name="texto" rows="3" maxlength={LARGO_TEXTO}></textarea>
+            </label>
+
+            <label class="campo-envio">
+                <span>Tu nombre o usuario (opcional)</span>
+                <input name="firma" maxlength="40" autocomplete="nickname" placeholder="Para agradecerte si lo sumamos" />
+            </label>
+
+            <p class="hoja-envio__error" role="alert" data-error-envio hidden></p>
+            <button type="submit" class="boton-envio">Mandar sugerencia</button>
+        </form>
+
+        <div class="sugerir__caja hoja-envio__gracias" data-gracias-sugerir hidden tabindex="-1">
+            <div class="hoja-envio__check" aria-hidden="true">✓</div>
+            <h2 class="sugerir__titulo-caja">¡Gracias!</h2>
+            <p class="hoja-envio__sub" data-detalle-gracias>Ya nos llegó tu sugerencia.</p>
+            <button type="button" class="boton-envio boton-envio--secundario" data-otra-sugerencia>Sugerir otra cosa</button>
+        </div>
+    </main>
+
+    <script type="application/json" id="pilotos-conocidos" set:html={JSON.stringify(conocidos)} />
+</Pagina>
+
+<script>
+    import { normalizarNombre } from "../lib/envios.js";
+    import { enviar } from "../lib/enviar";
+
+    type Conocido = { c: string; n: string; a: number[] };
+    const conocidos: Conocido[] = JSON.parse(document.getElementById("pilotos-conocidos")?.textContent ?? "[]");
+
+    const form = document.querySelector<HTMLFormElement>("[data-form-sugerir]")!;
+    const gracias = document.querySelector<HTMLElement>("[data-gracias-sugerir]")!;
+    const error = form.querySelector<HTMLElement>("[data-error-envio]")!;
+    const aviso = form.querySelector<HTMLElement>("[data-aviso-nombre]")!;
+    const nombre = form.querySelector<HTMLInputElement>("[data-campo-nombre]")!;
+    const anio = form.querySelector<HTMLInputElement>("input[name=anio]")!;
+    const boton = form.querySelector<HTMLButtonElement>("button[type=submit]")!;
+
+    const clase = () => (new FormData(form).get("clase") as string) ?? "piloto";
+
+    /** El piloto que coincide con lo escrito: exacto, o que contiene lo escrito (desde 4 letras). */
+    function buscarConocido(texto: string): Conocido | null {
+        const clave = normalizarNombre(texto);
+        if (clave.length < 4) {
+            return null;
+        }
+        return conocidos.find((piloto) => piloto.c === clave) ?? conocidos.find((piloto) => ("-" + piloto.c + "-").includes("-" + clave + "-")) ?? null;
+    }
+
+    function actualizarAviso() {
+        const piloto = buscarConocido(nombre.value);
+        aviso.className = "campo-envio__ayuda";
+        if (!piloto) {
+            aviso.hidden = nombre.value.trim().length < 4 || clase() !== "piloto";
+            aviso.textContent = "No está en el juego todavía.";
+            aviso.classList.add("campo-envio__ayuda--ok");
+            return;
+        }
+        aviso.hidden = false;
+        aviso.classList.add("campo-envio__ayuda--aviso");
+        if (clase() === "auto") {
+            aviso.textContent = piloto.a.length
+                ? `De ${piloto.n} ya tenemos los autos de ${piloto.a.join(", ")}.`
+                : `De ${piloto.n} todavía no tenemos ningún auto.`;
+        } else {
+            aviso.textContent = `${piloto.n} ya está en el juego.`;
+        }
+    }
+
+    function cambiarClase() {
+        const actual = clase();
+        form.dataset.clase = actual;
+        nombre.required = actual !== "idea";
+        anio.required = actual === "auto";
+        form.querySelector("[data-etiqueta-anio]")!.textContent = actual === "auto" ? "Año del auto" : "Debut en TC";
+        form.querySelector("[data-etiqueta-enlace]")!.textContent = actual === "auto" ? "Enlace a una foto" : "Enlace con más datos (opcional)";
+        form.querySelector("[data-etiqueta-texto]")!.textContent =
+            actual === "idea" ? "Contanos la idea" : actual === "auto" ? "Comentario (opcional)" : "¿Por qué debería estar? (opcional)";
+        form.querySelector<HTMLTextAreaElement>("textarea[name=texto]")!.required = actual === "idea";
+        actualizarAviso();
+    }
+
+    form.addEventListener("change", (evento) => {
+        if ((evento.target as HTMLInputElement).name === "clase") {
+            cambiarClase();
+        }
+    });
+    nombre.addEventListener("input", actualizarAviso);
+
+    form.addEventListener("submit", async (evento) => {
+        evento.preventDefault();
+        const campos = Object.fromEntries(new FormData(form));
+        const actual = clase();
+        const datos: Record<string, unknown> = { tipo: "sugerencia", clase: actual, texto: campos.texto, firma: campos.firma, enlace: campos.enlace };
+        if (actual !== "idea") {
+            Object.assign(datos, { nombre: campos.nombre, anio: campos.anio, marca: campos.marca });
+        }
+        boton.disabled = true;
+        error.hidden = true;
+        const respuesta = await enviar(datos);
+        boton.disabled = false;
+        if (!respuesta.ok) {
+            error.textContent = respuesta.error;
+            error.hidden = false;
+            return;
+        }
+        const pedidos = Number(respuesta.datos.pedidos ?? 1);
+        gracias.querySelector("[data-detalle-gracias]")!.textContent =
+            actual !== "idea" && pedidos > 1 ? `Ya nos llegó. Con el tuyo, lo pidieron ${pedidos} personas.` : "Ya nos llegó tu sugerencia.";
+        form.reset();
+        cambiarClase();
+        form.hidden = true;
+        gracias.hidden = false;
+        gracias.focus();
+    });
+
+    gracias.querySelector("[data-otra-sugerencia]")!.addEventListener("click", () => {
+        gracias.hidden = true;
+        form.hidden = false;
+        nombre.focus();
+    });
+
+    cambiarClase();
+</script>

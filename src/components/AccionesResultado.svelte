@@ -11,8 +11,9 @@
     import { registrarMarcadorDia, type MarcadorJuego } from "../lib/dia";
     import type { JuegoId } from "../lib/juegos";
     import { obtenerRacha } from "../lib/rachas";
-    import { ruta, urlInicio } from "../lib/rutas";
+    import { ruta } from "../lib/rutas";
     import BotonCompartir from "./BotonCompartir.svelte";
+    import BotonSeguir from "./BotonSeguir.svelte";
 
     interface Props {
         juego: JuegoId;
@@ -22,9 +23,11 @@
         armarTexto: (racha: number) => string;
         /** Cómo terminó, para el resumen del día. */
         marcador: MarcadorJuego;
+        /** La respuesta del día, para que el pop up de estadísticas no la tape. */
+        respuesta?: string;
     }
 
-    let { juego, fecha, terminada, armarTexto, marcador }: Props = $props();
+    let { juego, fecha, terminada, armarTexto, marcador, respuesta }: Props = $props();
 
     // La racha se registra al terminar la partida, antes de que este bloque se muestre; se suma al texto compartido.
     const racha = $derived(terminada ? obtenerRacha(obtenerAlmacenamiento(), juego, fecha) : 0);
@@ -57,7 +60,7 @@
         // Si el pop up carga después que esto, lo pide con "tcdle:pedir-resultado".
         const avisar = (abrirSolo: boolean) =>
             document.dispatchEvent(
-                new CustomEvent("tcdle:resultado", { detail: { juego, fecha, texto: armarTexto(racha), marcador: { ...marcador }, recien: abrirSolo } })
+                new CustomEvent("tcdle:resultado", { detail: { juego, fecha, texto: armarTexto(racha), marcador: { ...marcador }, recien: abrirSolo, respuesta } })
             );
         avisar(recien && esHoy);
         const alPedir = () => avisar(false);
@@ -71,12 +74,22 @@
 </script>
 
 {#if terminada}
-    <!-- Dos botones cuadrados: compartir y volver a la portada a elegir otro juego (como Formudle). -->
+    <!-- Compartir y seguir: con el próximo juego pendiente de hoy, sin pasar por la portada. -->
     <div class="resultado-acciones">
         <BotonCompartir texto={armarTexto(racha)} etiqueta="Compartir" clase="boton-compartir--resultado" />
-        <a class="jugar-mas" href={esHoy ? urlInicio() : ruta("archivo.html")}>
-            {esHoy ? "Jugar más juegos" : "Volver al archivo"}
-            <svg class="icono" viewBox="0 0 22 16" aria-hidden="true"><use href="#icono-avanzar"></use></svg>
-        </a>
+        {#if esHoy}
+            <BotonSeguir {juego} />
+        {:else}
+            <a class="jugar-mas" href={ruta("archivo.html")}>
+                Volver al archivo
+                <svg class="icono" viewBox="0 0 22 16" aria-hidden="true"><use href="#icono-avanzar"></use></svg>
+            </a>
+        {/if}
     </div>
+    {#if conteo}<p class="resultado-conteo">{conteo}</p>{/if}
+    <!-- Abre la hoja de reporte (HojaReporte.astro, en el layout de juego). -->
+    <button type="button" class="reportar-enlace" data-abrir-reporte>
+        <svg class="icono" aria-hidden="true" width="14" height="14"><use href="#icono-reportar"></use></svg>
+        ¿Algún dato está mal?
+    </button>
 {/if}

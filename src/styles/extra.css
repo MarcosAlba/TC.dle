@@ -523,7 +523,7 @@
 
     /* La cara de cada piloto que no era, con el apellido abajo. */
     .campana__fallados {
-        --tam: min(3.7rem, calc((100vw - 3rem - 2.75rem) / 6));
+        --tam: 3.7rem;
 
         display: flex;
         margin: 0;
@@ -540,7 +540,7 @@
 
     .campana__fallado {
         display: grid;
-        width: var(--tam);
+        min-width: var(--tam);
         gap: var(--espacio-4);
         justify-items: center;
     }
@@ -597,7 +597,8 @@
         font-style: italic;
         font-weight: 900;
         line-height: 1;
-        overflow-wrap: anywhere;
+        /* El apellido entero, sin partirlo ("CANAPI-NO"). */
+        white-space: nowrap;
         text-align: center;
         text-transform: uppercase;
     }
@@ -1067,15 +1068,9 @@
     .grilla__consigna small {
         color: #fff;
         background: var(--fondo-acento);
-        /*
-         * Un solo renglón. En casilleros angostos (celular) la letra se achica con el
-         * casillero para que entren los rótulos cortos; si igual no entra, se corta
-         * con "…" (el texto completo está en el title de la consigna).
-         */
+        /* Hasta dos renglones: en uno solo se cortaba ("Familia de pilo…") y en el celular no hay title que lo salve. */
         font-size: min(var(--texto-xs), 13cqi);
-        text-overflow: ellipsis;
-        text-wrap: nowrap;
-        white-space: nowrap;
+        line-height: 1;
     }
 
     .grilla__celda {
@@ -1502,5 +1497,16 @@
             padding-inline: calc(var(--sesgo) + 0.75rem);
             font-size: var(--texto-s);
         }
+    }
+
+    /* Solo la insignia: ocupa el casillero entero, con el filete del tema abajo para distinguir las consignas. */
+    .grilla .grilla__consigna--insignia {
+        padding: var(--espacio-4);
+        border-bottom: 0.1875rem solid var(--fondo-acento);
+    }
+
+    .grilla__consigna--insignia .grilla__insignia svg {
+        width: 100%;
+        height: 100%;
     }
 }

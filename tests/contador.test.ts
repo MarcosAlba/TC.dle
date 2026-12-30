@@ -1,6 +1,7 @@
 // Contador global: la función de Vercel y el texto que se muestra.
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { describirConteo } from "../src/lib/contador";
+import { origenPermitido } from "../api/_comun.js";
 import handler, { LIMITE_POR_DIA } from "../api/contador.js";
 
 function respuesta() {
@@ -26,7 +27,7 @@ afterEach(() => {
 describe("contador global", () => {
     it("describe cuántos terminaron y qué porcentaje ganó", () => {
         expect(describirConteo({ jugaron: 1284, ganaron: 783 })).toBe("1.284 lo terminaron hoy · 61 % lo sacó");
-        expect(describirConteo({ jugaron: 1, ganaron: 0 })).toBe("1 persona lo terminó hoy · 0 % lo sacó");
+        expect(describirConteo({ jugaron: 9, ganaron: 5 })).toBeNull();
         expect(describirConteo({ jugaron: 0, ganaron: 0 })).toBeNull();
         expect(describirConteo(undefined)).toBeNull();
     });
@@ -87,5 +88,12 @@ describe("contador global", () => {
         await handler({ method: "POST", headers: { origin: "https://tc-dle.vercel.app", "x-real-ip": "1.2.3.4" }, body: partida }, pasado);
         expect(pasado.codigo).toBe(429);
         expect(fetch).toHaveBeenCalledTimes(1);
+    });
+
+    it("acepta el dominio propio donde esté publicado y rechaza los ajenos", () => {
+        const enDominio = { headers: { host: "tcdle.com.ar" } };
+        expect(origenPermitido("https://tcdle.com.ar", enDominio)).toBe(true);
+        expect(origenPermitido("https://otro.com", enDominio)).toBe(false);
+        expect(origenPermitido("no es una dirección", enDominio)).toBe(false);
     });
 });

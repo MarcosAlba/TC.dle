@@ -1,4 +1,4 @@
-// Sitemap para los buscadores: la portada, el archivo, Acerca de y cada juego.
+// Sitemap para los buscadores: la portada, el archivo, Acerca de, Sugerir y cada juego (el panel de admin no).
 import type { APIRoute } from "astro";
 import { JUEGOS } from "../lib/juegos";
 
@@ -8,6 +8,7 @@ export const GET: APIRoute = ({ site }) => {
         "",
         "archivo.html",
         "acerca.html",
+        "sugerir.html",
         ...JUEGOS.map((juego) => "pages/" + juego.archivo),
     ];
     const urls = paginas.map((pagina) => `    <url><loc>${new URL(base + pagina, site).href}</loc></url>`).join("\n");

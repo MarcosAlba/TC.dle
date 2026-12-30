@@ -287,7 +287,7 @@
         overflow: hidden;
         border-top: 0.1875rem solid var(--blanco);
         color: transparent;
-        background: #19191f;
+        background: var(--gris-2);
         font-size: 3rem;
         font-stretch: var(--ancho-display);
         font-style: italic;

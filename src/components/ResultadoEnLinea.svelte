@@ -53,6 +53,8 @@
         cuentaRegresiva,
     }: Props = $props();
     const idBase = $props.id();
+    /** En estos el nombre es la respuesta del día; en los demás es un resumen ("2 de 4 grupos"). */
+    const respuesta = $derived((["auto", "circuito", "wordle", "trayectoria"] as JuegoId[]).includes(juego) ? nombre : undefined);
     let bloque: HTMLElement | undefined = $state();
     /** Solo la partida que se termina ahora entra animada; al recargar ya está quieta. */
     let animar = $state(false);
@@ -110,7 +112,7 @@
             <strong id={idBase + "-nombre"} class="resultado-linea__nombre">{nombre}</strong>
             <p class="resultado-linea__detalle">{detalle}</p>
         {/if}
-        <AccionesResultado {juego} {fecha} {terminada} {armarTexto} {marcador} />
+        <AccionesResultado {juego} {fecha} {terminada} {armarTexto} {marcador} {respuesta} />
         {#if cuentaRegresiva}
             <CuentaRegresiva clase="resultado-linea__reloj" etiqueta={cuentaRegresiva} activa={terminada} {fecha} />
         {/if}

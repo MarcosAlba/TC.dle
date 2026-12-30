@@ -1,0 +1,61 @@
+---
+// Panel de admin: reportes de los jugadores, sugerencias, números del día y las
+// preguntas de los próximos días. No tiene enlaces desde el sitio, no se indexa
+// y no muestra nada sin la contraseña (la valida api/admin.js). Todo lo arma
+// src/scripts/admin.ts en el navegador.
+import Pagina from "../layouts/Pagina.astro";
+import { carreras } from "../data";
+import { obtenerCarrerasJugables } from "../lib/top10";
+import { ruta, urlImagen } from "../lib/rutas";
+import "../styles/juego.css";
+import "../styles/envios.css";
+import "../styles/admin.css";
+
+// Las finales del Top 10, en el mismo orden que su página: la selección del día depende de eso.
+const idsTop10 = obtenerCarrerasJugables(carreras).map((carrera) => carrera.id);
+---
+
+<Pagina titulo="TCdle | Admin" descripcion="Panel de TCdle." sinPie noIndexar>
+    <div class="admin" data-admin>
+        <p class="admin__cargando" data-admin-cargando role="status">Cargando…</p>
+
+        <section class="admin__entrar" data-admin-entrar hidden>
+            <form class="sugerir__caja admin__entrar-caja" data-form-entrar>
+                <img src={urlImagen("tcdle-logo-336.webp")} alt="TCdle" width="112" height="27" />
+                <h1 class="sugerir__titulo-caja">Panel de control</h1>
+                <label class="campo-envio">
+                    <span>Contraseña</span>
+                    <input type="password" name="clave" autocomplete="current-password" required />
+                </label>
+                <p class="hoja-envio__error" role="alert" data-error-entrar hidden></p>
+                <button type="submit" class="boton-envio">Entrar</button>
+                <p class="admin__mini">Con 5 intentos mal seguidos se bloquea 15 minutos.</p>
+            </form>
+        </section>
+
+        <div class="admin__panel" data-admin-panel hidden>
+            <aside class="admin__lateral">
+                <a class="admin__logo" href={ruta("")}><img src={urlImagen("tcdle-logo-336.webp")} alt="TCdle" width="112" height="27" /></a>
+                <p class="admin__rol">Admin</p>
+                <nav class="admin__menu" aria-label="Secciones del panel">
+                    <a href="#resumen" data-ir="resumen">Resumen</a>
+                    <a href="#reportes" data-ir="reportes">Reportes <span class="admin__cuenta" data-cuenta="reportes" hidden></span></a>
+                    <a href="#sugerencias" data-ir="sugerencias">Sugerencias <span class="admin__cuenta" data-cuenta="sugerencias" hidden></span></a>
+                    <a href="#proximos" data-ir="proximos">Próximos días</a>
+                </nav>
+                <nav class="admin__menu admin__menu--atajos" aria-label="Atajos">
+                    <a href={ruta("")} target="_blank" rel="noopener">Ver el sitio ↗</a>
+                    <button type="button" data-actualizar>Actualizar</button>
+                    <button type="button" data-salir>Salir</button>
+                </nav>
+            </aside>
+            <main class="admin__principal" data-admin-principal tabindex="-1"></main>
+        </div>
+    </div>
+
+    <script type="application/json" id="ids-top10" set:html={JSON.stringify(idsTop10)} />
+</Pagina>
+
+<script>
+    import "../scripts/admin";
+</script>

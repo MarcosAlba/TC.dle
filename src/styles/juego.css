@@ -1711,4 +1711,44 @@
         background: transparent;
         clip-path: none;
     }
+
+    .resultado-conteo {
+        margin: var(--espacio-10) 0 0;
+        color: var(--color-texto-suave);
+        font-size: var(--texto-s);
+        text-align: center;
+    }
+
+    /* "Seguí: Auto" con cuántos quedan abajo. */
+    .jugar-mas__texto {
+        display: grid;
+        line-height: 1.15;
+        text-align: left;
+    }
+
+    .jugar-mas__texto small {
+        color: rgb(255 255 255 / 82%);
+        font-size: var(--texto-xs);
+        font-weight: 600;
+        text-transform: none;
+    }
+
+    .boton-encabezado--ayuda {
+        font-size: var(--texto-xl);
+        font-stretch: var(--ancho-zocalo);
+        font-weight: 900;
+        line-height: 1;
+    }
+
+    /* Con cuatro botones, en el celular el logo va a la izquierda: centrado quedaba pegado a la bandera. */
+    @media (max-width: 700px) {
+        .encabezado-juego[data-con-acciones] {
+            justify-content: flex-start;
+        }
+
+        .encabezado-juego[data-con-acciones] .encabezado-juego__acciones {
+            right: var(--espacio-8);
+            gap: 0;
+        }
+    }
 }
