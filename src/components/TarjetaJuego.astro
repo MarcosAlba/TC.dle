@@ -1,10 +1,14 @@
 ---
-// Tarjeta de un juego en la portada. La imagen va en el slot; la insignia de
-// racha y el estado del día (en PC, el color de la franja del zócalo) los completa
-// src/scripts/portada.ts con lo guardado. En PC se ve la miniatura portada/panel-<id>.webp. Un juego que todavía no esté en JUEGOS
-// puede pasar su id, nombre y dirección a mano.
+// Tarjeta de un juego en la portada. Su foto tiene dos versiones en portada/: tarjeta-<id>.webp
+// (apaisada, celular y tablet) y panel-<id>.webp (alta, los paneles de PC). Los juegos en pausa
+// todavía no tienen y ponen su dibujo en el slot. La insignia de racha y el estado del día los
+// completa src/scripts/portada.ts con lo guardado. Un juego que no esté en JUEGOS puede pasar
+// su id, nombre y dirección a mano.
 import { obtenerJuego, type JuegoId } from "../lib/juegos";
 import { urlImagen, urlJuego } from "../lib/rutas";
+
+// La misma condición que src/styles/paneles.css.
+const MEDIA_PANELES = "(min-width: 77rem) and (orientation: landscape)";
 
 type Props = { juego: JuegoId } | { id: string; nombre: string; href: string };
 
@@ -16,10 +20,12 @@ const { id, nombre, href } =
 ---
 
 <a class={`tarjeta-juego tarjeta-juego--${id} caja-chaflan`} href={href} data-juego={id}>
-    <span class="tarjeta-juego__imagen"><slot />{
-            // Lazy: en celular está oculta y así no se descarga.
-            "juego" in props && <img class="tarjeta-juego__panel" src={urlImagen(`portada/panel-${id}.webp`)} alt="" width="800" height="1520" loading="lazy" />
-        }</span>
+    <span class="tarjeta-juego__imagen"><slot>
+            <picture class="tarjeta-juego__foto">
+                <source media={MEDIA_PANELES} srcset={urlImagen(`portada/panel-${id}.webp`)} width="800" height="1520" />
+                <img src={urlImagen(`portada/tarjeta-${id}.webp`)} alt="" width="800" height="500" />
+            </picture>
+        </slot></span>
     <span class="tarjeta-juego__contenido">
         <strong class="tarjeta-juego__nombre">{nombre}</strong>
         <span class="tarjeta-juego__jugar" aria-hidden="true">Jugar</span>

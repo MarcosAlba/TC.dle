@@ -6,10 +6,6 @@
  * tarjetas de portada.css. La próxima carrera va chica, en la línea del título.
  */
 @layer pagina {
-    .tarjeta-juego .tarjeta-juego__imagen > .tarjeta-juego__panel {
-        display: none;
-    }
-
     @media (min-width: 77rem) and (orientation: landscape) {
         body.portada {
             --lado: max(2.5rem, calc((100% - 100rem) / 2));
@@ -249,28 +245,12 @@
             background: #111216;
         }
 
-        /* La miniatura del panel reemplaza al dibujo de la tarjeta, que queda para celular y tablet. */
-        .grilla-juegos .tarjeta-juego__imagen > * {
-            display: none;
-        }
-
-        .grilla-juegos .tarjeta-juego__imagen > .tarjeta-juego__panel {
-            position: absolute;
-            inset: 0;
-            display: block;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
+        .grilla-juegos .tarjeta-juego__foto img {
             object-position: 50% 0;
-            max-width: none;
-            padding: 0;
-            filter: none;
-            clip-path: none;
-            transform: none;
         }
 
         /* Los números 1, 2 y 3 van contra la diagonal: que no los corte. */
-        .grilla-juegos .tarjeta-juego--top10 .tarjeta-juego__imagen > .tarjeta-juego__panel {
+        .grilla-juegos .tarjeta-juego--top10 .tarjeta-juego__foto img {
             object-position: 0 0;
         }
     }

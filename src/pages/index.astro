@@ -48,81 +48,12 @@ Astro.csp?.insertScriptHash(huellaScript(scriptLogo));
             </div>
 
             <div class="grilla-juegos">
-                <!-- Piloto: mitad silueta y mitad piloto, cortado en diagonal como los zócalos. -->
-                <TarjetaJuego juego="piloto">
-                    <img class="tarjeta-juego__silueta" src={urlImagen("silueta-piloto.webp")} alt="" />
-                    <img
-                        class="tarjeta-juego__medio"
-                        src={urlImagen("pilotos/mini/julian_santero.webp")}
-                        srcset={`${urlImagen("pilotos/mini/julian_santero.webp")} 240w, ${urlImagen("pilotos/julian_santero.webp")} 500w`}
-                        sizes="(max-width: 700px) 340px, 560px"
-                        alt=""
-                        width="240"
-                        height="240"
-                    />
-                    <span class="tarjeta-juego__corte" aria-hidden="true"></span>
-                    <span class="tarjeta-juego__pregunta" aria-hidden="true">?</span>
-                </TarjetaJuego>
-
-                <!-- Auto: la foto borrosa y una lupa que deja ver nítido un pedazo. -->
-                <TarjetaJuego juego="auto">
-                    <img
-                        class="tarjeta-juego__borrosa"
-                        src={urlImagen("portada/auto-480.webp")}
-                        sizes="(max-width: 700px) 340px, 560px"
-                        alt=""
-                        width="480"
-                        height="472"
-                    />
-                    <img
-                        class="tarjeta-juego__nitida"
-                        src={urlImagen("portada/auto-480.webp")}
-                        srcset={`${urlImagen("portada/auto-480.webp")} 480w, ${urlImagen("autos/agustin_canapino_2026.webp")} 915w`}
-                        sizes="(max-width: 700px) 340px, 560px"
-                        alt=""
-                        width="480"
-                        height="472"
-                    />
-                    <span class="tarjeta-juego__lupa" aria-hidden="true"></span>
-                </TarjetaJuego>
-
-                <!-- Circuito: la silueta y dos intentos con los km y la flecha, la pista que da el juego. -->
-                <TarjetaJuego juego="circuito">
-                    <span class="tarjeta-juego__lamina tarjeta-juego__distancias" aria-hidden="true">
-                        <img src={urlImagen("circuitos/buenos-aires-12-sin-chicana.svg")} alt="" />
-                        <span class="tarjeta-juego__intento"><b>La Plata</b><small>412 km</small><i style="--giro: 45deg">↑</i></span>
-                        <span class="tarjeta-juego__intento tarjeta-juego__intento--cerca"><b>Rafaela</b><small>96 km</small><i style="--giro: -135deg">↑</i></span>
-                    </span>
-                </TarjetaJuego>
-
-                <TarjetaJuego juego="wordle">
-                    <span class="tarjeta-juego__letras" aria-hidden="true">
-                        <span>T</span><span>C</span><span>D</span><span>L</span><span>E</span>
-                    </span>
-                </TarjetaJuego>
-
-                <TarjetaJuego juego="top10">
-                    <!-- Top 10: el podio con la cara de los pilotos arriba de cada escalón. -->
-                    <span class="tarjeta-juego__podio" aria-hidden="true">
-                        <span><img class="tarjeta-juego__cara" src={urlImagen("pilotos/mini/agustin_canapino.webp")} alt="" /><b>2</b></span>
-                        <span><img class="tarjeta-juego__cara" src={urlImagen("pilotos/mini/matias_rossi.webp")} alt="" /><b>1</b></span>
-                        <span><img class="tarjeta-juego__cara" src={urlImagen("pilotos/mini/julian_santero.webp")} alt="" /><b>3</b></span>
-                    </span>
-                </TarjetaJuego>
-
-                <TarjetaJuego juego="trayectoria">
-                    <img class="tarjeta-juego__silueta" src={urlImagen("silueta-piloto.webp")} alt="" />
-                    <!-- Campaña: la silueta de fondo y adelante tres puertas, como en el juego; la última con la cinta. -->
-                    <span class="tarjeta-juego__puertas" aria-hidden="true">
-                        <span class="tarjeta-juego__puerta" style="--puerta: #2a62c9"
-                            ><small>2010</small><img src={urlImagen("marcas/ford-clasico.png")} alt="" /><b>14</b></span
-                        >
-                        <span class="tarjeta-juego__puerta tarjeta-juego__puerta--clara" style="--puerta: #e3a826"
-                            ><small>2011</small><img src={urlImagen("marcas/chevrolet-clasico.png")} alt="" /><b>7</b></span
-                        >
-                        <span class="tarjeta-juego__puerta tarjeta-juego__puerta--tapada"><small>2012</small><i>?</i></span>
-                    </span>
-                </TarjetaJuego>
+                <TarjetaJuego juego="piloto" />
+                <TarjetaJuego juego="auto" />
+                <TarjetaJuego juego="circuito" />
+                <TarjetaJuego juego="wordle" />
+                <TarjetaJuego juego="top10" />
+                <TarjetaJuego juego="trayectoria" />
 
                 {activo("grilla") && (
                 <TarjetaJuego juego="grilla">
